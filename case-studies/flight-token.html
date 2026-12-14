@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en" data-page-title-key="case1.meta.title" data-page-desc-key="case1.meta.description">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flight Token &amp; Mobile Express Bag Drop — Bryan Ng</title>
+  <meta name="description" content="0-to-1 O2O Service Design case study: partnering with HKIA as the pilot airline to turn a 2-step, 5-minute airport bag drop into a sub-60-second mobile biometric experience.">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('bryanng-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+        var lang = localStorage.getItem('bryanng-lang');
+        if (lang === 'zh-CN') {
+          document.documentElement.setAttribute('lang', 'zh-CN');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="../styles/components.css">
+  <link rel="stylesheet" href="../styles/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="ui.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <span class="brand__mark" aria-hidden="true">BN</span>
+        <span class="brand__meta">
+          <span class="brand__name">Bryan Ng</span>
+          <span class="brand__role" data-i18n="ui.brand.role">Product Design Lead</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a class="nav-link" href="../index.html#work" aria-current="page" data-i18n="ui.nav.work">Work</a>
+        <a class="nav-link" href="../index.html#scope" data-i18n="ui.nav.scope">Scope</a>
+        <a class="nav-link" href="../index.html#leadership" data-i18n="ui.nav.leadership">Leadership</a>
+        <a class="nav-link" href="../index.html#ai" data-i18n="ui.nav.ai">AI Workflows</a>
+        <a class="nav-link" href="../index.html#contact" data-i18n="ui.nav.contact">CV &amp; Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button class="icon-btn" type="button" data-lang-toggle aria-pressed="false" aria-label="切换至简体中文">
+          <span class="mono-num" data-lang-label>中</span>
+        </button>
+
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
+          <svg data-icon-moon width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg data-icon-sun hidden width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span data-theme-label>Dark</span>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-nav" data-mobile-nav aria-label="Mobile Navigation" aria-hidden="true">
+    <a class="nav-link" href="../index.html#work" data-i18n="ui.mobile.work">Selected Case Studies</a>
+    <a class="nav-link" href="../index.html#scope" data-i18n="ui.mobile.scope">Scope &amp; Ecosystem</a>
+    <a class="nav-link" href="../index.html#leadership" data-i18n="ui.mobile.leadership">Leadership &amp; Scaling Design</a>
+    <a class="nav-link" href="../index.html#ai" data-i18n="ui.mobile.ai">AI Adoption in Design</a>
+    <a class="nav-link" href="../index.html#contact" data-i18n="ui.mobile.contact">CV &amp; Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__top">
+          <a class="breadcrumb" href="../index.html#work" data-i18n="ui.case.back">← Back to Selected Work</a>
+          <img class="case-hero__brand-logo" src="../assets/images/cathay-logo.svg" alt="Cathay" width="124" height="30">
+        </div>
+        <div style="display: grid; gap: 1rem;">
+          <span class="eyebrow" data-i18n="case1.eyebrow">Case Study 01</span>
+          <h1 class="case-hero__title" data-i18n="case1.title">Flight Token &amp; Mobile Express Bag Drop</h1>
+          <ul class="tag-list">
+            <li class="tag tag--accent" data-i18n="case1.t1">0-to-1 Innovation</li>
+            <li class="tag" data-i18n="case1.t2">O2O Service Design</li>
+            <li class="tag" data-i18n="case1.t3">Influence without Authority</li>
+          </ul>
+        </div>
+
+        <figure class="case-hero-media">
+          <div class="case-hero-media__frame case-hero-media__frame--filled">
+            <img src="../assets/images/flight-token-hero-mirror.jpg" alt="Hong Kong International Airport Smartphone Express Bag Drop scene paired with a floating iPhone showing the live Baggage 1 checked confirmation screen" width="1920" height="1080" loading="eager">
+            <span class="bagdrop-ui-anim" aria-hidden="true">
+              <span class="bagdrop-ui-anim__circle">
+                <svg class="bagdrop-ui-anim__svg" viewBox="0 0 200 200" fill="none">
+                  <!-- Conveyor Belt -->
+                  <rect x="0" y="142" width="200" height="18" fill="#BFC4C6"/>
+                  <g class="bagdrop-ui-anim__chevrons" stroke="#DADEDF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M-240 146 L-228 151 L-240 156"/>
+                    <path d="M-204 146 L-192 151 L-204 156"/>
+                    <path d="M-168 146 L-156 151 L-168 156"/>
+                    <path d="M-132 146 L-120 151 L-132 156"/>
+                    <path d="M-96 146 L-84 151 L-96 156"/>
+                    <path d="M-60 146 L-48 151 L-60 156"/>
+                    <path d="M-24 146 L-12 151 L-24 156"/>
+                    <path d="M12 146 L24 151 L12 156"/>
+                    <path d="M48 146 L60 151 L48 156"/>
+                    <path d="M84 146 L96 151 L84 156"/>
+                    <path d="M120 146 L132 151 L120 156"/>
+                    <path d="M156 146 L168 151 L156 156"/>
+                    <path d="M192 146 L204 151 L192 156"/>
+                    <path d="M228 146 L240 151 L228 156"/>
+                    <path d="M264 146 L276 151 L264 156"/>
+                    <path d="M300 146 L312 151 L300 156"/>
+                    <path d="M336 146 L348 151 L336 156"/>
+                    <path d="M372 146 L384 151 L372 156"/>
+                  </g>
+                  <rect x="0" y="160" width="200" height="12" fill="#64696C"/>
+
+                  <!-- Animated Teal Suitcase + Swaying HKG Tag -->
+                  <g class="bagdrop-ui-anim__bag">
+                    <!-- Handle -->
+                    <rect x="81" y="54" width="38" height="14" rx="5" stroke="#163F40" stroke-width="4"/>
+                    <!-- Suitcase Body -->
+                    <rect x="38" y="64" width="124" height="80" rx="18" fill="#357477"/>
+                    <!-- Corner Bumpers -->
+                    <path d="M38 82 C38 72 46 64 56 64 L56 76 C56 80 52 84 48 84 L38 84 Z" fill="#005859"/>
+                    <path d="M162 82 C162 72 154 64 144 64 L144 76 C144 80 148 84 152 84 L162 84 Z" fill="#005859"/>
+                    <path d="M38 126 C38 136 46 144 56 144 L56 132 C56 128 52 124 48 124 L38 124 Z" fill="#005859"/>
+                    <path d="M162 126 C162 136 154 144 144 144 L144 132 C144 128 148 124 152 124 L162 124 Z" fill="#005859"/>
+                    <!-- Horizontal Ribs -->
+                    <rect x="64" y="88" width="72" height="7" rx="3.5" fill="#4D8A8C"/>
+                    <rect x="64" y="102" width="72" height="7" rx="3.5" fill="#4D8A8C"/>
+                    <rect x="64" y="116" width="72" height="7" rx="3.5" fill="#4D8A8C"/>
+                    <!-- HKG Barcode Tag (sways gently on acceleration) -->
+                    <g class="bagdrop-ui-anim__tag">
+                      <path d="M84 52 L116 52 L116 97 C116 101 113 103 109 103 L84 103 Z" fill="#FFFFFF"/>
+                      <rect x="82" y="99" width="32" height="4" rx="2" fill="#D5DADA"/>
+                      <!-- Barcode Stripes -->
+                      <g fill="#5B6164">
+                        <rect x="89" y="57" width="2" height="12"/>
+                        <rect x="93" y="57" width="3" height="12"/>
+                        <rect x="98" y="57" width="1.5" height="12"/>
+                        <rect x="101.5" y="57" width="2.5" height="12"/>
+                        <rect x="106" y="57" width="1.5" height="12"/>
+                        <rect x="109.5" y="57" width="2" height="12"/>
+                      </g>
+                      <!-- HKG Label -->
+                      <rect x="89" y="72" width="22" height="13" rx="1.5" fill="#8A9093"/>
+                      <text x="100" y="81.5" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">HKG</text>
+                      <!-- Red side edge ticks -->
+                      <path d="M84 72 L87 74 L84 76 M84 79 L87 81 L84 83 M84 86 L87 88 L84 90 M116 72 L113 74 L116 76 M116 79 L113 81 L116 83 M116 86 L113 88 L116 90" stroke="#B84C4C" stroke-width="1.6" stroke-linecap="round"/>
+                      <rect x="90" y="89" width="20" height="2.2" rx="1" fill="#E3E6E6"/>
+                      <rect x="90" y="93.5" width="15" height="2.2" rx="1" fill="#E3E6E6"/>
+                    </g>
+                  </g>
+                </svg>
+              </span>
+              <span class="bagdrop-ui-anim__check">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+              </span>
+            </span>
+          </div>
+        </figure>
+
+        <div class="case-meta-bar">
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case1.m1.label">My role</span>
+            <span class="case-meta-item__val" data-i18n="case1.m1.val">Design lead leading 2 designers</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case1.m2.label">Partnering with</span>
+            <span class="case-meta-item__val" data-i18n="case1.m2.val">Hong Kong Airport Authority · NEC · Airport Service Delivery Department</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case1.m3.label">Period</span>
+            <span class="case-meta-item__val" data-i18n="case1.m3.val">First launched in Q4 2024 and continuously enhanced</span>
+          </div>
+        </div>
+
+        <div class="journey-bar case-journey-bar" aria-label="End-to-end journey coverage">
+          <span class="journey-bar__label">Journey Coverage</span>
+          <ol class="journey-bar__steps">
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Everyday Discovery</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Booking &amp; Payment</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Post-Booking</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Day of Travel</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Inflight</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Arrival &amp; Post-Trip</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Loyalty Engagement</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <article class="container case-article">
+      <section class="case-block case-block--full case-split" data-reveal>
+        <span class="case-block__label" data-i18n="case1.s1.label">01 · The Challenge</span>
+        <div class="case-split__copy">
+          <h2 data-i18n="case1.s1.title">Eliminate kiosk queues by bringing biometric bag drop to passengers’ phones</h2>
+          <p data-i18n="case1.s1.body">
+            Flight Token—Hong Kong International Airport’s (HKIA) biometric system—was already integrated across airport
+            hardware, yet peak-hour kiosk queues still slowed passengers down at check-in and bag drop. Shaping the
+            future airport experience alongside HKIA, how could we leverage passengers’ mobile devices to replace airport
+            kiosks and create an even more seamless, magical airport journey?
+          </p>
+        </div>
+
+        <figure class="case-doodle-illustration case-split__media">
+          <div class="case-doodle-stage">
+            <img class="case-doodle-stage__layer" src="../assets/images/flight-token-doodle-base.png" alt="Editorial ink doodle illustration showing a designer in the foreground holding a smartphone with an idea lightbulb overhead while travelers queue at airport self-check-in kiosks" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--spinner" src="../assets/images/flight-token-doodle-spinner.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <div class="case-doodle-stage__layer case-doodle-stage__layer--bulb-wrap" aria-hidden="true">
+              <div class="case-doodle-stage__layer case-doodle-stage__layer--bulb-pose">
+                <img class="case-doodle-stage__layer" src="../assets/images/flight-token-doodle-bulb.png" alt="" width="1376" height="774" loading="eager">
+                <img class="case-doodle-stage__layer case-doodle-stage__layer--rays" src="../assets/images/flight-token-doodle-rays.png" alt="" width="1376" height="774" loading="eager">
+              </div>
+            </div>
+          </div>
+        </figure>
+      </section>
+
+      <section class="case-block case-block--full case-work-split" data-reveal>
+        <span class="case-block__label" data-i18n="case1.s2.label">02 · What I Did</span>
+        <div class="case-work-split__copy">
+          <h2 data-i18n="case1.s2.title">Aligned competing HKIA and Cathay visions through prototypes and research to craft and launch a 0-to-1 biometric experience.</h2>
+          <ul class="case-bullets">
+            <li data-i18n-html="case1.s2.b1">
+              <strong>Built from 0 to 1:</strong> Partnered closely with HKIA as the pilot airline—alongside internal
+              operations teams—to co-create a brand-new, contactless mobile bag drop experience.
+            </li>
+            <li data-i18n-html="case1.s2.b2">
+              <strong>Influenced without authority:</strong> Senior leaders at HKIA and Cathay held competing
+              priorities—technical-driven vs. experience-driven. I used user test results and interactive prototypes to
+              let leaders experience both approaches firsthand, pitching the optimal direction, winning their buy-in, and
+              reinforcing the value of real user feedback.
+            </li>
+            <li data-i18n-html="case1.s2.b3">
+              <strong>Research &amp; Testing:</strong> Spent extensive hours on-site at the airport observing passenger
+              behavior at kiosks and bag drop counters, running iterative rounds of testing with tangible prototypes to
+              smooth out phone-to-machine handoffs. A key insight was that passengers often had no idea where to go
+              physically to use the service—so we pushed HKIA to update physical airport signage while redesigning the
+              in-app tutorial guide to align digital instructions with real-world wayfinding.
+            </li>
+          </ul>
+        </div>
+
+        <div class="case-gallery-stack">
+          <figure class="case-photo-card">
+            <img src="../assets/images/flight-token-field-1.jpg" alt="Testing mobile-to-machine handoff at the HKIA Flight Token express bag drop counter" width="1600" height="1200" loading="lazy">
+          </figure>
+          <figure class="case-photo-card">
+            <img src="../assets/images/flight-token-field-2.jpg" alt="Hands-on bag tagging and airport kiosk prototype testing session" width="1600" height="1200" loading="lazy">
+          </figure>
+        </div>
+      </section>
+
+      <!-- Visuals: Simplified Service Blueprint + NDA-Safe UI / Interaction Highlights -->
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case1.s3.label">03 · Service Blueprint &amp; O2O Handoff (NDA-Safe)</span>
+        <h2 style="max-width: 48ch;" data-i18n="case1.s3.title">Bypassing airport kiosks by aligning digital wayfinding, signage, and biometric gates</h2>
+
+        <figure class="diagram-frame">
+          <svg viewBox="0 0 920 436" width="100%" role="img" aria-labelledby="ft-svg-title ft-svg-desc">
+            <title id="ft-svg-title">Simplified O2O Service Blueprint and NDA-safe interaction highlights for Flight Token</title>
+            <desc id="ft-svg-desc">Four-step end-to-end service blueprint replacing airport kiosks with mobile Flight Token, synchronized HKIA physical signage, sub-60-second express bag drop, and biometric lounge entry scaling.</desc>
+
+            <text x="18" y="26" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">SIMPLIFIED O2O SERVICE BLUEPRINT (KIOSK-FREE JOURNEY)</text>
+
+            <g transform="translate(18, 42)">
+              <rect x="0" y="0" width="204" height="124" rx="10" class="svg-canvas svg-stroke-border" stroke-width="1.2"/>
+              <text x="16" y="24" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">STEP 01 · MOBILE PREP</text>
+              <text x="16" y="46" font-family="Satoshi, sans-serif" font-size="14" font-weight="700" class="svg-text-primary">App Check-in &amp; Guide</text>
+              <text x="16" y="68" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Passenger enrolls in app</text>
+              <text x="16" y="85" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">with redesigned tutorial</text>
+              <text x="16" y="102" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">showing terminal path.</text>
+
+              <line x1="204" y1="62" x2="224" y2="62" class="svg-stroke-accent" stroke-width="1.6"/>
+              <polygon points="222,58 230,62 222,66" class="svg-accent"/>
+
+              <rect x="232" y="0" width="204" height="124" rx="10" class="svg-accent-tint svg-stroke-accent" stroke-width="1.4"/>
+              <text x="248" y="24" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">STEP 02 · DIGITAL BRIDGE</text>
+              <text x="248" y="46" font-family="Satoshi, sans-serif" font-size="14" font-weight="700" class="svg-text-primary">Flight Token Issued</text>
+              <text x="248" y="68" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Biometric token synced</text>
+              <text x="248" y="85" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">with HKIA hardware—</text>
+              <text x="248" y="102" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">skipping kiosk queues.</text>
+
+              <line x1="436" y1="62" x2="456" y2="62" class="svg-stroke-accent" stroke-width="1.6"/>
+              <polygon points="454,58 462,62 454,66" class="svg-accent"/>
+
+              <rect x="464" y="0" width="204" height="124" rx="10" class="svg-canvas svg-stroke-border" stroke-width="1.2"/>
+              <text x="480" y="24" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">STEP 03 · WAYFINDING</text>
+              <text x="480" y="46" font-family="Satoshi, sans-serif" font-size="14" font-weight="700" class="svg-text-primary">Aligned HKIA Signage</text>
+              <text x="480" y="68" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Updated airport signage</text>
+              <text x="480" y="85" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">matches in-app visual</text>
+              <text x="480" y="102" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">cues to Express lanes.</text>
+
+              <line x1="668" y1="62" x2="688" y2="62" class="svg-stroke-accent" stroke-width="1.6"/>
+              <polygon points="686,58 694,62 686,66" class="svg-accent"/>
+
+              <rect x="696" y="0" width="188" height="124" rx="10" class="svg-canvas svg-stroke-border" stroke-width="1.2"/>
+              <text x="712" y="24" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">STEP 04 · EXPRESS GATE</text>
+              <text x="712" y="46" font-family="Satoshi, sans-serif" font-size="14" font-weight="700" class="svg-text-primary">1-Step Bag Drop</text>
+              <text x="712" y="68" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">5 min → &lt;60 sec flow;</text>
+              <text x="712" y="85" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">&gt;85% success rate with</text>
+              <text x="712" y="102" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">CAD exemption secured.</text>
+            </g>
+
+            <line x1="18" y1="186" x2="902" y2="186" class="svg-stroke-hairline" stroke-width="1"/>
+            <text x="18" y="212" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">NDA-SAFE UI / INTERACTION HIGHLIGHTS &amp; LOUNGE SCALING</text>
+
+            <g transform="translate(18, 230)">
+              <rect x="0" y="0" width="250" height="186" rx="14" class="svg-subtle svg-stroke-border" stroke-width="1.3"/>
+              <text x="18" y="26" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-muted">MOBILE · WAYFINDING GUIDE</text>
+              <rect x="18" y="38" width="214" height="60" rx="8" class="svg-surface svg-stroke-hairline" stroke-width="1"/>
+              <circle cx="44" cy="68" r="14" class="svg-accent-tint svg-stroke-accent" stroke-width="1.3"/>
+              <path d="M38 68 L42 72 L51 63" fill="none" class="svg-stroke-accent" stroke-width="2" stroke-linecap="round"/>
+              <text x="70" y="62" font-family="Satoshi, sans-serif" font-size="12" font-weight="700" class="svg-text-primary">Flight Token Ready</text>
+              <text x="70" y="79" font-family="Satoshi, sans-serif" font-size="10.5" class="svg-text-secondary">Follow Express Bag Drop signs</text>
+              <rect x="18" y="110" width="214" height="32" rx="6" class="svg-accent"/>
+              <text x="125" y="130" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="11" font-weight="700" class="svg-text-on-accent">See Terminal Tutorial</text>
+              <text x="18" y="166" font-family="Satoshi, sans-serif" font-size="10" class="svg-text-muted">Synced with physical HKIA signage</text>
+            </g>
+
+            <g transform="translate(280, 300)">
+              <line x1="0" y1="20" x2="62" y2="20" class="svg-stroke-accent" stroke-width="1.8" stroke-dasharray="4 3"/>
+              <polygon points="60,15 70,20 60,25" class="svg-accent"/>
+              <text x="34" y="8" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="9" font-weight="600" class="svg-text-accent">HANDOFF</text>
+            </g>
+
+            <g transform="translate(362, 230)">
+              <rect x="0" y="0" width="286" height="186" rx="14" class="svg-subtle svg-stroke-border" stroke-width="1.3"/>
+              <text x="18" y="26" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-muted">BAG DROP · SINGLE-STEP (&lt;60S)</text>
+              <rect x="18" y="38" width="250" height="106" rx="8" class="svg-surface svg-stroke-accent" stroke-width="1.3"/>
+              <rect x="34" y="54" width="66" height="72" rx="8" class="svg-accent-tint svg-stroke-accent" stroke-width="1.2" stroke-dasharray="4 3"/>
+              <circle cx="67" cy="84" r="14" fill="none" class="svg-stroke-accent" stroke-width="1.5"/>
+              <path d="M53 114 C57 104 77 104 81 114" fill="none" class="svg-stroke-accent" stroke-width="1.5"/>
+              <text x="116" y="72" font-family="Satoshi, sans-serif" font-size="12.5" font-weight="700" class="svg-text-primary">1. Face Verification</text>
+              <text x="116" y="92" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-secondary">2. Place bag &amp; tag</text>
+              <text x="116" y="110" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-accent">No extra passport scan*</text>
+              <text x="18" y="166" font-family="Satoshi, sans-serif" font-size="10" class="svg-text-muted">*CAD regulatory exemption removed drop-off</text>
+            </g>
+
+            <g transform="translate(658, 300)">
+              <line x1="0" y1="20" x2="46" y2="20" class="svg-stroke-accent" stroke-width="1.8" stroke-dasharray="4 3"/>
+              <polygon points="44,15 54,20 44,25" class="svg-accent"/>
+              <text x="26" y="8" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="9" font-weight="600" class="svg-text-accent">SCALE</text>
+            </g>
+
+            <g transform="translate(720, 230)">
+              <rect x="0" y="0" width="182" height="186" rx="14" class="svg-accent-tint svg-stroke-accent" stroke-width="1.4"/>
+              <text x="16" y="26" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-accent">LOUNGE ENTRY KIOSK</text>
+              <rect x="16" y="42" width="150" height="98" rx="8" class="svg-surface svg-stroke-hairline" stroke-width="1"/>
+              <text x="30" y="68" font-family="Satoshi, sans-serif" font-size="12" font-weight="700" class="svg-text-primary">Biometric Welcome</text>
+              <text x="30" y="88" font-family="Satoshi, sans-serif" font-size="10.5" class="svg-text-secondary">Self-service entry</text>
+              <text x="30" y="105" font-family="Satoshi, sans-serif" font-size="10.5" class="svg-text-secondary">using same token</text>
+              <text x="16" y="166" font-family="Satoshi, sans-serif" font-size="10" class="svg-text-secondary">Tested inside lounge build</text>
+            </g>
+          </svg>
+          <figcaption class="diagram-caption">
+            <span data-i18n="case1.s3.capLeft">Simplified Service Blueprint + NDA-safe interaction highlights</span>
+            <span data-i18n="case1.s3.capRight">HKIA Pilot → CAD Exemption → Biometric Lounge Entry</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case1.s4.label">04 · Key Trade-offs</span>
+        <h2 data-i18n="case1.s4.title">Turning a regulatory constraint into a multi-release negotiation</h2>
+        <p data-i18n="case1.s4.body">
+          Because bag drop is strictly regulated by the Civil Aviation Department (CAD), the initial release required an
+          extra passport scan after facial recognition—causing noticeable user drop-off. Rather than accepting it as a
+          permanent constraint, we partnered with stakeholders through rounds of negotiation and risk assessment to
+          secure a regulatory exemption and remove the redundant step in later releases.
+        </p>
+      </section>
+
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case1.s5.label">05 · The Outcome</span>
+        <h2 data-i18n="case1.s5.title">An airline-first biometric journey at scale</h2>
+
+        <div class="metrics-strip" style="max-width: 920px;" aria-label="Flight Token measurable outcomes">
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case1.s5.k1.val">1st Airline</span>
+            <span class="metric-cell__label" data-i18n="case1.s5.k1.label">Brought biometric bag drop to a mobile app with HKIA</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case1.s5.k2.val">5m → &lt;60s</span>
+            <span class="metric-cell__label" data-i18n="case1.s5.k2.label">Streamlined from a 2-step process to a single step</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case1.s5.k3.val">&gt;85%</span>
+            <span class="metric-cell__label" data-i18n="case1.s5.k3.label">Success rate alongside steady MoM adoption growth</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case1.s5.k4.val">O2O Standard</span>
+            <span class="metric-cell__label" data-i18n="case1.s5.k4.label">Set the benchmark for online-to-offline airport design</span>
+          </div>
+        </div>
+
+        <ul class="case-bullets" style="max-width: 72ch; margin-top: 0.5rem;">
+          <li data-i18n="case1.s5.b1">
+            Became the very first airline to bring biometric bag drop to a mobile app, co-creating an award-winning
+            airport experience with HKIA.
+          </li>
+          <li data-i18n="case1.s5.b2">
+            Successfully launched mobile express bag drop, streamlining the airport check-in and bag drop procedure from
+            a 2-step, 5-minute process to a single step completed in under 60 seconds.
+          </li>
+          <li data-i18n="case1.s5.b3">
+            Drove steady month-on-month adoption growth while achieving a success rate of over 85%.
+          </li>
+          <li data-i18n="case1.s5.b4">
+            Set a new standard for how we design online-to-offline (O2O) airport experiences.
+          </li>
+        </ul>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case1.s6.label">06 · Lessons Learned</span>
+        <h2 data-i18n="case1.s6.title">Treating airport behavior change as an ongoing experiment</h2>
+        <p data-i18n="case1.s6.body">
+          Behavior-change initiatives rarely succeed overnight—especially in a high-stress airport environment where
+          passengers are hesitant to risk trying an unfamiliar flow. True adoption required treating launch as an
+          ongoing experiment: partnering with HKIA on coordinated online and offline education to build trust, while
+          continuously monitoring live feedback to iterate and remove friction.
+        </p>
+      </section>
+
+      <section class="case-block case-block--full case-split" data-reveal>
+        <span class="case-block__label" data-i18n="case1.s7.label">07 · Scaling Beyond Bag Drop</span>
+        <div class="case-split__copy">
+          <h2 data-i18n="case1.s7.title">Extending Flight Token to biometric self-service lounge entry</h2>
+          <p data-i18n="case1.s7.body">
+            Extended the Flight Token experience to biometric self-service lounge entry kiosks—designing the end-to-end
+            user flows and UI, and conducting on-site physical testing inside the lounge construction site to validate
+            the spatial flow for lounge entry.
+          </p>
+        </div>
+
+        <figure class="case-photo-card case-photo-card--16x9 case-split__media">
+          <img src="../assets/images/flight-token-lounge.jpg" alt="Biometric self-service lounge entry kiosk displaying welcome greeting inside the airport lounge" width="1024" height="682" loading="lazy">
+        </figure>
+      </section>
+    </article>
+
+    <div class="container">
+      <nav class="case-pager" aria-label="Case study pagination">
+        <a class="pager-link" href="../index.html#work">
+          <span class="pager-link__dir" data-i18n="ui.case.overview">← Overview</span>
+          <span class="pager-link__title" data-i18n="ui.case.allCases">All Selected Case Studies</span>
+        </a>
+        <a class="pager-link pager-link--next" href="inflight-wifi.html">
+          <span class="pager-link__dir" data-i18n="ui.case.next">Next Case Study →</span>
+          <span class="pager-link__title" data-i18n="case1.pager.nextTitle">02 · Inflight Wi-Fi Portal</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span data-i18n="ui.footer.copy">© 2026 Bryan Ng · Product Design Lead · Hong Kong</span>
+      <div class="footer-actions">
+        <button class="btn btn--secondary btn--sm" type="button" data-drafts-toggle aria-pressed="false">
+          Hide [待補] Drafts
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/i18n.js" defer></script>
+  <script src="../scripts/main.js" defer></script>
+</body>
+</html>

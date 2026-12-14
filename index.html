@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en" data-page-title-key="home.meta.title" data-page-desc-key="home.meta.description">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bryan Ng — Product Design Lead</title>
+  <meta name="description" content="Bryan Ng — Product Design Lead with 10 years of UX/UI experience transforming fragmented features into simple, meaningful journeys for people.">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('bryanng-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+        var lang = localStorage.getItem('bryanng-lang');
+        if (lang === 'zh-CN') {
+          document.documentElement.setAttribute('lang', 'zh-CN');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500;1,6..72,600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="ui.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">BN</span>
+        <span class="brand__meta">
+          <span class="brand__name">Bryan Ng</span>
+          <span class="brand__role" data-i18n="ui.brand.role">Product Design Lead</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a class="nav-link" href="#work" data-i18n="ui.nav.work">Work</a>
+        <a class="nav-link" href="#scope" data-i18n="ui.nav.scope">Scope</a>
+        <a class="nav-link" href="#leadership" data-i18n="ui.nav.leadership">Leadership</a>
+        <a class="nav-link" href="#ai" data-i18n="ui.nav.ai">AI Workflows</a>
+        <a class="nav-link" href="#contact" data-i18n="ui.nav.contact">CV &amp; Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button class="icon-btn" type="button" data-lang-toggle aria-pressed="false" aria-label="切换至简体中文">
+          <span class="mono-num" data-lang-label>中</span>
+        </button>
+
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
+          <svg data-icon-moon width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg data-icon-sun hidden width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span data-theme-label>Dark</span>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-nav" data-mobile-nav aria-label="Mobile Navigation" aria-hidden="true">
+    <a class="nav-link" href="#work" data-i18n="ui.mobile.work">Selected Case Studies</a>
+    <a class="nav-link" href="#scope" data-i18n="ui.mobile.scope">Scope &amp; Ecosystem</a>
+    <a class="nav-link" href="#leadership" data-i18n="ui.mobile.leadership">Leadership &amp; Scaling Design</a>
+    <a class="nav-link" href="#ai" data-i18n="ui.mobile.ai">AI Adoption in Design</a>
+    <a class="nav-link" href="#earlier-career" data-i18n="ui.mobile.earlier">Earlier Career</a>
+    <a class="nav-link" href="#contact" data-i18n="ui.mobile.contact">CV &amp; Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- 1. Executive Summary & Positioning -->
+    <section class="section section--hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-intro" data-reveal>
+          <span class="eyebrow" data-i18n="home.hero.eyebrow">Product Design Lead · Hong Kong</span>
+          <h1 id="hero-title" class="hero-headline" data-i18n="home.hero.title">Bryan Ng</h1>
+          <p class="hero-subheadline" data-i18n-html="home.hero.tagline">Leading design to turn fragmented products into <strong>effortless experiences people trust</strong>.</p>
+          <p data-i18n-html="home.hero.p1">
+            With <strong>10 years in UX/UI</strong>—including <strong>8 years driving digital transformation at Cathay Pacific</strong>,
+            growing from Accenture consultant to <strong>in-house Design Lead</strong>—I build teams and systems that
+            simplify complex products at scale.
+          </p>
+          <p data-i18n-html="home.hero.p2">
+            Most recently, I <strong>led 10 designers across 5 product teams</strong> overseeing <strong>2 core mobile apps
+            (2M+ combined MAU) and web</strong>. Spanning flight booking, payments &amp; transactions, KYC, membership
+            integration, loyalty &amp; rewards, and online-to-offline (O2O) services, I turn high-stakes journeys into
+            intuitive experiences—pairing <strong>human-centered craft with practical AI workflows</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#work" data-i18n="home.hero.ctaWork">Explore Case Studies</a>
+            <a class="btn btn--secondary" href="#contact" data-i18n="home.hero.ctaContact">CV &amp; Contact</a>
+          </div>
+        </div>
+
+        <div class="hero-media" data-reveal>
+          <figure class="hero-polaroid">
+            <div class="hero-polaroid__photo">
+              <img class="hero-polaroid__layer" src="assets/images/bryan-hero-doodle-base.png" alt="Editorial ink doodle portrait of Bryan Ng wearing glasses and a collared overshirt, waving hello" width="800" height="800" loading="eager">
+              <img class="hero-polaroid__layer hero-polaroid__layer--hand" src="assets/images/bryan-hero-doodle-hand.png" alt="" aria-hidden="true" width="800" height="800" loading="eager">
+              <img class="hero-polaroid__layer hero-polaroid__layer--waves" src="assets/images/bryan-hero-doodle-waves.png" alt="" aria-hidden="true" width="800" height="800" loading="eager">
+            </div>
+            <figcaption class="hero-polaroid__caption" data-i18n="home.hero.polaroidCap">Bryan · Hong Kong</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Selected Case Studies (Positioned before Scope & Ecosystem per IA note) -->
+    <section id="work" class="section" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow" data-i18n="home.work.eyebrow">01 / Selected Case Studies</span>
+          <h2 id="work-title" class="section-title" data-i18n="home.work.title">Systems, O2O Journeys &amp; Strategy</h2>
+          <p class="section-subtitle" data-i18n="home.work.subtitle">
+            Four flagship initiatives demonstrating 0-to-1 service innovation, complex logic unification,
+            crisis communication leadership, and member-first product strategy.
+          </p>
+        </div>
+
+        <div class="case-grid">
+          <!-- 3.1 Flight Token -->
+          <a class="case-card" href="case-studies/flight-token.html" data-reveal>
+            <div>
+              <div class="case-card__preview case-card__preview--photo" style="margin-bottom: 1rem;">
+                <img src="assets/images/flight-token-hero-mirror.jpg" alt="Hong Kong International Airport Smartphone Express Bag Drop scene paired with a floating iPhone showing the live Baggage 1 checked confirmation screen" width="1920" height="1080" loading="lazy">
+                <span class="bagdrop-ui-anim" aria-hidden="true">
+                  <span class="bagdrop-ui-anim__circle">
+                    <svg class="bagdrop-ui-anim__svg" viewBox="0 0 200 200" fill="none">
+                      <rect x="0" y="142" width="200" height="18" fill="#BFC4C6"/>
+                      <g class="bagdrop-ui-anim__chevrons" stroke="#DADEDF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M-240 146 L-228 151 L-240 156"/>
+                        <path d="M-204 146 L-192 151 L-204 156"/>
+                        <path d="M-168 146 L-156 151 L-168 156"/>
+                        <path d="M-132 146 L-120 151 L-132 156"/>
+                        <path d="M-96 146 L-84 151 L-96 156"/>
+                        <path d="M-60 146 L-48 151 L-60 156"/>
+                        <path d="M-24 146 L-12 151 L-24 156"/>
+                        <path d="M12 146 L24 151 L12 156"/>
+                        <path d="M48 146 L60 151 L48 156"/>
+                        <path d="M84 146 L96 151 L84 156"/>
+                        <path d="M120 146 L132 151 L120 156"/>
+                        <path d="M156 146 L168 151 L156 156"/>
+                        <path d="M192 146 L204 151 L192 156"/>
+                        <path d="M228 146 L240 151 L228 156"/>
+                        <path d="M264 146 L276 151 L264 156"/>
+                        <path d="M300 146 L312 151 L300 156"/>
+                        <path d="M336 146 L348 151 L336 156"/>
+                        <path d="M372 146 L384 151 L372 156"/>
+                      </g>
+                      <rect x="0" y="160" width="200" height="12" fill="#64696C"/>
+                      <g class="bagdrop-ui-anim__bag">
+                        <rect x="81" y="54" width="38" height="14" rx="5" stroke="#163F40" stroke-width="4"/>
+                        <rect x="38" y="64" width="124" height="80" rx="18" fill="#357477"/>
+                        <path d="M38 82 C38 72 46 64 56 64 L56 76 C56 80 52 84 48 84 L38 84 Z" fill="#005859"/>
+                        <path d="M162 82 C162 72 154 64 144 64 L144 76 C144 80 148 84 152 84 L162 84 Z" fill="#005859"/>
+                        <path d="M38 126 C38 136 46 144 56 144 L56 132 C56 128 52 124 48 124 L38 124 Z" fill="#005859"/>
+                        <path d="M162 126 C162 136 154 144 144 144 L144 132 C144 128 148 124 152 124 L162 124 Z" fill="#005859"/>
+                        <rect x="64" y="88" width="72" height="7" rx="3.5" fill="#4D8A8C"/>
+                        <rect x="64" y="102" width="72" height="7" rx="3.5" fill="#4D8A8C"/>
+                        <rect x="64" y="116" width="72" height="7" rx="3.5" fill="#4D8A8C"/>
+                        <g class="bagdrop-ui-anim__tag">
+                          <path d="M84 52 L116 52 L116 97 C116 101 113 103 109 103 L84 103 Z" fill="#FFFFFF"/>
+                          <rect x="82" y="99" width="32" height="4" rx="2" fill="#D5DADA"/>
+                          <g fill="#5B6164">
+                            <rect x="89" y="57" width="2" height="12"/>
+                            <rect x="93" y="57" width="3" height="12"/>
+                            <rect x="98" y="57" width="1.5" height="12"/>
+                            <rect x="101.5" y="57" width="2.5" height="12"/>
+                            <rect x="106" y="57" width="1.5" height="12"/>
+                            <rect x="109.5" y="57" width="2" height="12"/>
+                          </g>
+                          <rect x="89" y="72" width="22" height="13" rx="1.5" fill="#8A9093"/>
+                          <text x="100" y="81.5" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">HKG</text>
+                          <path d="M84 72 L87 74 L84 76 M84 79 L87 81 L84 83 M84 86 L87 88 L84 90 M116 72 L113 74 L116 76 M116 79 L113 81 L116 83 M116 86 L113 88 L116 90" stroke="#B84C4C" stroke-width="1.6" stroke-linecap="round"/>
+                          <rect x="90" y="89" width="20" height="2.2" rx="1" fill="#E3E6E6"/>
+                          <rect x="90" y="93.5" width="15" height="2.2" rx="1" fill="#E3E6E6"/>
+                        </g>
+                      </g>
+                    </svg>
+                  </span>
+                  <span class="bagdrop-ui-anim__check">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+                  </span>
+                </span>
+              </div>
+
+              <ul class="tag-list" aria-label="Case study themes" style="margin-bottom: 0.65rem;">
+                <li class="tag tag--accent" data-i18n="home.work.c1.t1">0-to-1 Innovation</li>
+                <li class="tag" data-i18n="home.work.c1.t2">O2O Service Design</li>
+                <li class="tag" data-i18n="home.work.c1.t3">Influence without Authority</li>
+              </ul>
+
+              <h3 class="case-card__title" data-i18n="home.work.c1.title">Flight Token &amp; Mobile Express Bag Drop</h3>
+              <p class="case-card__summary" style="margin-top: 0.65rem;" data-i18n="home.work.c1.summary">
+                Partnered with HKIA as the pilot airline to replace peak-hour kiosk queues with mobile biometric bag drop—cutting a 2-step, 5-minute process to under 60 seconds with &gt;85% success.
+              </p>
+            </div>
+            <div class="case-card__footer">
+              <span data-i18n="ui.readCaseStudy">Read Case Study</span>
+              <span class="case-card__arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- 3.2 Inflight Wi-Fi Portal -->
+          <a class="case-card" href="case-studies/inflight-wifi.html" data-reveal>
+            <div>
+              <div class="case-card__preview case-card__preview--photo" style="margin-bottom: 1rem;">
+                <img src="assets/images/inflight-wifi-hero.jpg" alt="Warmly lit business class aircraft cabin suite showcasing the inflight Wi-Fi experience environment" width="1376" height="768" loading="lazy">
+                <span class="wifi-hero-pulse" aria-hidden="true">
+                  <span class="wifi-hero-pulse__breathe"></span>
+                  <span class="wifi-hero-pulse__ripple"></span>
+                  <span class="wifi-hero-pulse__ripple wifi-hero-pulse__ripple--delayed"></span>
+                </span>
+              </div>
+
+              <ul class="tag-list" aria-label="Case study themes" style="margin-bottom: 0.65rem;">
+                <li class="tag tag--accent" data-i18n="home.work.c4.t1">Product Strategy</li>
+                <li class="tag" data-i18n="home.work.c4.t2">Design Leadership</li>
+                <li class="tag" data-i18n="home.work.c4.t3">Member-First Thinking</li>
+              </ul>
+
+              <h3 class="case-card__title" data-i18n="home.work.c4.title">Inflight Wi-Fi Portal</h3>
+              <p class="case-card__summary" style="margin-top: 0.65rem;" data-i18n="home.work.c4.summary">
+                “We want a new portal design.” How I reframed a blank vendor-migration brief—with no PM—into a Member-First inflight Wi-Fi experience, app integration roadmap, and tier-targeted ad stream.
+              </p>
+            </div>
+            <div class="case-card__footer">
+              <span data-i18n="ui.readCaseStudy">Read Case Study</span>
+              <span class="case-card__arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- 3.3 Digital Voucher Platform -->
+          <a class="case-card" href="case-studies/digital-voucher.html" data-reveal>
+            <div>
+              <div class="case-card__preview case-card__preview--photo" style="margin-bottom: 1rem;">
+                <img src="assets/images/digital-voucher-hero.jpg" alt="iPhone resting on a warm marble airport lounge table beside a cup of tea and passport, displaying a digital Business Class Lounge QR voucher" width="1344" height="756" loading="lazy">
+                <span class="voucher-screen-stage" data-voucher-stage aria-hidden="true">
+                  <span class="voucher-screen-stage__canvas">
+                    <span class="voucher-screen-warp">
+                      <span class="voucher-screen-track">
+                        <img class="voucher-screen-slide" src="assets/images/voucher-screen-1-list.jpg" alt="" loading="lazy">
+                        <img class="voucher-screen-slide" src="assets/images/voucher-screen-2-qr.jpg" alt="" loading="lazy">
+                      </span>
+                      <span class="voucher-screen-island"></span>
+                      <span class="voucher-screen-glare"></span>
+                    </span>
+                  </span>
+                </span>
+              </div>
+
+              <ul class="tag-list" aria-label="Case study themes" style="margin-bottom: 0.65rem;">
+                <li class="tag tag--accent" data-i18n="home.work.c2.t1">Complex Business Logic</li>
+                <li class="tag" data-i18n="home.work.c2.t2">System Thinking</li>
+                <li class="tag" data-i18n="home.work.c2.t3">Stakeholder Alignment</li>
+              </ul>
+
+              <h3 class="case-card__title" data-i18n="home.work.c2.title">Digital Voucher Platform</h3>
+              <p class="case-card__summary" style="margin-top: 0.65rem;" data-i18n="home.work.c2.summary">
+                Consolidated 30+ fragmented upgrade and lounge voucher types—spanning members, partners, and internal staff—into a single digital platform.
+              </p>
+            </div>
+            <div class="case-card__footer">
+              <span data-i18n="ui.readCaseStudy">Read Case Study</span>
+              <span class="case-card__arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <!-- 3.4 Disruption Communication -->
+          <a class="case-card" href="case-studies/disruption-communication.html" data-reveal>
+            <div>
+              <div class="case-card__preview case-card__preview--photo" style="margin-bottom: 1rem;">
+                <img src="assets/images/disruption-communication-hero.jpg" alt="Over-the-shoulder view of a traveler at Hong Kong International Airport during a typhoon calmly viewing their rearranged Cathay Pacific flight details on an iPhone" width="1376" height="768" loading="lazy">
+                <img class="disruption-lightning-layer disruption-lightning-layer--left" src="assets/images/disruption-communication-hero-flash-left.jpg" alt="" width="1376" height="768" aria-hidden="true" loading="lazy">
+                <img class="disruption-lightning-layer disruption-lightning-layer--main" src="assets/images/disruption-communication-hero-flash.jpg" alt="" width="1376" height="768" aria-hidden="true" loading="lazy">
+                <img class="disruption-lightning-layer disruption-lightning-layer--right" src="assets/images/disruption-communication-hero-flash-right.jpg" alt="" width="1376" height="768" aria-hidden="true" loading="lazy">
+              </div>
+
+              <ul class="tag-list" aria-label="Case study themes" style="margin-bottom: 0.65rem;">
+                <li class="tag tag--accent" data-i18n="home.work.c3.t1">Crisis UX</li>
+                <li class="tag" data-i18n="home.work.c3.t2">Design Leadership</li>
+                <li class="tag" data-i18n="home.work.c3.t3">User Testing &amp; Localization</li>
+              </ul>
+
+              <h3 class="case-card__title" data-i18n="home.work.c3.title">Disruption Communication</h3>
+              <p class="case-card__summary" style="margin-top: 0.65rem;" data-i18n="home.work.c3.summary">
+                Created a unified severity framework and guided designers across channels—turning dense disruption emails into calm, localized, self-service action cards.
+              </p>
+            </div>
+            <div class="case-card__footer">
+              <span data-i18n="ui.readCaseStudy">Read Case Study</span>
+              <span class="case-card__arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="more-works-preview" data-reveal>
+          <div class="more-works-preview__header">
+            <div class="more-works-preview__heading">
+              <span class="eyebrow" data-i18n="home.otherWorks.eyebrow">Archive · More Selected Work</span>
+              <h3 class="other-works-banner__title" data-i18n="home.otherWorks.title">More Work &amp; Scope</h3>
+            </div>
+            <a class="more-works-preview__all" href="other-works.html" data-i18n="home.otherWorks.cta">View all →</a>
+          </div>
+
+          <div class="more-works-mini-grid">
+            <a class="more-works-mini-card" href="other-works.html#universal-payment">
+              <span class="more-works-mini-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20"/><path d="M6 15h4"/></svg>
+              </span>
+              <span class="more-works-mini-card__title">Member-Centric Payment Platform</span>
+              <span class="more-works-mini-card__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="more-works-mini-card" href="other-works.html#live-boarding-pass">
+              <span class="more-works-mini-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg>
+              </span>
+              <span class="more-works-mini-card__title">Live Digital Boarding Pass</span>
+              <span class="more-works-mini-card__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="more-works-mini-card" href="other-works.html#card-linked-earn">
+              <span class="more-works-mini-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              </span>
+              <span class="more-works-mini-card__title">Card-Linked Earn &amp; Partner Discovery</span>
+              <span class="more-works-mini-card__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="more-works-mini-card" href="other-works.html#year-end-review">
+              <span class="more-works-mini-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8"/><path d="M3.6 15h16.8"/><path d="M11.5 3a17 17 0 0 0 0 18"/><path d="M12.5 3a17 17 0 0 1 0 18"/></svg>
+              </span>
+              <span class="more-works-mini-card__title">Year-End Review Campaign</span>
+              <span class="more-works-mini-card__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="more-works-mini-card" href="other-works.html#biometric-kyc">
+              <span class="more-works-mini-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+              </span>
+              <span class="more-works-mini-card__title">Risk-Triggered Identity Verification</span>
+              <span class="more-works-mini-card__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="more-works-mini-card" href="other-works.html#embedded-travel-insurance">
+              <span class="more-works-mini-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10.06 10.06 0 0 0-20 0Z"/><path d="M12 12v8a2 2 0 0 0 4 0"/><path d="M12 2v1"/></svg>
+              </span>
+              <span class="more-works-mini-card__title">Embedded Travel Insurance</span>
+              <span class="more-works-mini-card__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Scope & Ecosystem at Cathay Pacific (Relocated below Case Studies per user note) -->
+    <section id="scope" class="section" aria-labelledby="scope-title">
+      <div class="container scope-layout">
+        <div class="scope-intro-split" data-reveal>
+          <div class="scope-intro-split__copy">
+            <div class="section-header">
+              <span class="eyebrow" data-i18n="home.scope.eyebrow">02 / Scope &amp; Ecosystem at Cathay Pacific</span>
+              <h2 id="scope-title" class="section-title" data-i18n="home.scope.title">Connecting Siloed Features into One Travel Journey</h2>
+            </div>
+
+            <blockquote class="quote-editorial" data-i18n="home.scope.quote">
+              “Transforming features into meaningful journeys and experiences for our passengers.”
+            </blockquote>
+
+            <p style="max-width: 68ch; color: var(--ink-secondary);" data-i18n="home.scope.intro">
+              In a big airline, different teams often focus on shipping individual features. My job—and my team’s biggest
+              value—is to connect those pieces into one smooth, end-to-end travel journey that actually makes sense to travelers.
+            </p>
+          </div>
+
+          <figure class="scope-intro-split__media">
+            <div class="case-doodle-stage scope-doodle-stage">
+              <img class="case-doodle-stage__layer" src="assets/images/scope-journey-base.png" alt="Editorial ink doodle of a curving runway connecting five travel journey stages—discovery, booking and payment, airport bag drop, inflight dining, and post-booking rewards—ending with an aircraft taking off upward" width="1272" height="848" loading="lazy">
+              <img class="case-doodle-stage__layer case-doodle-stage__layer--sj-b1" src="assets/images/scope-journey-b1.png" alt="" aria-hidden="true" width="1272" height="848" loading="lazy">
+              <img class="case-doodle-stage__layer case-doodle-stage__layer--sj-b2" src="assets/images/scope-journey-b2.png" alt="" aria-hidden="true" width="1272" height="848" loading="lazy">
+              <img class="case-doodle-stage__layer case-doodle-stage__layer--sj-b3" src="assets/images/scope-journey-b3.png" alt="" aria-hidden="true" width="1272" height="848" loading="lazy">
+              <img class="case-doodle-stage__layer case-doodle-stage__layer--sj-b4" src="assets/images/scope-journey-b4.png" alt="" aria-hidden="true" width="1272" height="848" loading="lazy">
+              <img class="case-doodle-stage__layer case-doodle-stage__layer--sj-b5" src="assets/images/scope-journey-b5.png" alt="" aria-hidden="true" width="1272" height="848" loading="lazy">
+              <img class="case-doodle-stage__layer case-doodle-stage__layer--sj-plane" src="assets/images/scope-journey-plane.png" alt="" aria-hidden="true" width="1272" height="848" loading="lazy">
+            </div>
+          </figure>
+        </div>
+
+        <div class="scope-showcase" data-reveal>
+          <article class="card scope-product-card">
+            <div class="scope-product-card__media">
+              <img src="assets/images/scope-cathay-app.png" alt="Cathay Pacific app screens showing Manage Booking, Upcoming Journey, and Member Profile" width="1024" height="682" loading="lazy">
+            </div>
+            <h3 class="scope-product-card__title" data-i18n="home.scope.p1.title">Cathay Pacific app</h3>
+          </article>
+
+          <article class="card scope-product-card">
+            <div class="scope-product-card__media">
+              <img src="assets/images/scope-asia-miles-app.png" alt="Asia Miles by Cathay app screens showing Member Status, Explore Offers, and Card-Linked Earn" width="1024" height="682" loading="lazy">
+            </div>
+            <h3 class="scope-product-card__title" data-i18n="home.scope.p2.title">Asia Miles by Cathay app</h3>
+          </article>
+
+          <article class="card scope-product-card scope-product-card--channels">
+            <span class="scope-channel-eyebrow" data-i18n="home.scope.p3.eyebrow">MORE TOUCHPOINTS</span>
+            <ul class="scope-channel-list">
+              <li data-i18n="home.scope.p3.c1">Web platform</li>
+              <li data-i18n="home.scope.p3.c2">Selected WeChat miniprogram</li>
+              <li data-i18n="home.scope.p3.c3">Physical kiosks in airport and lounges</li>
+            </ul>
+            <h3 class="scope-product-card__title" data-i18n="home.scope.p3.title">Web, Mini Program &amp; Airport Kiosks</h3>
+          </article>
+        </div>
+
+        <div class="scope-columns" data-reveal>
+          <div class="card">
+            <h3 style="font-size: var(--text-lg); margin-bottom: 1rem;" data-i18n="home.scope.teamTitle">Team &amp; Scope</h3>
+            <ul class="detail-list">
+              <li data-i18n-html="home.scope.team.b1">
+                <strong>Team:</strong> Led 10 designers across 5 product teams, overseeing 2 core apps (2M+ combined MAU) and web.
+              </li>
+              <li data-i18n-html="home.scope.team.b2">
+                <strong>Journeys Covered:</strong> Designed the end-to-end travel journey across Discovery, Booking, Payments, Post-Booking, Airport &amp; Inflight Experience, and Membership &amp; Rewards.
+              </li>
+              <li data-i18n-html="home.scope.team.b3">
+                <strong>Areas of Work:</strong> Handled complex domains including flight booking, payments, travel insurance, biometrics, identity verification (KYC), loyalty programs, and flight disruption management.
+              </li>
+            </ul>
+          </div>
+
+          <div class="card scope-resp-card">
+            <div>
+              <h3 style="font-size: var(--text-lg); margin-bottom: 1rem;" data-i18n="home.scope.respTitle">Key Responsibilities</h3>
+              <ul class="tag-list" aria-label="Key responsibilities">
+                <li class="tag" data-i18n="home.scope.resp.t1">User Research &amp; Problem Framing</li>
+                <li class="tag" data-i18n="home.scope.resp.t2">Product Discovery &amp; PRDs</li>
+                <li class="tag" data-i18n="home.scope.resp.t3">System &amp; Journey Architecture</li>
+                <li class="tag" data-i18n="home.scope.resp.t4">End-to-End UX/UI Delivery</li>
+                <li class="tag" data-i18n="home.scope.resp.t5">Usability Testing &amp; Validation</li>
+                <li class="tag" data-i18n="home.scope.resp.t6">O2O Service Design</li>
+                <li class="tag" data-i18n="home.scope.resp.t7">Stakeholder Alignment</li>
+              </ul>
+            </div>
+            <div class="scope-resp-note">
+              <span data-i18n="home.scope.resp.note">Also leading people, design systems &amp; governance</span>
+              <a class="scope-resp-link" href="#leadership">
+                <span data-i18n="home.scope.resp.link">View Leadership &amp; Scaling Design</span>
+                <span class="scope-resp-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Ecosystem (NDA-Safe Overview) -->
+        <figure class="diagram-frame" data-reveal>
+          <svg viewBox="0 0 920 350" width="100%" role="img" aria-labelledby="ecosystem-diagram-title ecosystem-diagram-desc">
+            <title id="ecosystem-diagram-title">NDA-Safe Product Ecosystem Overview</title>
+            <desc id="ecosystem-diagram-desc">Diagram showing six end-to-end passenger journey stages connected across three core pillars—Booking, In-Journey Service, and Membership and Rewards—supported by Design System, Governance, and WCAG Accessibility foundations.</desc>
+
+            <!-- Top Journey Ribbon -->
+            <text x="20" y="24" font-family="Satoshi, sans-serif" font-size="11" font-weight="600" class="svg-text-accent">END-TO-END PASSENGER JOURNEY (2 CORE APPS + WEB)</text>
+
+            <g transform="translate(20, 40)">
+              <rect x="0" y="0" width="136" height="44" rx="8" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+              <text x="68" y="27" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="12" font-weight="600" class="svg-text-primary">1. Discovery</text>
+
+              <rect x="148" y="0" width="136" height="44" rx="8" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+              <text x="216" y="27" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="12" font-weight="600" class="svg-text-primary">2. Booking</text>
+
+              <rect x="296" y="0" width="136" height="44" rx="8" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+              <text x="364" y="27" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="12" font-weight="600" class="svg-text-primary">3. Payments</text>
+
+              <rect x="444" y="0" width="136" height="44" rx="8" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+              <text x="512" y="27" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="12" font-weight="600" class="svg-text-primary">4. Post-Booking</text>
+
+              <rect x="592" y="0" width="144" height="44" rx="8" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+              <text x="664" y="27" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="12" font-weight="600" class="svg-text-primary">5. Airport &amp; Inflight</text>
+
+              <rect x="748" y="0" width="132" height="44" rx="8" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+              <text x="814" y="27" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="12" font-weight="600" class="svg-text-primary">6. Rewards</text>
+            </g>
+
+            <!-- Connectors -->
+            <line x1="160" y1="84" x2="160" y2="112" class="svg-stroke-accent" stroke-width="1.4" stroke-dasharray="3 3"/>
+            <line x1="460" y1="84" x2="460" y2="112" class="svg-stroke-accent" stroke-width="1.4" stroke-dasharray="3 3"/>
+            <line x1="760" y1="84" x2="760" y2="112" class="svg-stroke-accent" stroke-width="1.4" stroke-dasharray="3 3"/>
+
+            <!-- Three Core Pillars -->
+            <g transform="translate(20, 114)">
+              <rect x="0" y="0" width="280" height="124" rx="12" class="svg-canvas svg-stroke-border" stroke-width="1.3"/>
+              <text x="20" y="28" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">PILLAR 01</text>
+              <text x="20" y="50" font-family="Satoshi, sans-serif" font-size="16" font-weight="700" class="svg-text-primary">Booking</text>
+              <text x="20" y="75" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Flight Search &amp; Fare Selection</text>
+              <text x="20" y="95" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Payments &amp; Travel Insurance</text>
+              <text x="20" y="113" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Ancillaries &amp; Pre-trip Prep</text>
+
+              <rect x="300" y="0" width="280" height="124" rx="12" class="svg-accent-tint svg-stroke-accent" stroke-width="1.5"/>
+              <text x="320" y="28" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">PILLAR 02</text>
+              <text x="320" y="50" font-family="Satoshi, sans-serif" font-size="16" font-weight="700" class="svg-text-primary">In-Journey Service</text>
+              <text x="320" y="75" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Biometrics, KYC &amp; Flight Token</text>
+              <text x="320" y="95" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Disruption Management &amp; Alerts</text>
+              <text x="320" y="113" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Airport Bag Drop &amp; Inflight Wi-Fi</text>
+
+              <rect x="600" y="0" width="280" height="124" rx="12" class="svg-canvas svg-stroke-border" stroke-width="1.3"/>
+              <text x="620" y="28" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">PILLAR 03</text>
+              <text x="620" y="50" font-family="Satoshi, sans-serif" font-size="16" font-weight="700" class="svg-text-primary">Membership &amp; Rewards</text>
+              <text x="620" y="75" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Unified Digital Voucher Platform</text>
+              <text x="620" y="95" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Loyalty Tier &amp; Lounge Entitlements</text>
+              <text x="620" y="113" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Member-First Sign-up Loops</text>
+            </g>
+
+            <!-- Shared Principles Foundation -->
+            <g transform="translate(20, 260)">
+              <rect x="0" y="0" width="880" height="70" rx="12" class="svg-subtle svg-stroke-accent" stroke-width="1.2"/>
+              <text x="20" y="26" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">SHARED PRINCIPLES CONNECTING ALL 5 PRODUCT TEAMS</text>
+              <text x="20" y="49" font-family="Satoshi, sans-serif" font-size="13" font-weight="600" class="svg-text-primary">Cross-Platform Design System</text>
+              <text x="255" y="49" font-family="Satoshi, sans-serif" font-size="13" class="svg-text-muted">·</text>
+              <text x="275" y="49" font-family="Satoshi, sans-serif" font-size="13" font-weight="600" class="svg-text-primary">Design Governance &amp; Critiques</text>
+              <text x="525" y="49" font-family="Satoshi, sans-serif" font-size="13" class="svg-text-muted">·</text>
+              <text x="545" y="49" font-family="Satoshi, sans-serif" font-size="13" font-weight="600" class="svg-text-primary">WCAG Accessibility</text>
+              <text x="705" y="49" font-family="Satoshi, sans-serif" font-size="13" class="svg-text-muted">·</text>
+              <text x="725" y="49" font-family="Satoshi, sans-serif" font-size="13" font-weight="600" class="svg-text-primary">Practical AI Ops</text>
+            </g>
+          </svg>
+          <figcaption class="diagram-caption">
+            <span data-i18n="home.scope.diagramCapLeft">Product Ecosystem (NDA-Safe Overview)</span>
+            <span data-i18n="home.scope.diagramCapRight">3 Pillars · 6 Journey Stages · Unified Governance</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. Leadership & Scaling Design -->
+    <section id="leadership" class="section" aria-labelledby="leadership-title">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow" data-i18n="home.leadership.eyebrow">03 / Leadership &amp; Scaling Design</span>
+          <h2 id="leadership-title" class="section-title" data-i18n="home.leadership.title">Building Teams &amp; Systems That Deliver at Scale</h2>
+          <p class="section-subtitle" data-i18n="home.leadership.subtitle">
+            Great design at scale isn't about one person doing everything—it's about building a team and a system that consistently deliver great work.
+          </p>
+        </div>
+
+        <div class="leadership-grid">
+          <article class="card leadership-card" data-reveal>
+            <div class="leadership-card__header">
+              <div class="leadership-card__heading">
+                <span class="leadership-card__num" data-i18n="home.leadership.l1.num">MINDSET &amp; CRAFT</span>
+                <h3 class="leadership-card__title" data-i18n="home.leadership.l1.title">Leading by Example</h3>
+              </div>
+              <span class="leadership-card__badge" aria-hidden="true">
+                <img src="assets/images/leadership-doodle-1.png" alt="" width="355" height="355" loading="lazy">
+              </span>
+            </div>
+            <p class="leadership-card__body" data-i18n="home.leadership.l1.body">
+              Modeled the mindset I expected from my team—demonstrating in practice how to dig past surface requests to frame the real problem, build trust with business stakeholders, and pitch bold, evidence-backed ideas.
+            </p>
+          </article>
+
+          <article class="card leadership-card" data-reveal>
+            <div class="leadership-card__header">
+              <div class="leadership-card__heading">
+                <span class="leadership-card__num" data-i18n="home.leadership.l2.num">PEOPLE &amp; CULTURE</span>
+                <h3 class="leadership-card__title" data-i18n="home.leadership.l2.title">Growing People &amp; Culture</h3>
+              </div>
+              <span class="leadership-card__badge" aria-hidden="true">
+                <img src="assets/images/leadership-doodle-2.png" alt="" width="360" height="360" loading="lazy">
+              </span>
+            </div>
+            <p class="leadership-card__body" data-i18n="home.leadership.l2.body">
+              Led 10 designers across 5 product teams—using regular 1-on-1s and open Design Critiques to empower them to make bold, logical design decisions and partner directly with business stakeholders with confidence.
+            </p>
+          </article>
+
+          <article class="card leadership-card" data-reveal>
+            <div class="leadership-card__header">
+              <div class="leadership-card__heading">
+                <span class="leadership-card__num" data-i18n="home.leadership.l3.num">SYSTEMS &amp; WORKFLOWS</span>
+                <h3 class="leadership-card__title" data-i18n="home.leadership.l3.title">Design System &amp; Practice</h3>
+              </div>
+              <span class="leadership-card__badge" aria-hidden="true">
+                <img src="assets/images/leadership-doodle-3.png" alt="" width="356" height="356" loading="lazy">
+              </span>
+            </div>
+            <p class="leadership-card__body" data-i18n="home.leadership.l3.body">
+              Drove adoption of our cross-platform design system while standardizing team workflows—balancing brand consistency and component reusability with the flexibility product squads need to solve unique problems fast.
+            </p>
+          </article>
+
+          <article class="card leadership-card" data-reveal>
+            <div class="leadership-card__header">
+              <div class="leadership-card__heading">
+                <span class="leadership-card__num" data-i18n="home.leadership.l4.num">QUALITY AT SCALE</span>
+                <h3 class="leadership-card__title" data-i18n="home.leadership.l4.title">Design Governance</h3>
+              </div>
+              <span class="leadership-card__badge" aria-hidden="true">
+                <img src="assets/images/leadership-doodle-4.png" alt="" width="347" height="347" loading="lazy">
+              </span>
+            </div>
+            <p class="leadership-card__body" data-i18n="home.leadership.l4.body">
+              Navigated enterprise complexity across multi-owner journeys through structured cross-squad reviews—consolidating stakeholder feedback into clear docs and tracked follow-ups so squads kept velocity and shipped one cohesive UX.
+            </p>
+          </article>
+
+          <article class="card leadership-card leadership-card--wide" data-reveal>
+            <div class="leadership-card__header">
+              <div class="leadership-card__heading">
+                <span class="leadership-card__num" data-i18n="home.leadership.l5.num">INCLUSIVE DESIGN</span>
+                <h3 class="leadership-card__title" data-i18n="home.leadership.l5.title">Accessibility (WCAG) as a Shared Standard</h3>
+              </div>
+              <span class="leadership-card__badge" aria-hidden="true">
+                <img src="assets/images/leadership-doodle-5.png" alt="" width="304" height="304" loading="lazy">
+              </span>
+            </div>
+            <p class="leadership-card__body" data-i18n="home.leadership.l5.body">
+              In aviation, accessibility isn’t a nice-to-have—it is essential for serving all passengers and meeting strict industry standards. Beyond ensuring our designs meet WCAG guidelines, I worked closely with Tech, Product, and Business teams to help them understand why it matters. This shifted accessibility from a last-minute design checklist to a shared responsibility across the whole product lifecycle.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. AI Adoption in Design -->
+    <section id="ai" class="section" aria-labelledby="ai-title">
+      <div class="container" style="display: grid; gap: 2rem;">
+        <div class="section-header" style="margin-bottom: 0;" data-reveal>
+          <span class="eyebrow" data-i18n="home.ai.eyebrow">04 / AI Adoption in Design</span>
+          <h2 id="ai-title" class="section-title" data-i18n="home.ai.title">Practical AI Workflows for Human-Centered Teams</h2>
+        </div>
+
+        <blockquote class="quote-editorial" data-reveal data-i18n="home.ai.quote">
+          “Experience design by humans, for humans—elevated by AI.”
+        </blockquote>
+
+        <p style="max-width: 68ch; color: var(--ink-secondary);" data-reveal data-i18n="home.ai.intro">
+          My view on AI is simple: we can't hand human-centered design over to AI. Talking to users, observing real behavior, and crafting thoughtful interactions must be led by humans. Where AI shines is removing bottlenecks and speeding up execution.
+        </p>
+
+        <div class="ai-grid">
+          <article class="card ai-case" data-reveal>
+            <span class="ai-stat-pill" data-i18n="home.ai.c1.pill">90% Reduction in Copywriting &amp; Approval Time</span>
+            <h3 style="font-size: var(--text-xl); font-weight: 700;" data-i18n="home.ai.c1.title">Case 1: Brand UX Copywriting RAG Agent</h3>
+            <ul class="detail-list">
+              <li data-i18n-html="home.ai.c1.b1">
+                <strong>The Problem:</strong> Not every designer or PM is a strong writer, and our Brand team didn't have enough bandwidth to review every screen. Getting good tri-lingual copy (Traditional Chinese, Simplified Chinese, and English) was a major bottleneck.
+              </li>
+              <li data-i18n-html="home.ai.c1.b2">
+                <strong>Solution:</strong> Built a custom brand UX copywriting RAG agent trained on our brand guidelines, UX writing best practices, and localized terms—helping teams generate on-brand, tri-lingual UX copy in seconds.
+              </li>
+              <li data-i18n-html="home.ai.c1.b3">
+                <strong>The Outcome:</strong> Cut tri-lingual copywriting and approval time by 90%, while making copy significantly more consistent across all products.
+              </li>
+            </ul>
+
+            <div class="diagram-frame" style="padding: 1rem;">
+              <svg viewBox="0 0 540 104" width="100%" role="img" aria-label="Brand UX Copywriting RAG Agent workflow">
+                <rect x="6" y="16" width="144" height="72" rx="8" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+                <text x="78" y="42" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="600" class="svg-text-accent">KNOWLEDGE BASE</text>
+                <text x="78" y="60" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="10.5" class="svg-text-primary">Brand Tone · UX Rules</text>
+                <text x="78" y="75" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="10" class="svg-text-muted">TC / SC / EN Glossary</text>
+
+                <line x1="150" y1="52" x2="186" y2="52" class="svg-stroke-accent" stroke-width="1.5"/>
+                <polygon points="184,48 192,52 184,56" class="svg-accent"/>
+
+                <rect x="194" y="16" width="144" height="72" rx="8" class="svg-accent-tint svg-stroke-accent" stroke-width="1.4"/>
+                <text x="266" y="42" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-accent">RAG AGENT</text>
+                <text x="266" y="60" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="600" class="svg-text-primary">Context Retrieval</text>
+                <text x="266" y="75" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="10" class="svg-text-secondary">On-brand synthesis</text>
+
+                <line x1="338" y1="52" x2="374" y2="52" class="svg-stroke-accent" stroke-width="1.5"/>
+                <polygon points="372,48 380,52 372,56" class="svg-accent"/>
+
+                <rect x="382" y="16" width="152" height="72" rx="8" class="svg-surface svg-stroke-border" stroke-width="1.2"/>
+                <text x="458" y="42" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="600" class="svg-text-primary">TRI-LINGUAL OUTPUT</text>
+                <text x="458" y="60" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="600" class="svg-text-primary">繁 / 简 / EN Ready</text>
+                <text x="458" y="75" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="9.5" class="svg-text-accent">90% Faster</text>
+              </svg>
+            </div>
+          </article>
+
+          <article class="card ai-case" data-reveal>
+            <span class="ai-stat-pill" data-i18n="home.ai.c2.pill">Earlier Real-User Validation</span>
+            <h3 style="font-size: var(--text-xl); font-weight: 700;" data-i18n="home.ai.c2.title">Case 2: Faster Exploration with Figma Make AI</h3>
+            <p style="color: var(--ink-secondary); font-size: var(--text-sm); line-height: 1.65;" data-i18n="home.ai.c2.body">
+              Integrated Figma Make AI into our daily workflow to turn rough ideas into interactive prototypes quickly—allowing us to test concepts with real users much earlier in the process.
+            </p>
+            <div style="margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--border-hairline); display: grid; gap: 0.5rem;">
+              <span class="eyebrow" data-i18n="home.ai.c2.principleLabel">Design Principle</span>
+              <p style="font-size: var(--text-sm); color: var(--ink-secondary);" data-i18n="home.ai.c2.principleBody">
+                Humans lead empathy, synthesis, and interaction craft; AI accelerates drafting, localization, and early interactive validation.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Earlier Career: Digital Content & Lifestyle -->
+    <section id="earlier-career" class="section" aria-labelledby="earlier-title">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow" data-i18n="home.earlier.eyebrow">05 / Earlier Career Foundation</span>
+          <h2 id="earlier-title" class="section-title" data-i18n="home.earlier.title">Digital Content &amp; Lifestyle</h2>
+        </div>
+
+        <article class="card earlier-card" data-reveal>
+          <div class="earlier-card__meta">
+            <span class="earlier-card__years" data-i18n="home.earlier.years">2016 – 2018</span>
+            <h3 class="earlier-card__org" data-i18n="home.earlier.org">Hong Kong Economic Times — U Lifestyle</h3>
+            <p class="earlier-card__sub" data-i18n="home.earlier.sub">5 Online Platforms · 2M+ Followers</p>
+          </div>
+
+          <div style="display: grid; gap: 0.9rem; color: var(--ink-secondary);">
+            <p data-i18n="home.earlier.p1">
+              Before spending 8 years in aviation, I started my UX/UI journey building U Lifestyle, an online lifestyle content platform under the Hong Kong Economic Times (5 online platforms, 2M+ followers). My main focus was designing an engaging content experience and integrating social media channels to improve UX, SEO performance, and reader engagement.
+            </p>
+            <p data-i18n="home.earlier.p2">
+              That early foundation taught me how to balance reader experience with commercial goals—a mindset I still rely on today when designing complex, content-heavy journeys.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. CV & Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow" data-i18n="home.cv.eyebrow">06 / CV &amp; Contact</span>
+          <h2 id="contact-title" class="section-title" data-i18n="home.cv.title">Experience Timeline &amp; Get in Touch</h2>
+        </div>
+
+        <div class="cv-grid">
+          <!-- Experience & Skills -->
+          <div class="card" style="display: grid; gap: 2rem;" data-reveal>
+            <div class="timeline">
+              <div class="timeline-group">
+                <div class="timeline-group__org">
+                  <h3 data-i18n="home.cv.org1">Cathay Pacific Airways</h3>
+                  <span class="timeline-group__loc" data-i18n="home.cv.loc">Hong Kong</span>
+                </div>
+                <ul class="role-list">
+                  <li class="role-item">
+                    <span class="role-item__title" data-i18n="home.cv.r1">Design Lead, Digital Experience</span>
+                    <span class="role-item__dates">Aug 2025 – Nov 2026</span>
+                  </li>
+                  <li class="role-item">
+                    <span class="role-item__title" data-i18n="home.cv.r2">Senior UX Designer, Digital Experience</span>
+                    <span class="role-item__dates">Jan 2024 – Jul 2025</span>
+                  </li>
+                  <li class="role-item">
+                    <span class="role-item__title" data-i18n="home.cv.r3">UX Designer, Digital Experience</span>
+                    <span class="role-item__dates">Sep 2022 – Dec 2023</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="timeline-group">
+                <div class="timeline-group__org">
+                  <h3 data-i18n="home.cv.org2">Accenture (Dedicated to Cathay Pacific)</h3>
+                  <span class="timeline-group__loc" data-i18n="home.cv.loc">Hong Kong</span>
+                </div>
+                <ul class="role-list">
+                  <li class="role-item">
+                    <span class="role-item__title" data-i18n="home.cv.r4">Senior Interaction Design Analyst</span>
+                    <span class="role-item__dates">Dec 2019 – Sep 2022</span>
+                  </li>
+                  <li class="role-item">
+                    <span class="role-item__title" data-i18n="home.cv.r5">Interaction Design Analyst</span>
+                    <span class="role-item__dates">Sep 2018 – Nov 2019</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="timeline-group">
+                <div class="timeline-group__org">
+                  <h3 data-i18n="home.cv.org3">Hong Kong Economic Times Limited</h3>
+                  <span class="timeline-group__loc" data-i18n="home.cv.loc">Hong Kong</span>
+                </div>
+                <ul class="role-list">
+                  <li class="role-item">
+                    <span class="role-item__title" data-i18n="home.cv.r6">Senior UX Designer, U Lifestyle</span>
+                    <span class="role-item__dates">Sep 2017 – Sep 2018</span>
+                  </li>
+                  <li class="role-item">
+                    <span class="role-item__title" data-i18n="home.cv.r7">UX Designer, U Lifestyle</span>
+                    <span class="role-item__dates">Sep 2016 – Aug 2017</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div style="padding-top: 1.25rem; border-top: 1px solid var(--border-hairline); display: grid; gap: 0.75rem;">
+              <h3 style="font-size: var(--text-sm); font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted);" data-i18n="home.cv.skillsTitle">Core Skills &amp; Tools</h3>
+              <ul class="tag-list">
+                <li class="tag tag--accent">Design Leadership</li>
+                <li class="tag">Service Design (O2O)</li>
+                <li class="tag">Design Systems &amp; Governance</li>
+                <li class="tag">Accessibility (WCAG)</li>
+                <li class="tag">Product Strategy &amp; PRD</li>
+                <li class="tag">User Research &amp; Testing</li>
+                <li class="tag">Stakeholder Alignment</li>
+                <li class="tag tag--accent">AI Workflows &amp; RAG Prototyping</li>
+                <li class="tag">Figma</li>
+                <li class="tag">Figma Make AI</li>
+                <li class="tag">Sketch</li>
+                <li class="tag">Adobe Creative Suite</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contact Panel -->
+          <aside class="card contact-panel" data-reveal aria-label="Direct contact information">
+            <div>
+              <span class="eyebrow" data-i18n="home.contact.eyebrow">Direct Contact</span>
+              <h3 style="font-size: var(--text-xl); margin-top: 0.5rem;" data-i18n="home.contact.heading">Let’s build clear journeys together.</h3>
+            </div>
+
+            <div>
+              <div class="contact-row">
+                <span class="contact-row__label" data-i18n="home.contact.emailLabel">Email</span>
+                <span class="contact-row__val" style="display: inline-flex; align-items: center; gap: 0.5rem;">
+                  <a href="mailto:bryanng929@gmail.com">bryanng929@gmail.com</a>
+                  <button class="btn btn--secondary btn--sm" type="button" data-copy="bryanng929@gmail.com" data-i18n="ui.copy">Copy</button>
+                </span>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row__label" data-i18n="home.contact.phoneLabel">Phone</span>
+                <span class="contact-row__val">
+                  <a href="tel:+85262880929">(+852) 6288 0929</a>
+                </span>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row__label" data-i18n="home.contact.locLabel">Location</span>
+                <span class="contact-row__val" data-i18n="home.contact.locVal">Hong Kong</span>
+              </div>
+
+              <div class="contact-row" data-draft="true">
+                <span class="contact-row__label" data-i18n="home.contact.linksLabel">Links</span>
+                <span class="draft-inline" data-i18n="home.contact.linksDraft">[Insert: LinkedIn / Website]</span>
+              </div>
+            </div>
+
+            <a class="btn btn--primary" href="mailto:bryanng929@gmail.com" data-i18n="home.contact.cta">Send an Email</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span data-i18n="ui.footer.copy">© 2026 Bryan Ng · Product Design Lead · Hong Kong</span>
+      <div class="footer-actions">
+        <button class="btn btn--secondary btn--sm" type="button" data-drafts-toggle aria-pressed="false">
+          Hide [待補] Drafts
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/i18n.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>

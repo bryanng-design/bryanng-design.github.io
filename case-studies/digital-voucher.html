@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" data-page-title-key="case2.meta.title" data-page-desc-key="case2.meta.description">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Voucher Platform — Bryan Ng</title>
+  <meta name="description" content="System thinking and stakeholder alignment case study: unifying 30+ fragmented upgrade and lounge passes into one digital voucher platform.">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('bryanng-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+        var lang = localStorage.getItem('bryanng-lang');
+        if (lang === 'zh-CN') {
+          document.documentElement.setAttribute('lang', 'zh-CN');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="../styles/components.css">
+  <link rel="stylesheet" href="../styles/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="ui.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <span class="brand__mark" aria-hidden="true">BN</span>
+        <span class="brand__meta">
+          <span class="brand__name">Bryan Ng</span>
+          <span class="brand__role" data-i18n="ui.brand.role">Product Design Lead</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a class="nav-link" href="../index.html#work" aria-current="page" data-i18n="ui.nav.work">Work</a>
+        <a class="nav-link" href="../index.html#scope" data-i18n="ui.nav.scope">Scope</a>
+        <a class="nav-link" href="../index.html#leadership" data-i18n="ui.nav.leadership">Leadership</a>
+        <a class="nav-link" href="../index.html#ai" data-i18n="ui.nav.ai">AI Workflows</a>
+        <a class="nav-link" href="../index.html#contact" data-i18n="ui.nav.contact">CV &amp; Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button class="icon-btn" type="button" data-lang-toggle aria-pressed="false" aria-label="切换至简体中文">
+          <span class="mono-num" data-lang-label>中</span>
+        </button>
+
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
+          <svg data-icon-moon width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg data-icon-sun hidden width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span data-theme-label>Dark</span>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-nav" data-mobile-nav aria-label="Mobile Navigation" aria-hidden="true">
+    <a class="nav-link" href="../index.html#work" data-i18n="ui.mobile.work">Selected Case Studies</a>
+    <a class="nav-link" href="../index.html#scope" data-i18n="ui.mobile.scope">Scope &amp; Ecosystem</a>
+    <a class="nav-link" href="../index.html#leadership" data-i18n="ui.mobile.leadership">Leadership &amp; Scaling Design</a>
+    <a class="nav-link" href="../index.html#ai" data-i18n="ui.mobile.ai">AI Adoption in Design</a>
+    <a class="nav-link" href="../index.html#contact" data-i18n="ui.mobile.contact">CV &amp; Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__top">
+          <a class="breadcrumb" href="../index.html#work" data-i18n="ui.case.back">← Back to Selected Work</a>
+          <img class="case-hero__brand-logo" src="../assets/images/cathay-logo.svg" alt="Cathay" width="124" height="30">
+        </div>
+        <div style="display: grid; gap: 1rem;">
+          <span class="eyebrow" data-i18n="case2.eyebrow">Case Study 03 / 04 · Platform Consolidation</span>
+          <h1 class="case-hero__title" data-i18n="case2.title">Digital Voucher Platform</h1>
+          <p class="section-subtitle" style="max-width: 62ch;" data-i18n="case2.subtitle">
+            Consolidated 30+ fragmented upgrade and lounge voucher types—spanning members, partners, and internal staff—into a single digital platform.
+          </p>
+          <ul class="tag-list">
+            <li class="tag tag--accent" data-i18n="case2.t1">Complex Business Logic</li>
+            <li class="tag" data-i18n="case2.t2">System Thinking</li>
+            <li class="tag" data-i18n="case2.t3">Stakeholder Alignment</li>
+          </ul>
+        </div>
+
+        <figure class="case-hero-media">
+          <div class="case-hero-media__frame case-hero-media__frame--filled">
+            <img src="../assets/images/digital-voucher-hero.jpg" alt="iPhone resting on a warm marble airport lounge table beside a cup of tea and passport, displaying a digital Business Class Lounge QR voucher" width="1344" height="756" loading="eager">
+            <span class="voucher-screen-stage" data-voucher-stage aria-hidden="true">
+              <span class="voucher-screen-stage__canvas">
+                <span class="voucher-screen-warp">
+                  <span class="voucher-screen-track">
+                    <img class="voucher-screen-slide" src="../assets/images/voucher-screen-1-list.jpg" alt="">
+                    <img class="voucher-screen-slide" src="../assets/images/voucher-screen-2-qr.jpg" alt="">
+                  </span>
+                  <span class="voucher-screen-island"></span>
+                  <span class="voucher-screen-glare"></span>
+                </span>
+              </span>
+            </span>
+          </div>
+        </figure>
+
+        <div class="case-meta-bar">
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case2.m1.label">Challenge Scale</span>
+            <span class="case-meta-item__val" data-i18n="case2.m1.val">30+ Upgrade &amp; Lounge Pass Types</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case2.m2.label">Alignment</span>
+            <span class="case-meta-item__val" data-i18n="case2.m2.val">Business Units × Frontline Operations × Tech</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case2.m3.label">Architecture</span>
+            <span class="case-meta-item__val" data-i18n="case2.m3.val">1 Extensible Digital Voucher Platform</span>
+          </div>
+        </div>
+
+        <div class="journey-bar case-journey-bar" aria-label="End-to-end journey coverage">
+          <span class="journey-bar__label">Journey Coverage</span>
+          <ol class="journey-bar__steps">
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Everyday Discovery</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Booking &amp; Payment</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Post-Booking</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Day of Travel</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Inflight</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Arrival &amp; Post-Trip</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Loyalty Engagement</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <article class="container case-article">
+      <section class="case-block case-block--full case-split" data-reveal>
+        <span class="case-block__label" data-i18n="case2.s1.label">01 · The Challenge</span>
+        <div class="case-split__copy">
+          <h2 data-i18n="case2.s1.title">30+ voucher types across online and offline channels</h2>
+          <p data-i18n="case2.s1.body">
+            Flight upgrades and lounge passes were among Cathay’s most common rewards for loyalty members, external
+            partners, and internal staff. Over time, more than 30 distinct voucher types had accumulated across
+            different business owners—each with its own legacy SOP, backend rules, and inconsistent online or offline
+            redemption steps. Passengers struggled to figure out how to redeem their perks, creating heavy service
+            pressure for frontline airport and call center staff. How could we untangle this multi-owner,
+            online-to-offline complexity into one consistent digital experience?
+          </p>
+        </div>
+
+        <figure class="case-doodle-illustration case-split__media">
+          <div class="case-doodle-stage">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--vouchers" src="../assets/images/digital-voucher-doodle-vouchers.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer" src="../assets/images/digital-voucher-doodle-base.png" alt="Editorial ink doodle illustration of a confused traveler holding a fan of five paper vouchers while trying to decide between a cabin upgrade and airport lounge entry" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dv-thought" src="../assets/images/digital-voucher-doodle-thought.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dv-upgrade" src="../assets/images/digital-voucher-doodle-upgrade.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dv-lounge" src="../assets/images/digital-voucher-doodle-lounge.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+          </div>
+        </figure>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case2.s2.label">02 · What I Did</span>
+        <h2 data-i18n="case2.s2.title">Forming a design task force, unifying business logic, and aligning SOPs</h2>
+        <ul class="case-bullets">
+          <li data-i18n-html="case2.s2.b1">
+            <strong>Formed &amp; led a 3-designer task force:</strong> Brought together 2 designers across product squads
+            under my guidance to audit all 30+ voucher variants, eligibility conditions, and online/offline edge
+            cases—abstracting them into a unified taxonomy and reusable digital voucher model.
+          </li>
+          <li data-i18n-html="case2.s2.b2">
+            <strong>Aligned multiple departments:</strong> Partnered with loyalty, commercial, airport, and lounge
+            operations teams to rethink legacy SOPs—shifting workflows from "how internal systems operate" to "what is
+            easiest for the passenger."
+          </li>
+          <li data-i18n-html="case2.s2.b3">
+            <strong>Built for future scale:</strong> Guided the task force to translate the unified voucher architecture
+            into modular UI patterns, enabling the business to launch new member perks and partner offers without custom
+            engineering or one-off flows.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Visuals: Interactive Before / After Flow + NDA-Safe UI -->
+      <section class="case-block case-block--full" data-tabs-root data-reveal>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem;">
+          <div style="display: grid; gap: 0.5rem;">
+            <span class="case-block__label" data-i18n="case2.s3.label">03 · Before / After Architecture &amp; UI (NDA-Safe)</span>
+            <h2 data-i18n="case2.s3.title">Simplifying 30+ scattered SOPs into 1 unified platform</h2>
+          </div>
+
+          <div class="tab-group" role="tablist" aria-label="Before and after architecture view">
+            <button class="tab-btn" type="button" role="tab" id="tab-voucher-after" aria-controls="panel-voucher-after" aria-selected="true" data-i18n="case2.s3.tabAfter">
+              After: 1 Unified Platform
+            </button>
+            <button class="tab-btn" type="button" role="tab" id="tab-voucher-before" aria-controls="panel-voucher-before" aria-selected="false" tabindex="-1" data-i18n="case2.s3.tabBefore">
+              Before: 30+ Scattered SOPs
+            </button>
+          </div>
+        </div>
+
+        <div id="panel-voucher-after" class="tab-panel" role="tabpanel" aria-labelledby="tab-voucher-after">
+          <figure class="diagram-frame">
+            <svg viewBox="0 0 920 340" width="100%" role="img" aria-label="Unified digital voucher platform architecture and passenger wallet wireframe">
+              <text x="20" y="26" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">AFTER · UNIFIED SYSTEM &amp; EXTENSIBLE PASSENGER WALLET</text>
+
+              <g transform="translate(20, 46)">
+                <rect x="0" y="0" width="260" height="248" rx="12" class="svg-subtle svg-stroke-border" stroke-width="1.2"/>
+                <text x="18" y="28" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">SHARED PATTERN SCHEMA</text>
+                <rect x="18" y="46" width="224" height="44" rx="8" class="svg-surface svg-stroke-hairline" stroke-width="1"/>
+                <text x="32" y="73" font-family="Satoshi, sans-serif" font-size="12" font-weight="600" class="svg-text-primary">1. Eligibility &amp; Tier Rules</text>
+
+                <rect x="18" y="102" width="224" height="44" rx="8" class="svg-surface svg-stroke-hairline" stroke-width="1"/>
+                <text x="32" y="129" font-family="Satoshi, sans-serif" font-size="12" font-weight="600" class="svg-text-primary">2. Transfer / Guest Policy</text>
+
+                <rect x="18" y="158" width="224" height="44" rx="8" class="svg-surface svg-stroke-hairline" stroke-width="1"/>
+                <text x="32" y="185" font-family="Satoshi, sans-serif" font-size="12" font-weight="600" class="svg-text-primary">3. Redemption &amp; Expiry State</text>
+
+                <text x="18" y="228" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-muted">+ Plug-and-play partner perks</text>
+              </g>
+
+              <line x1="280" y1="170" x2="322" y2="170" class="svg-stroke-accent" stroke-width="1.6"/>
+              <polygon points="320,165 329,170 320,175" class="svg-accent"/>
+
+              <g transform="translate(334, 46)">
+                <rect x="0" y="0" width="290" height="248" rx="14" class="svg-accent-tint svg-stroke-accent" stroke-width="1.4"/>
+                <text x="20" y="28" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">PASSENGER UI (NDA-SAFE)</text>
+
+                <rect x="20" y="46" width="250" height="106" rx="10" class="svg-surface svg-stroke-hairline" stroke-width="1"/>
+                <rect x="34" y="60" width="76" height="20" rx="10" class="svg-accent-tint"/>
+                <text x="72" y="74" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-accent">AVAILABLE</text>
+                <text x="34" y="102" font-family="Satoshi, sans-serif" font-size="14" font-weight="700" class="svg-text-primary">Lounge Access Pass</text>
+                <text x="34" y="121" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-secondary">Valid through Dec 2026 · 1 Guest</text>
+                <text x="34" y="139" font-family="Satoshi, sans-serif" font-size="10" class="svg-text-accent">Redeem with Boarding Pass →</text>
+
+                <rect x="20" y="164" width="250" height="64" rx="10" class="svg-surface svg-stroke-hairline" stroke-width="1"/>
+                <text x="34" y="190" font-family="Satoshi, sans-serif" font-size="13" font-weight="700" class="svg-text-primary">Cabin Upgrade Voucher</text>
+                <text x="34" y="210" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-muted">Applies automatically in Manage Booking</text>
+              </g>
+
+              <line x1="624" y1="170" x2="666" y2="170" class="svg-stroke-accent" stroke-width="1.6"/>
+              <polygon points="664,165 673,170 664,175" class="svg-accent"/>
+
+              <g transform="translate(678, 46)">
+                <rect x="0" y="0" width="222" height="248" rx="12" class="svg-canvas svg-stroke-border" stroke-width="1.2"/>
+                <text x="18" y="28" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">FRONTLINE &amp; OPS</text>
+                <text x="18" y="62" font-family="Satoshi, sans-serif" font-size="15" font-weight="700" class="svg-text-primary">Single SOP</text>
+                <text x="18" y="84" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">Consistent states across</text>
+                <text x="18" y="102" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">app, web, and lounge</text>
+                <text x="18" y="120" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">check-in desks.</text>
+
+                <rect x="18" y="152" width="186" height="74" rx="8" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+                <text x="30" y="177" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-primary">FUTURE-READY</text>
+                <text x="30" y="196" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-secondary">New partner perks launch</text>
+                <text x="30" y="213" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-secondary">without custom flows.</text>
+              </g>
+            </svg>
+            <figcaption class="diagram-caption">
+              <span data-i18n="case2.s3.afterCapLeft">After: 1 unified voucher engine serving passengers and frontline staff</span>
+              <span data-i18n="case2.s3.afterCapRight">Switch tab above to compare with legacy state</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div id="panel-voucher-before" class="tab-panel" role="tabpanel" aria-labelledby="tab-voucher-before" hidden>
+          <figure class="diagram-frame">
+            <svg viewBox="0 0 920 340" width="100%" role="img" aria-label="Before state showing 30 plus fragmented voucher SOPs and manual verification bottlenecks">
+              <text x="20" y="26" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-warn">BEFORE · 30+ SILOED PASS TYPES &amp; FRAGMENTED LEGACY SOPS</text>
+
+              <g transform="translate(20, 48)">
+                <rect x="0" y="0" width="265" height="66" rx="8" class="svg-warn-bg svg-stroke-warn" stroke-width="1.2"/>
+                <text x="16" y="28" font-family="Satoshi, sans-serif" font-size="12.5" font-weight="700" class="svg-text-warn">Paper &amp; PDF Lounge Passes</text>
+                <text x="16" y="48" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-secondary">Separate issuer rules &amp; manual lookup</text>
+
+                <rect x="0" y="84" width="265" height="66" rx="8" class="svg-warn-bg svg-stroke-warn" stroke-width="1.2"/>
+                <text x="16" y="112" font-family="Satoshi, sans-serif" font-size="12.5" font-weight="700" class="svg-text-warn">Legacy Upgrade Certificates</text>
+                <text x="16" y="132" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-secondary">Call-center only redemption steps</text>
+
+                <rect x="0" y="168" width="265" height="66" rx="8" class="svg-warn-bg svg-stroke-warn" stroke-width="1.2"/>
+                <text x="16" y="196" font-family="Satoshi, sans-serif" font-size="12.5" font-weight="700" class="svg-text-warn">Ad-Hoc Partner &amp; Campaign Perks</text>
+                <text x="16" y="216" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-secondary">Hardcoded edge cases per promotion</text>
+              </g>
+
+              <path d="M295 81 L385 164 M295 165 L385 164 M295 249 L385 164" fill="none" class="svg-stroke-warn" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+              <g transform="translate(396, 86)">
+                <rect x="0" y="0" width="236" height="160" rx="12" class="svg-surface svg-stroke-warn" stroke-width="1.4"/>
+                <text x="18" y="30" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-warn">PASSENGER CONFUSION</text>
+                <text x="18" y="58" font-family="Satoshi, sans-serif" font-size="12.5" class="svg-text-primary">“Where is my pass?”</text>
+                <text x="18" y="82" font-family="Satoshi, sans-serif" font-size="12.5" class="svg-text-primary">“Can I use it on this flight?”</text>
+                <text x="18" y="106" font-family="Satoshi, sans-serif" font-size="12.5" class="svg-text-primary">“Why do I have to call?”</text>
+                <text x="18" y="138" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-muted">No single source of truth in app</text>
+              </g>
+
+              <g transform="translate(658, 86)">
+                <rect x="0" y="0" width="242" height="160" rx="12" class="svg-subtle svg-stroke-border" stroke-width="1.2"/>
+                <text x="18" y="30" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-muted">STAFF &amp; MAINTENANCE COST</text>
+                <text x="18" y="58" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Exhausting manual SOP checks</text>
+                <text x="18" y="82" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· High exception handling load</text>
+                <text x="18" y="106" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Duplicated engineering effort</text>
+                <text x="18" y="130" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-secondary">· Slow time-to-market for perks</text>
+              </g>
+            </svg>
+            <figcaption class="diagram-caption">
+              <span data-i18n="case2.s3.beforeCapLeft">Before: 30+ disconnected SOPs creating friction for travelers and staff</span>
+              <span data-i18n="case2.s3.beforeCapRight">Mapped every edge case to establish a shared platform schema</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case2.s4.label">04 · Key Trade-offs</span>
+        <div class="draft-callout" data-draft="true">
+          <span class="draft-badge" data-i18n="ui.draftBadge">待補</span>
+          <span data-i18n="case2.s4.draft">Add key trade-offs made when consolidating legacy SOPs and prioritizing platform flexibility over one-off rules.</span>
+        </div>
+      </section>
+
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case2.s5.label">05 · The Outcome &amp; Impact</span>
+        <h2 data-i18n="case2.s5.title">Award-winning, 100% paperless platform transformation</h2>
+
+        <div class="metrics-strip" style="max-width: 920px;" aria-label="Digital Voucher Platform measurable outcomes">
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case2.s5.k1.val">Betsy Award 2025</span>
+            <span class="metric-cell__label" data-i18n="case2.s5.k1.label">Best Digital Transformation Project at Cathay Pacific</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case2.s5.k2.val">0 Paper Vouchers</span>
+            <span class="metric-cell__label" data-i18n="case2.s5.k2.label">100% paperless digital experience supporting sustainability</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case2.s5.k3.val">30+ → 1 Platform</span>
+            <span class="metric-cell__label" data-i18n="case2.s5.k3.label">Unified fragmented upgrade &amp; lounge offerings</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case2.s5.k4.val">1 Fulfillment Flow</span>
+            <span class="metric-cell__label" data-i18n="case2.s5.k4.label">Consolidated lounge access cutting frontline overhead</span>
+          </div>
+        </div>
+
+        <ul class="case-bullets" style="max-width: 72ch; margin-top: 0.5rem;">
+          <li data-i18n-html="case2.s5.b1">
+            <strong>Award-winning digital transformation:</strong> Won Cathay Pacific’s Betsy Award for “Best Digital
+            Transformation Project 2025”—recognizing cross-departmental alignment and operational impact.
+          </li>
+          <li data-i18n-html="case2.s5.b2">
+            <strong>Eliminated paper waste (0 printed vouchers):</strong> Replaced legacy physical passes with a 100%
+            paperless digital voucher experience, supporting Cathay’s sustainability goals while cutting printing and
+            manual handling overhead.
+          </li>
+          <li data-i18n-html="case2.s5.b3">
+            <strong>Unified 30+ vouchers &amp; consolidated lounge fulfillment:</strong> Brought 30+ fragmented upgrade
+            and lounge offerings onto one clear digital platform with a single consolidated lounge access fulfillment
+            flow—saving frontline staff time and lowering long-term maintenance costs.
+          </li>
+        </ul>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case2.s6.label">06 · Lessons Learned</span>
+        <div class="draft-callout" data-draft="true">
+          <span class="draft-badge" data-i18n="ui.draftBadge">待補</span>
+          <span data-i18n="case2.s6.draft">Add key lessons learned from aligning multi-audience voucher SOPs and leading a cross-squad design task force.</span>
+        </div>
+      </section>
+    </article>
+
+    <div class="container">
+      <nav class="case-pager" aria-label="Case study pagination">
+        <a class="pager-link" href="inflight-wifi.html">
+          <span class="pager-link__dir" data-i18n="ui.case.prev">← Previous Case Study</span>
+          <span class="pager-link__title" data-i18n="case2.pager.prevTitle">02 · Inflight Wi-Fi Portal</span>
+        </a>
+        <a class="pager-link pager-link--next" href="disruption-communication.html">
+          <span class="pager-link__dir" data-i18n="ui.case.next">Next Case Study →</span>
+          <span class="pager-link__title" data-i18n="case2.pager.nextTitle">04 · Disruption Communication</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span data-i18n="ui.footer.copy">© 2026 Bryan Ng · Product Design Lead · Hong Kong</span>
+      <div class="footer-actions">
+        <button class="btn btn--secondary btn--sm" type="button" data-drafts-toggle aria-pressed="false">
+          Hide [待補] Drafts
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/i18n.js" defer></script>
+  <script src="../scripts/main.js" defer></script>
+</body>
+</html>
