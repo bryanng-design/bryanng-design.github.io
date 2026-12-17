@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" data-page-title-key="case3.meta.title" data-page-desc-key="case3.meta.description">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disruption Communication — Bryan Ng</title>
+  <meta name="description" content="Crisis UX & Design Leadership case study: creating a severity framework and scaling calm, actionable localized updates across App Push, SMS, and Email.">
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem('bryanng-lang');
+        if (lang === 'zh-CN') {
+          document.documentElement.setAttribute('lang', 'zh-CN');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="../styles/components.css">
+  <link rel="stylesheet" href="../styles/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="ui.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <span class="brand__mark" aria-hidden="true">BN</span>
+        <span class="brand__meta">
+          <span class="brand__name">Bryan Ng</span>
+          <span class="brand__role" data-i18n="ui.brand.role">Product Design Lead</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a class="nav-link" href="../index.html#work" aria-current="page" data-i18n="ui.nav.work">Work</a>
+        <a class="nav-link" href="../index.html#scope" data-i18n="ui.nav.scope">Scope</a>
+        <a class="nav-link" href="../index.html#leadership" data-i18n="ui.nav.leadership">Leadership</a>
+        <a class="nav-link" href="../index.html#ai" data-i18n="ui.nav.ai">AI Workflows</a>
+        <a class="nav-link" href="../index.html#contact" data-i18n="ui.nav.contact">CV &amp; Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button class="icon-btn" type="button" data-lang-toggle aria-pressed="false" aria-label="切换至简体中文">
+          <span class="mono-num" data-lang-label>中</span>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-nav" data-mobile-nav aria-label="Mobile Navigation" aria-hidden="true">
+    <a class="nav-link" href="../index.html#work" data-i18n="ui.mobile.work">Selected Case Studies</a>
+    <a class="nav-link" href="../index.html#scope" data-i18n="ui.mobile.scope">Scope &amp; Ecosystem</a>
+    <a class="nav-link" href="../index.html#leadership" data-i18n="ui.mobile.leadership">Leadership &amp; Scaling Design</a>
+    <a class="nav-link" href="../index.html#ai" data-i18n="ui.mobile.ai">AI Adoption in Design</a>
+    <a class="nav-link" href="../index.html#contact" data-i18n="ui.mobile.contact">CV &amp; Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__top">
+          <a class="breadcrumb" href="../index.html#work" data-i18n="ui.case.back">← Back to Selected Work</a>
+          <img class="case-hero__brand-logo" src="../assets/images/cathay-logo.svg" alt="Cathay" width="124" height="30">
+        </div>
+        <div style="display: grid; gap: 1rem;">
+          <span class="eyebrow" data-i18n="case3.eyebrow">Case Study 04 / 04 · Crisis UX</span>
+          <h1 class="case-hero__title" data-i18n="case3.title">Disruption Communication</h1>
+          <ul class="tag-list">
+            <li class="tag tag--accent" data-i18n="case3.t1">Crisis UX</li>
+            <li class="tag" data-i18n="case3.t2">Design Leadership</li>
+            <li class="tag" data-i18n="case3.t3">Behavioral Change</li>
+            <li class="tag" data-i18n="case3.t4">User Testing</li>
+            <li class="tag" data-i18n="case3.t5">Localization</li>
+          </ul>
+        </div>
+
+        <figure class="case-hero-media">
+          <div class="case-hero-media__frame case-hero-media__frame--filled">
+            <img src="../assets/images/disruption-communication-hero.jpg" alt="Over-the-shoulder view of a traveler at Hong Kong International Airport calmly viewing their rearranged Cathay Pacific flight details on an iPhone" width="1376" height="768" loading="eager">
+            <img class="disruption-lightning-layer disruption-lightning-layer--left" src="../assets/images/disruption-communication-hero-flash-left.jpg" alt="" width="1376" height="768" aria-hidden="true">
+            <img class="disruption-lightning-layer disruption-lightning-layer--main" src="../assets/images/disruption-communication-hero-flash.jpg" alt="" width="1376" height="768" aria-hidden="true">
+            <img class="disruption-lightning-layer disruption-lightning-layer--right" src="../assets/images/disruption-communication-hero-flash-right.jpg" alt="" width="1376" height="768" aria-hidden="true">
+          </div>
+        </figure>
+
+        <div class="case-meta-bar">
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case3.m1.label">Leadership Model</span>
+            <span class="case-meta-item__val" data-i18n="case3.m1.val">Built Severity Framework · Scaled via Designers</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case3.m2.label">Channels</span>
+            <span class="case-meta-item__val" data-i18n="case3.m2.val">App Push · SMS · Email · Mainland China Localization</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case3.m3.label">Core Shift</span>
+            <span class="case-meta-item__val" data-i18n="case3.m3.val">Dense Essay Emails → Actionable Self-Rebook Cards</span>
+          </div>
+        </div>
+
+        <div class="journey-bar case-journey-bar" aria-label="End-to-end journey coverage">
+          <span class="journey-bar__label">Journey Coverage</span>
+          <ol class="journey-bar__steps">
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Everyday Discovery</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Booking &amp; Payment</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Post-Booking</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Day of Travel</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Inflight</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Arrival &amp; Post-Trip</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Loyalty Engagement</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <article class="container case-article">
+      <section class="case-block case-block--full case-split" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s1.label">01 · The Challenge</span>
+        <div class="case-split__copy">
+          <h2 data-i18n="case3.s1.title">15x+ hotline spikes and unreadable “essay” emails</h2>
+          <div class="case-quote-grid">
+            <div class="case-quote-card">
+              <span class="case-quote-card__who" data-i18n="case3.s1.q1Who">Business Problem</span>
+              <p class="case-problem-text" data-i18n="case3.s1.q1Text">
+                During major flight disruptions, Cathay needed to provide clearer transparency—instead, hotline demand
+                spiked to 15x+ normal call volume, jamming both the call center and online platforms.
+              </p>
+            </div>
+            <div class="case-quote-card">
+              <span class="case-quote-card__who" data-i18n="case3.s1.q2Who">Passenger Problem</span>
+              <p class="case-problem-text" data-i18n="case3.s1.q2Text">
+                Legacy disruption emails read like dense essays—originally structured to act as formal proof for
+                insurance claims—leaving stressed travelers struggling to digest the update or follow next steps.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="case-doodle-illustration case-split__media">
+          <div class="case-doodle-stage">
+            <img class="case-doodle-stage__layer" src="../assets/images/disruption-doodle-base.png" alt="Editorial ink doodle illustration of a stressed traveler with luggage looking at his vibrating phone in front of an airport FIDS departures board showing a cancelled flight alert" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-sweat" src="../assets/images/disruption-doodle-sweat.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-vibe" src="../assets/images/disruption-doodle-vibe.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-bell" src="../assets/images/disruption-doodle-bell.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-row1" src="../assets/images/disruption-doodle-row1.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-row2" src="../assets/images/disruption-doodle-row2.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-row3" src="../assets/images/disruption-doodle-row3.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-row4" src="../assets/images/disruption-doodle-row4.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-row5" src="../assets/images/disruption-doodle-row5.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-sparks" src="../assets/images/disruption-doodle-sparks.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-cancel" src="../assets/images/disruption-doodle-cancel.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+          </div>
+        </figure>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s2.label">02 · What I Did</span>
+        <h2 data-i18n="case3.s2.title">Defining the framework as Lead, empowering designers to scale it</h2>
+        <ul class="case-bullets">
+          <li data-i18n-html="case3.s2.b1">
+            <strong>Built the severity framework (as Lead):</strong> Partnered with the Operations team to categorize
+            different disruption types by severity, creating a unified communication framework for how and when to talk
+            to passengers.
+          </li>
+          <li data-i18n-html="case3.s2.b2">
+            <strong>Guided designers to scale it:</strong> Handed off and guided several designers on my team to apply
+            this framework to their own product areas—turning long, essay-like emails into short, scannable, and
+            actionable updates across App Push, SMS, and Email.
+          </li>
+          <li data-i18n-html="case3.s2.b3">
+            <strong>Designed for calm &amp; action:</strong> Focused the team on lowering passenger stress through clear
+            visual hierarchy and reassuring copy, guiding travelers to rebook themselves online instead of immediately
+            calling for help.
+          </li>
+          <li data-i18n-html="case3.s2.b4">
+            <strong>Challenged assumptions &amp; localized:</strong> Used user testing to show business teams that their
+            assumptions didn't match how stressed travelers actually read, and adapted the UX copy for the Mainland China
+            market so key instructions were crystal clear.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Key Insights from Multi-Market Disruption Interviews -->
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case3.ins.label">03 · Key Insights (Multi-Market Interviews)</span>
+        <h2 data-i18n="case3.ins.title">What stressed travelers actually need when flights go wrong</h2>
+        <p class="solution-panel__intro" data-i18n="case3.ins.intro">
+          Interviewed passengers across markets who had personally experienced flight disruptions:
+        </p>
+
+        <div class="solution-card-grid solution-card-grid--3col">
+          <article class="solution-card">
+            <span class="solution-card__eyebrow mono-num">INSIGHT 01</span>
+            <h3 class="solution-card__title" data-i18n="case3.ins.i1.title">Clarity over apologies</h3>
+            <p class="solution-card__body" data-i18n="case3.ins.i1.body">
+              Emails were too long and packed with apologetic language; stressed travelers cared far more about a clear
+              visual of what changed and their latest flight arrangement than lengthy explanations or apologies.
+            </p>
+          </article>
+
+          <article class="solution-card">
+            <span class="solution-card__eyebrow mono-num">INSIGHT 02</span>
+            <h3 class="solution-card__title" data-i18n="case3.ins.i2.title">Unclear options &amp; confirmation anxiety</h3>
+            <p class="solution-card__body" data-i18n="case3.ins.i2.body">
+              Passengers wanted to see their available options clearly—and needed an explicit answer on whether they
+              still had to contact Customer Care to confirm their new arrangement.
+            </p>
+          </article>
+
+          <article class="solution-card">
+            <span class="solution-card__eyebrow mono-num">INSIGHT 03</span>
+            <h3 class="solution-card__title" data-i18n="case3.ins.i3.title">Broken Mainland China localization</h3>
+            <p class="solution-card__body" data-i18n="case3.ins.i3.body">
+              Mainland Chinese travelers struggled to understand emails that sounded like literal machine translations
+              and did not follow local aviation industry phrasing.
+            </p>
+          </article>
+
+          <article class="solution-card">
+            <span class="solution-card__eyebrow mono-num">INSIGHT 04</span>
+            <h3 class="solution-card__title" data-i18n="case3.ins.i4.title">Over-reliance on email (channel disconnect)</h3>
+            <p class="solution-card__body" data-i18n="case3.ins.i4.body">
+              Disruption updates relied too heavily on email, while the mobile app and web failed to surface the same
+              disruption message.
+            </p>
+          </article>
+
+          <article class="solution-card">
+            <span class="solution-card__eyebrow mono-num">INSIGHT 05</span>
+            <h3 class="solution-card__title" data-i18n="case3.ins.i5.title">Alert fatigue from flat severity</h3>
+            <p class="solution-card__body" data-i18n="case3.ins.i5.body">
+              Sending an “Important Message” email for every disruption—from a 5-minute delay to a full
+              cancellation—trained passengers to ignore critical alerts.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Visual 1: Disruption Severity Framework -->
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s3.label">04 · Disruption Severity Framework (NDA-Safe)</span>
+        <h2 data-i18n="case3.s3.title">Matching urgency, channel, and call-to-action to passenger stress</h2>
+
+        <figure class="diagram-frame">
+          <svg viewBox="0 0 920 270" width="100%" role="img" aria-label="Disruption severity framework across low, medium, and high urgency levels">
+            <text x="20" y="26" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">UNIFIED SEVERITY COMMUNICATION MATRIX (OPERATIONS × DESIGN)</text>
+
+            <g transform="translate(20, 46)">
+              <rect x="0" y="0" width="280" height="196" rx="12" class="svg-canvas svg-stroke-border" stroke-width="1.2"/>
+              <text x="18" y="28" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-muted">TIER 1 · MINOR CHANGE</text>
+              <text x="18" y="52" font-family="Satoshi, sans-serif" font-size="15" font-weight="700" class="svg-text-primary">Minor Delay / Gate Shift</text>
+              <line x1="18" y1="68" x2="262" y2="68" class="svg-stroke-hairline" stroke-width="1"/>
+              <text x="18" y="92" font-family="Satoshi, sans-serif" font-size="11.5" font-weight="600" class="svg-text-secondary">Channels: App Push + Live Status</text>
+              <text x="18" y="114" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Tone: Informative &amp; reassuring</text>
+              <text x="18" y="136" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Action: Updated boarding time</text>
+              <text x="18" y="158" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">&amp; new gate highlighted</text>
+
+              <rect x="300" y="0" width="280" height="196" rx="12" class="svg-accent-tint svg-stroke-accent" stroke-width="1.4"/>
+              <text x="318" y="28" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">TIER 2 · SCHEDULE IMPACT</text>
+              <text x="318" y="52" font-family="Satoshi, sans-serif" font-size="15" font-weight="700" class="svg-text-primary">Retimed / Missed Connection</text>
+              <line x1="318" y1="68" x2="562" y2="68" class="svg-stroke-accent" stroke-width="0.8" opacity="0.4"/>
+              <text x="318" y="92" font-family="Satoshi, sans-serif" font-size="11.5" font-weight="600" class="svg-text-primary">Channels: App Push + SMS + Email</text>
+              <text x="318" y="114" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Tone: Calm, direct guidance</text>
+              <text x="318" y="136" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Action: Deep-link directly to</text>
+              <text x="318" y="158" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">alternative flight options</text>
+
+              <rect x="600" y="0" width="280" height="196" rx="12" class="svg-warn-bg svg-stroke-warn" stroke-width="1.3"/>
+              <text x="618" y="28" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-warn">TIER 3 · CRITICAL DISRUPTION</text>
+              <text x="618" y="52" font-family="Satoshi, sans-serif" font-size="15" font-weight="700" class="svg-text-primary">Cancellation / Major Event</text>
+              <line x1="618" y1="68" x2="862" y2="68" class="svg-stroke-warn" stroke-width="0.8"/>
+              <text x="618" y="92" font-family="Satoshi, sans-serif" font-size="11.5" font-weight="600" class="svg-text-primary">Channels: Multi-channel Sync</text>
+              <text x="618" y="114" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Tone: Empathetic &amp; unambiguous</text>
+              <text x="618" y="136" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Action: Primary 1-tap Self-Rebook</text>
+              <text x="618" y="158" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">or Refund before Call Center</text>
+            </g>
+          </svg>
+          <figcaption class="diagram-caption">
+            <span data-i18n="case3.s3.capLeft">Severity framework co-created with Operations and scaled across product squads</span>
+            <span data-i18n="case3.s3.capRight">Push · SMS · Email · Localized Copy</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Visual 2: Interactive Old Email vs. New Structured Action Card -->
+      <section class="case-block case-block--full" data-tabs-root data-reveal>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem;">
+          <div style="display: grid; gap: 0.5rem;">
+            <span class="case-block__label" data-i18n="case3.s4.label">05 · Old vs. New Communication (NDA-Safe)</span>
+            <h2 data-i18n="case3.s4.title">From dense legalistic prose to a calm, scannable action card</h2>
+          </div>
+
+          <div class="tab-group" role="tablist" aria-label="Old email versus new action card">
+            <button class="tab-btn" type="button" role="tab" id="tab-disrupt-new" aria-controls="panel-disrupt-new" aria-selected="true" data-i18n="case3.s4.tabNew">
+              New: Structured Action Card
+            </button>
+            <button class="tab-btn" type="button" role="tab" id="tab-disrupt-old" aria-controls="panel-disrupt-old" aria-selected="false" tabindex="-1" data-i18n="case3.s4.tabOld">
+              Old: Long-Text Email
+            </button>
+          </div>
+        </div>
+
+        <div id="panel-disrupt-new" class="tab-panel" role="tabpanel" aria-labelledby="tab-disrupt-new">
+          <figure class="diagram-frame">
+            <svg viewBox="0 0 920 310" width="100%" role="img" aria-label="New structured action card showing clear status, reassuring copy, and primary self-rebook CTA">
+              <g transform="translate(20, 20)">
+                <rect x="0" y="0" width="460" height="266" rx="14" class="svg-surface svg-stroke-accent" stroke-width="1.5"/>
+                <rect x="24" y="22" width="146" height="24" rx="12" class="svg-accent-tint"/>
+                <text x="97" y="38" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">FLIGHT UPDATED</text>
+
+                <text x="24" y="76" font-family="Satoshi, sans-serif" font-size="18" font-weight="700" class="svg-text-primary">Your flight is delayed by 3h 15m</text>
+                <text x="24" y="100" font-family="Satoshi, sans-serif" font-size="12.5" class="svg-text-secondary">New estimated departure: 16:45 · We’ve kept your seat.</text>
+
+                <rect x="24" y="122" width="412" height="58" rx="8" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+                <text x="40" y="146" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-muted">WHAT YOU CAN DO NOW</text>
+                <text x="40" y="166" font-family="Satoshi, sans-serif" font-size="12" class="svg-text-primary">Switch to an earlier flight free of charge online.</text>
+
+                <rect x="24" y="196" width="208" height="42" rx="21" class="svg-accent"/>
+                <text x="128" y="222" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="13" font-weight="700" class="svg-text-on-accent">Rebook Flight Online</text>
+
+                <rect x="246" y="196" width="190" height="42" rx="21" class="svg-surface svg-stroke-border" stroke-width="1.2"/>
+                <text x="341" y="222" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="12.5" font-weight="600" class="svg-text-primary">View Booking Details</text>
+              </g>
+
+              <g transform="translate(520, 26)">
+                <text x="0" y="18" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">WHY IT WORKED IN USER TESTING</text>
+
+                <rect x="0" y="34" width="380" height="62" rx="10" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+                <text x="16" y="58" font-family="Satoshi, sans-serif" font-size="13" font-weight="700" class="svg-text-primary">1. Immediate visual hierarchy</text>
+                <text x="16" y="78" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Stressed travelers spot delay duration &amp; status in &lt;3s.</text>
+
+                <rect x="0" y="108" width="380" height="62" rx="10" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+                <text x="16" y="132" font-family="Satoshi, sans-serif" font-size="13" font-weight="700" class="svg-text-primary">2. Self-service CTA before phone number</text>
+                <text x="16" y="152" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Guides passengers straight to online rebooking.</text>
+
+                <rect x="0" y="182" width="380" height="62" rx="10" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+                <text x="16" y="206" font-family="Satoshi, sans-serif" font-size="13" font-weight="700" class="svg-text-primary">3. Mainland China localization</text>
+                <text x="16" y="226" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Adapted phrasing &amp; channel clarity for local comprehension.</text>
+              </g>
+            </svg>
+            <figcaption class="diagram-caption">
+              <span data-i18n="case3.s4.newCapLeft">New: Scannable action card reducing cognitive load under crisis stress</span>
+              <span data-i18n="case3.s4.newCapRight">Applied across App Push, SMS, and Email</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div id="panel-disrupt-old" class="tab-panel" role="tabpanel" aria-labelledby="tab-disrupt-old" hidden>
+          <figure class="diagram-frame">
+            <svg viewBox="0 0 920 310" width="100%" role="img" aria-label="Old long-text email layout burying critical action behind dense prose">
+              <g transform="translate(20, 20)">
+                <rect x="0" y="0" width="460" height="266" rx="14" class="svg-warn-bg svg-stroke-warn" stroke-width="1.3"/>
+                <text x="24" y="34" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-warn">OLD: UNSTRUCTURED LONG-TEXT EMAIL</text>
+                <text x="24" y="64" font-family="Satoshi, sans-serif" font-size="13" font-weight="700" class="svg-text-primary">Subject: Important Notification Regarding Your Upcoming Journey</text>
+                <text x="24" y="92" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Dear Valued Passenger, we regret to inform you that due to</text>
+                <text x="24" y="110" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">operational constraints, your scheduled flight segment has been</text>
+                <text x="24" y="128" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">subjected to an adjustment. Please refer to our terms...</text>
+                <line x1="24" y1="150" x2="416" y2="150" class="svg-stroke-muted" stroke-width="4" opacity="0.25"/>
+                <line x1="24" y1="166" x2="388" y2="166" class="svg-stroke-muted" stroke-width="4" opacity="0.25"/>
+                <line x1="24" y1="182" x2="402" y2="182" class="svg-stroke-muted" stroke-width="4" opacity="0.25"/>
+                <text x="24" y="216" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-warn">...if you need assistance, please contact our call center...</text>
+                <text x="24" y="242" font-family="Satoshi, sans-serif" font-size="10" class="svg-text-muted">Rebooking link buried in paragraph 4</text>
+              </g>
+
+              <g transform="translate(520, 26)">
+                <text x="0" y="18" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-warn">WHAT CAUSED CALL CENTER SPIKES</text>
+                <rect x="0" y="34" width="380" height="74" rx="10" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+                <text x="16" y="60" font-family="Satoshi, sans-serif" font-size="13" font-weight="700" class="svg-text-primary">Stressed users don’t read essays</text>
+                <text x="16" y="80" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Key timing &amp; next steps were visually indistinguishable</text>
+                <text x="16" y="96" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">from legal disclaimers.</text>
+
+                <rect x="0" y="124" width="380" height="74" rx="10" class="svg-subtle svg-stroke-hairline" stroke-width="1"/>
+                <text x="16" y="150" font-family="Satoshi, sans-serif" font-size="13" font-weight="700" class="svg-text-primary">Defaulting to phone support</text>
+                <text x="16" y="170" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Without a clear primary self-service action, callers</text>
+                <text x="16" y="186" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">flooded agents for basic itinerary answers.</text>
+              </g>
+            </svg>
+            <figcaption class="diagram-caption">
+              <span data-i18n="case3.s4.oldCapLeft">Old: Essay-style emails overloaded anxious passengers</span>
+              <span data-i18n="case3.s4.oldCapRight">User testing proved stakeholders’ assumptions needed rethinking</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s5.label">06 · Key Trade-offs</span>
+        <div class="draft-callout" data-draft="true">
+          <span class="draft-badge" data-i18n="ui.draftBadge">待補</span>
+          <span data-i18n="case3.s5.draft">Add key product, legal/insurance-proof, or cross-channel trade-offs made during rollout.</span>
+        </div>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s6.label">07 · The Outcome</span>
+        <h2 data-i18n="case3.s6.title">Reduced call-center pressure and validated research ROI</h2>
+        <ul class="case-bullets">
+          <li data-i18n-html="case3.s6.b1">
+            Eased pressure on customer service during major flight disruptions
+            <span class="draft-inline" data-draft="true">待補：例如 Call Center 進線量下降比例／自助改簽率提升</span>
+          </li>
+          <li data-i18n="case3.s6.b2">
+            Proved to stakeholders how much business value proper user testing can bring.
+          </li>
+        </ul>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s7.label">08 · Lessons Learned</span>
+        <h2 data-i18n="case3.s7.title">Letting real customer evidence break stakeholder deadlocks</h2>
+        <p data-i18n="case3.s7.body">
+          Even teams closest to customers can carry blind spots shaped by their own assumptions. When senior operations
+          leaders insisted on including at least three apologies in every email to show sincerity, debating design
+          principles alone wouldn’t have moved the needle. Instead, we brought in the customer voice—running interviews
+          and workshops with real travelers and frontline staff. The findings were eye-opening: over 90% of testers—and
+          100% in our core Hong Kong and Mainland China markets—felt repeated apologies did nothing to help and actually
+          made the disruption feel more severe and stressful. Letting real user evidence speak turned a potential
+          deadlock into a breakthrough, proving the business value of research and setting a strong precedent for future
+          projects.
+        </p>
+      </section>
+    </article>
+
+    <div class="container">
+      <nav class="case-pager" aria-label="Case study pagination">
+        <a class="pager-link" href="digital-voucher.html">
+          <span class="pager-link__dir" data-i18n="ui.case.prev">← Previous Case Study</span>
+          <span class="pager-link__title" data-i18n="case3.pager.prevTitle">03 · Digital Voucher Platform</span>
+        </a>
+        <a class="pager-link pager-link--next" href="../index.html#scope">
+          <span class="pager-link__dir" data-i18n="ui.case.continue">Continue Reading →</span>
+          <span class="pager-link__title" data-i18n="ui.case.scopeLeadershipAi">Scope, Leadership &amp; AI Workflows</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span data-i18n="ui.footer.copy">© 2026 Bryan Ng · Product Design Lead · Hong Kong</span>
+      <div class="footer-actions">
+        <button class="btn btn--secondary btn--sm" type="button" data-drafts-toggle aria-pressed="false">
+          Hide [待補] Drafts
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/i18n.js" defer></script>
+  <script src="../scripts/main.js" defer></script>
+</body>
+</html>

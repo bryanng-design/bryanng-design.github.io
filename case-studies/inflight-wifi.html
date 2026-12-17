@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en" data-page-title-key="case4.meta.title" data-page-desc-key="case4.meta.description">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inflight Wi-Fi Portal — Bryan Ng</title>
+  <meta name="description" content="Product Strategy &amp; Design Leadership case study: turning an ambiguous inflight Wi-Fi vendor migration with no PM into a Member-First portal, app roadmap, and tier-targeted ad stream.">
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem('bryanng-lang');
+        if (lang === 'zh-CN') {
+          document.documentElement.setAttribute('lang', 'zh-CN');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="../styles/components.css">
+  <link rel="stylesheet" href="../styles/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="ui.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <span class="brand__mark" aria-hidden="true">BN</span>
+        <span class="brand__meta">
+          <span class="brand__name">Bryan Ng</span>
+          <span class="brand__role" data-i18n="ui.brand.role">Product Design Lead</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a class="nav-link" href="../index.html#work" aria-current="page" data-i18n="ui.nav.work">Work</a>
+        <a class="nav-link" href="../index.html#scope" data-i18n="ui.nav.scope">Scope</a>
+        <a class="nav-link" href="../index.html#leadership" data-i18n="ui.nav.leadership">Leadership</a>
+        <a class="nav-link" href="../index.html#ai" data-i18n="ui.nav.ai">AI Workflows</a>
+        <a class="nav-link" href="../index.html#contact" data-i18n="ui.nav.contact">CV &amp; Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button class="icon-btn" type="button" data-lang-toggle aria-pressed="false" aria-label="切换至简体中文">
+          <span class="mono-num" data-lang-label>中</span>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-nav" data-mobile-nav aria-label="Mobile Navigation" aria-hidden="true">
+    <a class="nav-link" href="../index.html#work" data-i18n="ui.mobile.work">Selected Case Studies</a>
+    <a class="nav-link" href="../index.html#scope" data-i18n="ui.mobile.scope">Scope &amp; Ecosystem</a>
+    <a class="nav-link" href="../index.html#leadership" data-i18n="ui.mobile.leadership">Leadership &amp; Scaling Design</a>
+    <a class="nav-link" href="../index.html#ai" data-i18n="ui.mobile.ai">AI Adoption in Design</a>
+    <a class="nav-link" href="../index.html#contact" data-i18n="ui.mobile.contact">CV &amp; Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__top">
+          <a class="breadcrumb" href="../index.html#work" data-i18n="ui.case.back">← Back to Selected Work</a>
+          <img class="case-hero__brand-logo" src="../assets/images/cathay-logo.svg" alt="Cathay" width="124" height="30">
+        </div>
+        <div style="display: grid; gap: 1rem;">
+          <span class="eyebrow" data-i18n="case4.eyebrow">Case Study 02 / 04 · Product Strategy</span>
+          <h1 class="case-hero__title" data-i18n="case4.title">Inflight Wi-Fi Portal</h1>
+          <p class="section-subtitle" style="max-width: 62ch;" data-i18n="case4.subtitle">
+            “We want a new portal design.” How I reframed a blank vendor-migration brief—with no PM—into a Member-First inflight Wi-Fi experience, app integration roadmap, and tier-targeted ad stream.
+          </p>
+          <ul class="tag-list">
+            <li class="tag tag--accent" data-i18n="case4.t1">Product Strategy</li>
+            <li class="tag" data-i18n="case4.t2">Design Leadership</li>
+            <li class="tag" data-i18n="case4.t3">Member-First Thinking</li>
+          </ul>
+        </div>
+
+        <figure class="case-hero-media">
+          <div class="case-hero-media__frame case-hero-media__frame--filled">
+            <img src="../assets/images/inflight-wifi-hero.jpg" alt="Warmly lit business class aircraft cabin suite showcasing the inflight Wi-Fi experience environment" width="1376" height="768" loading="eager">
+            <span class="wifi-hero-pulse" aria-hidden="true">
+              <span class="wifi-hero-pulse__breathe"></span>
+              <span class="wifi-hero-pulse__ripple"></span>
+              <span class="wifi-hero-pulse__ripple wifi-hero-pulse__ripple--delayed"></span>
+            </span>
+          </div>
+        </figure>
+
+        <div class="case-meta-bar">
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case4.m1.label">My role</span>
+            <span class="case-meta-item__val" data-i18n="case4.m1.val">Design lead (and part-time PM) leading 2 designers</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case4.m2.label">Partnering with</span>
+            <span class="case-meta-item__val" data-i18n="case4.m2.val">Inflight Wi-Fi Team · Travel App Team · Global Reach</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case4.m3.label">Period</span>
+            <span class="case-meta-item__val" data-i18n="case4.m3.val">Q1–Q3 2026</span>
+          </div>
+        </div>
+
+        <div class="journey-bar case-journey-bar" aria-label="End-to-end journey coverage">
+          <span class="journey-bar__label">Journey Coverage</span>
+          <ol class="journey-bar__steps">
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Everyday Discovery</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Booking &amp; Payment</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Post-Booking</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Day of Travel</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Inflight</span></li>
+            <li class="journey-bar__step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Arrival &amp; Post-Trip</span></li>
+            <li class="journey-bar__step is-active" aria-current="step"><span class="journey-bar__dot" aria-hidden="true"></span><span class="journey-bar__name">Loyalty Engagement</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <article class="container case-article">
+      <section class="case-block case-block--full case-split" data-reveal>
+        <span class="case-block__label" data-i18n="case4.s1.label">01 · The Challenge</span>
+        <div class="case-split__copy">
+          <h2 data-i18n="case4.s1.title">No PM, no brief—just a vendor switch</h2>
+          <p data-i18n-html="case4.s1.body">
+            <strong>“We want a new portal design.”</strong> That was the entire ask when the inflight Wi-Fi team migrated service providers—no
+            clear requirements, no defined user problem, just shifting backend business logic. How could we bridge that
+            product-definition gap to turn a routine vendor migration into a meaningful passenger and loyalty-driving
+            experience?
+          </p>
+        </div>
+
+        <figure class="case-doodle-illustration case-split__media">
+          <div class="case-doodle-stage">
+            <img class="case-doodle-stage__layer" src="../assets/images/inflight-wifi-doodle-base.png" alt="Editorial ink doodle illustration of a puzzled product designer with a laptop and a stakeholder gesturing toward a portal wireframe and Wi-Fi wave" width="1200" height="675" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--wifi-arm" src="../assets/images/inflight-wifi-doodle-arm.png" alt="" aria-hidden="true" width="1200" height="675" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--thought" src="../assets/images/inflight-wifi-doodle-thought.png" alt="" aria-hidden="true" width="1200" height="675" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--portal" src="../assets/images/inflight-wifi-doodle-portal.png" alt="" aria-hidden="true" width="1200" height="675" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--speech" src="../assets/images/inflight-wifi-doodle-speech.png" alt="" aria-hidden="true" width="1200" height="675" loading="eager">
+          </div>
+        </figure>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case4.s2.label">02 · What I Did</span>
+        <h2 data-i18n="case4.s2.title">Owning product discovery, framing Member-First UX, and unlocking commercial value</h2>
+        <ul class="case-bullets">
+          <li data-i18n-html="case4.s2.b1">
+            <strong>Defined the problem &amp; PRD (as Lead):</strong> Partnered with business teams to analyze 1,000+
+            monthly Wi-Fi access complaints alongside traveler research and technical limits—authoring the PRD from
+            scratch where no PM existed.
+          </li>
+          <li data-i18n-html="case4.s2.b2">
+            <strong>Coached a designer on Member-First UX &amp; end-to-end scope:</strong> Guided a designer on my team
+            to turn those insights into a loyalty-led direction—streamlining member login while giving non-members a
+            clear reason to join—and pitched business and mobile teams to integrate Wi-Fi across the end-to-end app
+            journey.
+          </li>
+          <li data-i18n-html="case4.s2.b3">
+            <strong>Bridged mobile and IFE with an Inflight Mode:</strong> When asked to match an external agency’s
+            in-flight entertainment (IFE) look and feel, I avoided a one-off visual fork by introducing a dedicated
+            Inflight Mode in our design system—harmonizing mobile components with cabin aesthetics while keeping them
+            scalable.
+          </li>
+          <li data-i18n-html="case4.s2.b4">
+            <strong>Unlocked tier-targeted ad revenue:</strong> Partnered with business and revenue teams to turn
+            authenticated member logins into a new commercial stream supporting tier-targeted inflight advertising.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Visuals: The Solution (Strategy Shift + Clickable Key Insights + Screen Flows) -->
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case4.s3.label">03 · The Solution</span>
+        <h2 data-i18n="case4.s3.title">Turning a transactional portal into an effortless, member-first experience</h2>
+
+        <figure class="diagram-frame">
+          <svg viewBox="0 0 920 144" width="100%" role="img" aria-label="Strategy shift diagram from vendor migration to Member-First loyalty portal, app roadmap, and tier-targeted ads">
+            <text x="20" y="26" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">STRATEGY SHIFT DIAGRAM</text>
+
+            <g transform="translate(20, 42)">
+              <rect x="0" y="0" width="270" height="84" rx="10" class="svg-subtle svg-stroke-border" stroke-width="1.2"/>
+              <text x="18" y="28" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-muted">BEFORE · VENDOR MIGRATION</text>
+              <text x="18" y="50" font-family="Satoshi, sans-serif" font-size="13.5" font-weight="700" class="svg-text-primary">“Refresh portal for switch”</text>
+              <text x="18" y="69" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-secondary">No PM · 1,000+ monthly complaints</text>
+
+              <line x1="276" y1="42" x2="328" y2="42" class="svg-stroke-accent" stroke-width="1.6"/>
+              <polygon points="326,37 336,42 326,47" class="svg-accent"/>
+
+              <rect x="342" y="0" width="538" height="84" rx="10" class="svg-accent-tint svg-stroke-accent" stroke-width="1.4"/>
+              <text x="362" y="28" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-accent">AFTER · PRD + MEMBER-FIRST STRATEGY</text>
+              <text x="362" y="50" font-family="Satoshi, sans-serif" font-size="14" font-weight="700" class="svg-text-primary">Loyalty Portal + Native App Roadmap + Tier-Targeted Ads</text>
+              <text x="362" y="69" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Day 1 cutover scoped for aircraft deadline; fast-follow roadmap secured.</text>
+            </g>
+          </svg>
+          <figcaption class="diagram-caption">
+            <span data-i18n="case4.s3.insCapLeft">Strategy shift: reframing a vendor switch into a Member-First roadmap</span>
+            <span data-i18n="case4.s3.insCapRight">Design-led PRD &amp; commercial alignment</span>
+          </figcaption>
+        </figure>
+
+        <div class="solution-panel">
+          <p class="solution-panel__intro" data-i18n="case4.s3.insIntro">
+            Key Insights: Synthesized from 1,000+ monthly customer complaints and traveler interviews. Select any card to see how this was solved:
+          </p>
+
+          <div class="solution-card-grid">
+            <button class="solution-card solution-card--interactive" type="button" data-solution-open="0" aria-haspopup="dialog" aria-controls="wifi-solution-modal">
+              <span class="solution-card__media">
+                <img src="../assets/images/wifi-insight-1.png" alt="Editorial ink doodle showing a member ID card and flight boarding pass separated by a broken chain link" width="640" height="400" loading="lazy">
+              </span>
+              <span class="solution-card__eyebrow mono-num">INSIGHT 01</span>
+              <span class="solution-card__title" data-i18n="case4.s3.i1.title">Unprepared before takeoff</span>
+              <span class="solution-card__body" data-i18n="case4.s3.i1.body">
+                Many members didn’t realize they had to link their loyalty account to their flight booking before boarding—leaving them unable to connect once in the air.
+              </span>
+              <span class="solution-card__cta">
+                <span data-i18n="case4.s3.cta">How this was solved</span>
+                <span class="solution-card__cta-arrow" aria-hidden="true">→</span>
+              </span>
+            </button>
+
+            <button class="solution-card solution-card--interactive" type="button" data-solution-open="1" aria-haspopup="dialog" aria-controls="wifi-solution-modal">
+              <span class="solution-card__media">
+                <img src="../assets/images/wifi-insight-2.png" alt="Editorial ink doodle showing a puzzled passenger looking at a smartphone surrounded by purchase, voucher, and question choice bubbles" width="640" height="400" loading="lazy">
+              </span>
+              <span class="solution-card__eyebrow mono-num">INSIGHT 02</span>
+              <span class="solution-card__title" data-i18n="case4.s3.i2.title">High cognitive load upfront</span>
+              <span class="solution-card__body" data-i18n="case4.s3.i2.body">
+                Instead of recognizing passengers first, the legacy flow immediately asked them to buy or claim a benefit—assuming they knew their eligibility and forcing an unnecessary decision.
+              </span>
+              <span class="solution-card__cta">
+                <span data-i18n="case4.s3.cta">How this was solved</span>
+                <span class="solution-card__cta-arrow" aria-hidden="true">→</span>
+              </span>
+            </button>
+
+            <button class="solution-card solution-card--interactive" type="button" data-solution-open="2" aria-haspopup="dialog" aria-controls="wifi-solution-modal">
+              <span class="solution-card__media">
+                <img src="../assets/images/wifi-insight-3.png" alt="Editorial ink doodle showing a surprised traveler holding a credit card and receipt with a refund arrow while a free Wi-Fi icon floats hidden behind a cloud" width="640" height="400" loading="lazy">
+              </span>
+              <span class="solution-card__eyebrow mono-num">INSIGHT 03</span>
+              <span class="solution-card__title" data-i18n="case4.s3.i3.title">Low discoverability driving avoidable refunds</span>
+              <span class="solution-card__body" data-i18n="case4.s3.i3.body">
+                Eligible members often didn’t know they qualified for free Wi-Fi, leading them to pay out of pocket and later contact support for refunds.
+              </span>
+              <span class="solution-card__cta">
+                <span data-i18n="case4.s3.cta">How this was solved</span>
+                <span class="solution-card__cta-arrow" aria-hidden="true">→</span>
+              </span>
+            </button>
+
+            <button class="solution-card solution-card--interactive" type="button" data-solution-open="3" aria-haspopup="dialog" aria-controls="wifi-solution-modal">
+              <span class="solution-card__media">
+                <img src="../assets/images/wifi-insight-4.png" alt="Editorial ink doodle showing cabin crew greeting a seated passenger while the neighboring passenger overhears and connects to Wi-Fi on their phone" width="640" height="400" loading="lazy">
+              </span>
+              <span class="solution-card__eyebrow mono-num">INSIGHT 04</span>
+              <span class="solution-card__title" data-i18n="case4.s3.i4.title">A real-world cabin security flaw</span>
+              <span class="solution-card__body" data-i18n="case4.s3.i4.body">
+                Signing in only required a last name and seat number. Because cabin crew greet frequent flyers by name, nearby passengers could overhear it and claim their free Wi-Fi.
+              </span>
+              <span class="solution-card__cta">
+                <span data-i18n="case4.s3.cta">How this was solved</span>
+                <span class="solution-card__cta-arrow" aria-hidden="true">→</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="case-ui-strip case-ui-strip--mockups" aria-label="Inflight Wi-Fi Portal UI flow in iPhone mockups">
+            <figure class="case-ui-slot">
+              <div class="iphone-mockup">
+                <div class="iphone-mockup__screen iphone-mockup__screen--padded-top iphone-mockup__screen--wifi-1">
+                  <div class="iphone-mockup__statusbar" aria-hidden="true">
+                    <span class="iphone-mockup__time">9:41</span>
+                    <span class="iphone-mockup__status-icons">
+                      <svg width="15" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                      <svg width="14" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                      <svg width="22" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                    </span>
+                  </div>
+                  <span class="iphone-mockup__island" aria-hidden="true"></span>
+                  <img src="../assets/images/inflight-wifi-ui-1-entry.png" alt="Inflight Wi-Fi captive portal entry screen in dark Inflight Mode showing glowing aircraft window and Get started button" width="403" height="970" loading="lazy">
+                  <span class="iphone-mockup__home-bar" aria-hidden="true"></span>
+                </div>
+              </div>
+              <figcaption class="case-ui-slot__caption" data-i18n="case4.s3.ui1.cap">01 · Captive Portal Entry (Inflight Mode)</figcaption>
+            </figure>
+
+            <figure class="case-ui-slot">
+              <div class="iphone-mockup">
+                <div class="iphone-mockup__screen">
+                  <div class="iphone-mockup__statusbar" aria-hidden="true">
+                    <span class="iphone-mockup__time">9:41</span>
+                    <span class="iphone-mockup__status-icons">
+                      <svg width="15" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                      <svg width="14" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                      <svg width="22" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                    </span>
+                  </div>
+                  <span class="iphone-mockup__island" aria-hidden="true"></span>
+                  <img src="../assets/images/inflight-wifi-ui-2-verify.png" alt="Inflight Wi-Fi verification screen prompting passenger for seat number, last name, and first letter of first name" width="375" height="864" loading="lazy">
+                  <span class="iphone-mockup__home-bar" aria-hidden="true"></span>
+                </div>
+              </div>
+              <figcaption class="case-ui-slot__caption" data-i18n="case4.s3.ui2.cap">02 · Seat &amp; Member Verification</figcaption>
+            </figure>
+
+            <figure class="case-ui-slot">
+              <div class="iphone-mockup">
+                <div class="iphone-mockup__screen iphone-mockup__screen--padded-top iphone-mockup__screen--wifi-3">
+                  <div class="iphone-mockup__statusbar" aria-hidden="true">
+                    <span class="iphone-mockup__time">9:41</span>
+                    <span class="iphone-mockup__status-icons">
+                      <svg width="15" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                      <svg width="14" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                      <svg width="22" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                    </span>
+                  </div>
+                  <span class="iphone-mockup__island" aria-hidden="true"></span>
+                  <img src="../assets/images/inflight-wifi-ui-3-connected.jpg" alt="Connected confirmation screen greeting a Gold member with complimentary full-flight Wi-Fi and a tier-targeted ad card" width="375" height="879" loading="lazy">
+                  <span class="iphone-mockup__home-bar" aria-hidden="true"></span>
+                </div>
+              </div>
+              <figcaption class="case-ui-slot__caption" data-i18n="case4.s3.ui3.cap">03 · Member Connected + Tier-Targeted Ad</figcaption>
+            </figure>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case4.s4.label">04 · Key Trade-offs</span>
+        <h2 data-i18n="case4.s4.title">Protecting aircraft cutover deadlines while securing the long-term roadmap</h2>
+        <p data-i18n="case4.s4.body">
+          Because the service-provider migration ran on a fixed aircraft-rollout deadline, we scoped Day 1 around a
+          fast, loyalty-led captive portal and core login logic so the vendor switch could ship on time without delaying
+          aircraft cutover. While deeper native app touchpoints and advanced ad personalization were deferred from Day 1
+          scope, they were secured on the mobile product roadmap as a high-priority fast follow.
+        </p>
+      </section>
+
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case4.s5.label">05 · The Outcome &amp; Impact</span>
+        <h2 data-i18n="case4.s5.title">From ambiguous backend switch to commercial &amp; loyalty roadmap</h2>
+
+        <div class="metrics-strip" style="max-width: 920px;" aria-label="Inflight Wi-Fi Portal outcomes and pre-launch targets">
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case4.s5.k1.val">0 → 1 PRD</span>
+            <span class="metric-cell__label" data-i18n="case4.s5.k1.label">Owned product definition &amp; launch design without a PM</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case4.s5.k2.val">1,000+/mo</span>
+            <span class="metric-cell__label" data-i18n="case4.s5.k2.label">Baseline Wi-Fi access complaints targeted by pre-launch KPIs</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case4.s5.k3.val">Loyalty + Ads</span>
+            <span class="metric-cell__label" data-i18n="case4.s5.k3.label">Unlocked tier-targeted inflight ad stream &amp; app integration</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__value" data-i18n="case4.s5.k4.val">Day 1 Cutover</span>
+            <span class="metric-cell__label" data-i18n="case4.s5.k4.label">Shipped on schedule with native app fast-follow secured</span>
+          </div>
+        </div>
+
+        <ul class="case-bullets" style="max-width: 72ch; margin-top: 0.5rem;">
+          <li data-i18n-html="case4.s5.b1">
+            <strong>Delivered an end-to-end product without a PM:</strong> Took ownership of product
+            definition—co-shaping the vision with business stakeholders, authoring the PRD from scratch, securing
+            executive buy-in, and delivering the full experience design for launch.
+          </li>
+          <li data-i18n-html="case4.s5.b2">
+            <strong>Shifted from vendor migration to commercial &amp; loyalty roadmap:</strong> Transformed an ambiguous
+            backend switch into an approved loyalty-focused portal and end-to-end app integration—unlocking a new
+            tier-targeted inflight advertising stream with the business and revenue teams.
+          </li>
+          <li data-i18n-html="case4.s5.b3">
+            <strong>Defined launch success metrics (Pre-Launch):</strong> Established clear post-launch KPIs in the
+            PRD—targeting a significant lift in inflight loyalty sign-up conversion and connection success rates,
+            directly reducing Customer Care’s Wi-Fi access complaint volume (1,000+/month baseline) and refund cases.
+          </li>
+        </ul>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case4.s6.label">06 · Lessons Learned</span>
+        <h2 data-i18n="case4.s6.title">Translating technical mandates into human &amp; commercial value</h2>
+        <p data-i18n="case4.s6.body">
+          Domain experts know their operations inside out, yet they often struggle to translate business initiatives
+          into solutions that truly fit customer needs. Ambiguous projects like this are where product design
+          shines—bridging business expertise with real customer insights to turn routine technical mandates into
+          experiences that deliver genuine value for both travelers and the business.
+        </p>
+      </section>
+    </article>
+
+    <div class="container">
+      <nav class="case-pager" aria-label="Case study pagination">
+        <a class="pager-link" href="flight-token.html">
+          <span class="pager-link__dir" data-i18n="ui.case.prev">← Previous Case Study</span>
+          <span class="pager-link__title" data-i18n="case4.pager.prevTitle">01 · Flight Token &amp; Mobile Express Bag Drop</span>
+        </a>
+        <a class="pager-link pager-link--next" href="digital-voucher.html">
+          <span class="pager-link__dir" data-i18n="ui.case.next">Next Case Study →</span>
+          <span class="pager-link__title" data-i18n="case4.pager.nextTitle">03 · Digital Voucher Platform</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span data-i18n="ui.footer.copy">© 2026 Bryan Ng · Product Design Lead · Hong Kong</span>
+      <div class="footer-actions">
+        <button class="btn btn--secondary btn--sm" type="button" data-drafts-toggle aria-pressed="false">
+          Hide [待補] Drafts
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Solution Deep-Dive Modal -->
+  <div class="solution-modal" id="wifi-solution-modal" role="dialog" aria-modal="true" aria-labelledby="wifi-modal-title" hidden data-solution-modal>
+    <div class="solution-modal__backdrop" data-modal-close></div>
+    <div class="solution-modal__dialog">
+      <div class="solution-modal__header">
+        <span class="solution-modal__counter mono-num" data-modal-counter>01 / 04</span>
+        <h3 class="sr-only" id="wifi-modal-title">How this was solved</h3>
+        <button class="icon-btn solution-modal__close" type="button" data-modal-close aria-label="Close modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="solution-modal__body">
+        <!-- Slide 1: Insight 01 -> Pre-Flight Readiness & Profile Linking -->
+        <div class="solution-modal__slide" data-modal-slide="0">
+          <div class="solution-modal__media">
+            <div class="iphone-mockup iphone-mockup--modal">
+              <div class="iphone-mockup__screen iphone-mockup__screen--padded-top iphone-mockup__screen--wifi-1">
+                <div class="iphone-mockup__statusbar" aria-hidden="true">
+                  <span class="iphone-mockup__time">9:41</span>
+                  <span class="iphone-mockup__status-icons">
+                    <svg width="15" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                    <svg width="14" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                    <svg width="22" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                  </span>
+                </div>
+                <span class="iphone-mockup__island" aria-hidden="true"></span>
+                <div class="iphone-mockup__placeholder">
+                  <span class="case-hero-media__badge" data-i18n="case4.s3.m1.badge">APP SCREEN · PLACEHOLDER</span>
+                  <p class="iphone-mockup__placeholder-title" data-i18n="case4.s3.f1.title">Beyond-the-Portal Pre-Flight Prep</p>
+                  <p class="iphone-mockup__placeholder-hint" data-i18n="case4.s3.m1.hint">Cathay app pre-flight reminder card prompting members to link their profile to their booking before boarding.</p>
+                </div>
+                <span class="iphone-mockup__home-bar" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+          <div class="solution-modal__copy">
+            <div class="solution-modal__block">
+              <span class="solution-modal__label" data-i18n="case4.s3.modalProblem">INSIGHT 01 · THE PROBLEM</span>
+              <h4 class="solution-modal__subhead" data-i18n="case4.s3.i1.title">Unprepared before takeoff</h4>
+              <p data-i18n="case4.s3.i1.body">Many members didn’t realize they had to link their loyalty account to their flight booking before boarding—leaving them unable to connect once in the air.</p>
+            </div>
+            <div class="solution-modal__block solution-modal__block--solution">
+              <span class="solution-modal__label solution-modal__label--accent" data-i18n="case4.s3.modalSolution">HOW THIS WAS SOLVED</span>
+              <h4 class="solution-modal__title" data-i18n="case4.s3.f1.title">Beyond-the-Portal Pre-Flight Prep</h4>
+              <p data-i18n="case4.s3.f1.body">Extended the scope beyond the inflight portal itself—surfacing proactive pre-flight touchpoints in the mobile app to help members link their profile to their booking and get prepared before boarding for seamless Wi-Fi onboard.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2: Insight 02 -> System-Led Sign-In (Zero Guesswork) -->
+        <div class="solution-modal__slide" data-modal-slide="1" hidden>
+          <div class="solution-modal__media">
+            <div class="iphone-mockup iphone-mockup--modal">
+              <div class="iphone-mockup__screen">
+                <div class="iphone-mockup__statusbar" aria-hidden="true">
+                  <span class="iphone-mockup__time">9:41</span>
+                  <span class="iphone-mockup__status-icons">
+                    <svg width="15" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                    <svg width="14" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                    <svg width="22" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                  </span>
+                </div>
+                <span class="iphone-mockup__island" aria-hidden="true"></span>
+                <img src="../assets/images/inflight-wifi-ui-2-verify.png" alt="Inflight Wi-Fi system-led verification screen guiding passengers smoothly without upfront purchase vs. claim guesswork" width="375" height="864" loading="lazy">
+                <span class="iphone-mockup__home-bar" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+          <div class="solution-modal__copy">
+            <div class="solution-modal__block">
+              <span class="solution-modal__label" data-i18n="case4.s3.modalProblem2">INSIGHT 02 · THE PROBLEM</span>
+              <h4 class="solution-modal__subhead" data-i18n="case4.s3.i2.title">High cognitive load upfront</h4>
+              <p data-i18n="case4.s3.i2.body">Instead of recognizing passengers first, the legacy flow immediately asked them to buy or claim a benefit—assuming they knew their eligibility and forcing an unnecessary decision.</p>
+            </div>
+            <div class="solution-modal__block solution-modal__block--solution">
+              <span class="solution-modal__label solution-modal__label--accent" data-i18n="case4.s3.modalSolution">HOW THIS WAS SOLVED</span>
+              <h4 class="solution-modal__title" data-i18n="case4.s3.f2.title">Know you first, then guide you through</h4>
+              <p data-i18n="case4.s3.f2.body">Starts the flow by asking all passengers to sign in first, then surfaces only the options relevant to them—removing the guesswork and only asking them to make a decision when it’s really needed.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3: Insight 03 -> Auto-Surfaced Free Entitlement -->
+        <div class="solution-modal__slide" data-modal-slide="2" hidden>
+          <div class="solution-modal__media">
+            <div class="iphone-mockup iphone-mockup--modal">
+              <div class="iphone-mockup__screen iphone-mockup__screen--padded-top iphone-mockup__screen--wifi-3">
+                <div class="iphone-mockup__statusbar" aria-hidden="true">
+                  <span class="iphone-mockup__time">9:41</span>
+                  <span class="iphone-mockup__status-icons">
+                    <svg width="15" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                    <svg width="14" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                    <svg width="22" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                  </span>
+                </div>
+                <span class="iphone-mockup__island" aria-hidden="true"></span>
+                <img src="../assets/images/inflight-wifi-ui-3-connected.jpg" alt="Connected confirmation screen greeting a Gold member with complimentary full-flight Wi-Fi and a tier-targeted ad card" width="375" height="879" loading="lazy">
+                <span class="iphone-mockup__home-bar" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+          <div class="solution-modal__copy">
+            <div class="solution-modal__block">
+              <span class="solution-modal__label" data-i18n="case4.s3.modalProblem3">INSIGHT 03 · THE PROBLEM</span>
+              <h4 class="solution-modal__subhead" data-i18n="case4.s3.i3.title">Low discoverability driving avoidable refunds</h4>
+              <p data-i18n="case4.s3.i3.body">Eligible members often didn’t know they qualified for free Wi-Fi, leading them to pay out of pocket and later contact support for refunds.</p>
+            </div>
+            <div class="solution-modal__block solution-modal__block--solution">
+              <span class="solution-modal__label solution-modal__label--accent" data-i18n="case4.s3.modalSolution">HOW THIS WAS SOLVED</span>
+              <h4 class="solution-modal__title" data-i18n="case4.s3.f3.title">Recognize your perk, connect in one tap</h4>
+              <p data-i18n="case4.s3.f3.body">Members eligible for complimentary Wi-Fi are connected in a single tap, while irrelevant purchase options are completely hidden from their flow—eliminating accidental purchases and avoidable refund requests.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4: Insight 04 -> Authenticated Verification & Value-Led Non-Member Join -->
+        <div class="solution-modal__slide" data-modal-slide="3" hidden>
+          <div class="solution-modal__media">
+            <div class="iphone-mockup iphone-mockup--modal">
+              <div class="iphone-mockup__screen">
+                <div class="iphone-mockup__statusbar" aria-hidden="true">
+                  <span class="iphone-mockup__time">9:41</span>
+                  <span class="iphone-mockup__status-icons">
+                    <svg width="15" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                    <svg width="14" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                    <svg width="22" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                  </span>
+                </div>
+                <span class="iphone-mockup__island" aria-hidden="true"></span>
+                <img src="../assets/images/inflight-wifi-ui-2-verify.png" alt="Inflight Wi-Fi verification screen adding first-initial and member authentication to close the surname-only loophole" width="375" height="864" loading="lazy">
+                <span class="iphone-mockup__home-bar" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+          <div class="solution-modal__copy">
+            <div class="solution-modal__block">
+              <span class="solution-modal__label" data-i18n="case4.s3.modalProblem4">INSIGHT 04 · THE PROBLEM</span>
+              <h4 class="solution-modal__subhead" data-i18n="case4.s3.i4.title">A real-world cabin security flaw</h4>
+              <p data-i18n="case4.s3.i4.body">Signing in only required a last name and seat number. Because cabin crew greet frequent flyers by name, nearby passengers could overhear it and claim their free Wi-Fi.</p>
+            </div>
+            <div class="solution-modal__block solution-modal__block--solution">
+              <span class="solution-modal__label solution-modal__label--accent" data-i18n="case4.s3.modalSolution">HOW THIS WAS SOLVED</span>
+              <h4 class="solution-modal__title" data-i18n="case4.s3.f4.title">Stronger Verification &amp; Value-Led Join Flow</h4>
+              <p data-i18n="case4.s3.f4.body">Tightened verification beyond surname-only checks with authenticated member login and first-initial confirmation—closing the cabin-eavesdropping loophole while giving non-members a clear prompt to join Cathay on the spot for member perks and enabling tier-targeted inflight ads.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="solution-modal__footer">
+        <button class="btn btn--secondary btn--sm" type="button" data-modal-prev data-i18n="case4.s3.modalPrev">← Previous</button>
+        <button class="btn btn--secondary btn--sm" type="button" data-modal-next data-i18n="case4.s3.modalNext">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../scripts/i18n.js" defer></script>
+  <script src="../scripts/main.js" defer></script>
+</body>
+</html>
