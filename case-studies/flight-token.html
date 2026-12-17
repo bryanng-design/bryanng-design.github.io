@@ -8,11 +8,6 @@
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('bryanng-theme');
-        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-        if (saved === 'dark' || (!saved && prefersDark)) {
-          document.documentElement.setAttribute('data-theme', 'dark');
-        }
         var lang = localStorage.getItem('bryanng-lang');
         if (lang === 'zh-CN') {
           document.documentElement.setAttribute('lang', 'zh-CN');
@@ -53,17 +48,6 @@
       <div class="header-controls">
         <button class="icon-btn" type="button" data-lang-toggle aria-pressed="false" aria-label="切换至简体中文">
           <span class="mono-num" data-lang-label>中</span>
-        </button>
-
-        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
-          <svg data-icon-moon width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-          <svg data-icon-sun hidden width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-          </svg>
-          <span data-theme-label>Dark</span>
         </button>
 
         <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
@@ -214,8 +198,8 @@
           <p data-i18n="case1.s1.body">
             Flight Token—Hong Kong International Airport’s (HKIA) biometric system—was already integrated across airport
             hardware, yet peak-hour kiosk queues still slowed passengers down at check-in and bag drop. Shaping the
-            future airport experience alongside HKIA, how could we leverage passengers’ mobile devices to replace airport
-            kiosks and create an even more seamless, magical airport journey?
+            future airport experience alongside HKIA, how could we leverage passengers’ mobile devices to bypass check-in
+            kiosks and deliver a faster, lower-friction airport journey?
           </p>
         </div>
 
@@ -236,24 +220,24 @@
       <section class="case-block case-block--full case-work-split" data-reveal>
         <span class="case-block__label" data-i18n="case1.s2.label">02 · What I Did</span>
         <div class="case-work-split__copy">
-          <h2 data-i18n="case1.s2.title">Aligned competing HKIA and Cathay visions through prototypes and research to craft and launch a 0-to-1 biometric experience.</h2>
+          <h2 data-i18n="case1.s2.title">Aligned competing HKIA and Cathay visions through prototypes and research to ship a 0-to-1 biometric bag drop experience.</h2>
           <ul class="case-bullets">
             <li data-i18n-html="case1.s2.b1">
-              <strong>Built from 0 to 1:</strong> Partnered closely with HKIA as the pilot airline—alongside internal
-              operations teams—to co-create a brand-new, contactless mobile bag drop experience.
+              <strong>Designed from 0 to 1:</strong> Partnered with HKIA as the pilot airline and internal operations
+              teams to map the end-to-end O2O journey, defining the interaction model from mobile check-in through to
+              the physical bag drop machine.
             </li>
             <li data-i18n-html="case1.s2.b2">
-              <strong>Influenced without authority:</strong> Senior leaders at HKIA and Cathay held competing
-              priorities—technical-driven vs. experience-driven. I used user test results and interactive prototypes to
-              let leaders experience both approaches firsthand, pitching the optimal direction, winning their buy-in, and
-              reinforcing the value of real user feedback.
+              <strong>Drove Alignment Through Prototypes:</strong> Senior leaders at HKIA and Cathay held competing
+              priorities around technical constraints versus passenger experience. Rather than debating in slide decks,
+              I built interactive prototypes backed by test results so leaders could try both approaches firsthand and
+              align on a passenger-first direction.
             </li>
             <li data-i18n-html="case1.s2.b3">
-              <strong>Research &amp; Testing:</strong> Spent extensive hours on-site at the airport observing passenger
-              behavior at kiosks and bag drop counters, running iterative rounds of testing with tangible prototypes to
-              smooth out phone-to-machine handoffs. A key insight was that passengers often had no idea where to go
-              physically to use the service—so we pushed HKIA to update physical airport signage while redesigning the
-              in-app tutorial guide to align digital instructions with real-world wayfinding.
+              <strong>Field Research &amp; Co-Creation:</strong> Observed passengers directly at airport kiosks and bag
+              drop counters, running iterative rounds of testing with tangible prototypes to refine phone-to-machine
+              handoffs. Facilitated co-creation workshops with HKIA and internal operations teams to translate field
+              findings into practical O2O solutions.
             </li>
           </ul>
         </div>
@@ -268,113 +252,177 @@
         </div>
       </section>
 
-      <!-- Visuals: Simplified Service Blueprint + NDA-Safe UI / Interaction Highlights -->
+      <!-- Visuals: Traditional Flow vs Mobile Express Bag Drop Comparison + Key UI Screens -->
       <section class="case-block case-block--full" data-reveal>
-        <span class="case-block__label" data-i18n="case1.s3.label">03 · Service Blueprint &amp; O2O Handoff (NDA-Safe)</span>
-        <h2 style="max-width: 48ch;" data-i18n="case1.s3.title">Bypassing airport kiosks by aligning digital wayfinding, signage, and biometric gates</h2>
+        <span class="case-block__label" data-i18n="case1.s3.label">03 · The Solution</span>
+        <h2 style="max-width: 48ch;" data-i18n="case1.s3.title">Moving Verification Upstream to Create a Single-Stop Bag Drop</h2>
+        <p style="max-width: 68ch; margin-top: 0.75rem; color: var(--ink-secondary);" data-i18n="case1.s3.intro">
+          The biggest bottleneck wasn't dropping the bag itself. It was forcing checked-in travelers to stop at a
+          check-in kiosk just to re-verify their passport and print a tag before queuing a second time to drop luggage.
+          By moving passport scanning into the mobile check-in flow and aligning physical airport touchpoints around
+          facial recognition, we turned a multi-stop process into a direct walk-up drop-off.
+        </p>
 
-        <figure class="diagram-frame">
-          <svg viewBox="0 0 920 436" width="100%" role="img" aria-labelledby="ft-svg-title ft-svg-desc">
-            <title id="ft-svg-title">Simplified O2O Service Blueprint and NDA-safe interaction highlights for Flight Token</title>
-            <desc id="ft-svg-desc">Four-step end-to-end service blueprint replacing airport kiosks with mobile Flight Token, synchronized HKIA physical signage, sub-60-second express bag drop, and biometric lounge entry scaling.</desc>
+        <div class="ft-compare" data-ft-compare>
+          <div class="ft-compare__controls" role="tablist" aria-label="Compare Traditional Flow and Mobile Express Bag Drop">
+            <button type="button" class="ft-compare__pill" role="tab" aria-selected="false" data-ft-tab="before" data-i18n="case1.s3.tab.before">Traditional Flow</button>
+            <button type="button" class="ft-compare__pill is-active" role="tab" aria-selected="true" data-ft-tab="after" data-i18n="case1.s3.tab.after">Mobile Express Bag Drop</button>
+          </div>
 
-            <text x="18" y="26" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">SIMPLIFIED O2O SERVICE BLUEPRINT (KIOSK-FREE JOURNEY)</text>
+          <!-- Before: Traditional Flow -->
+          <div class="ft-compare__panel" role="tabpanel" data-ft-panel="before" hidden>
+            <p class="ft-compare__meta" data-i18n="case1.s3.before.meta">Before · 2-Stop Flow at Airport · ~5 mins</p>
+            <div class="ft-compare__grid">
+              <article class="ft-step-card">
+                <span class="ft-step-card__num" data-i18n="case1.s3.step1">STEP 01 · YOUR OWN DEVICE</span>
+                <h3 class="ft-step-card__title" data-i18n="case1.s3.before.s1.title">Complete Online Check-In</h3>
+                <p class="ft-step-card__body" data-i18n="case1.s3.before.s1.body">Check in online on mobile, choose your seat, and get your boarding pass.</p>
+              </article>
+              <article class="ft-step-card">
+                <span class="ft-step-card__num" data-i18n="case1.s3.step2">STEP 02 · CHECK-IN KIOSK</span>
+                <h3 class="ft-step-card__title" data-i18n="case1.s3.before.s2.title">Print Your Bag Tag</h3>
+                <p class="ft-step-card__body" data-i18n="case1.s3.before.s2.body">Queue at a check-in kiosk to scan your passport and print a bag tag.</p>
+              </article>
+              <article class="ft-step-card">
+                <span class="ft-step-card__num" data-i18n="case1.s3.step3">STEP 03 · BAG DROP KIOSK</span>
+                <h3 class="ft-step-card__title" data-i18n="case1.s3.before.s3.title">Drop Your Bag</h3>
+                <p class="ft-step-card__body" data-i18n="case1.s3.before.s3.body">Queue again at the bag drop kiosk to scan your boarding pass and drop your bag.</p>
+              </article>
+            </div>
+          </div>
 
-            <g transform="translate(18, 42)">
-              <rect x="0" y="0" width="204" height="124" rx="10" class="svg-canvas svg-stroke-border" stroke-width="1.2"/>
-              <text x="16" y="24" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">STEP 01 · MOBILE PREP</text>
-              <text x="16" y="46" font-family="Satoshi, sans-serif" font-size="14" font-weight="700" class="svg-text-primary">App Check-in &amp; Guide</text>
-              <text x="16" y="68" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Passenger enrolls in app</text>
-              <text x="16" y="85" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">with redesigned tutorial</text>
-              <text x="16" y="102" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">showing terminal path.</text>
+          <!-- After: Mobile Express Bag Drop -->
+          <div class="ft-compare__panel is-active" role="tabpanel" data-ft-panel="after">
+            <p class="ft-compare__meta ft-compare__meta--accent" data-i18n="case1.s3.after.meta">After · Mobile Express Bag Drop · Under 60 seconds</p>
+            <div class="ft-compare__grid">
+              <article class="ft-step-card">
+                <span class="ft-step-card__num" data-i18n="case1.s3.step1">STEP 01 · MOBILE</span>
+                <h3 class="ft-step-card__title" data-i18n="case1.s3.after.s1.title">Check-In &amp; Passport Scan</h3>
+                <p class="ft-step-card__body" data-i18n="case1.s3.after.s1.body">Complete online check-in and scan passport on mobile before arriving at the airport.</p>
+              </article>
+              <article class="ft-step-card ft-step-card--eliminated">
+                <span class="ft-step-card__num" data-i18n="case1.s3.after.s2.num">SKIPPED · CHECK-IN KIOSK</span>
+                <h3 class="ft-step-card__title" data-i18n="case1.s3.after.s2.title">No Kiosk Queue</h3>
+                <p class="ft-step-card__body" data-i18n="case1.s3.after.s2.body">Check-in kiosk stop eliminated completely.</p>
+              </article>
+              <article class="ft-step-card ft-step-card--highlight">
+                <span class="ft-step-card__num" data-i18n="case1.s3.after.s3.num">STEP 02 · EXPRESS DROP</span>
+                <h3 class="ft-step-card__title" data-i18n="case1.s3.after.s3.title">Face Verify &amp; Drop Bag</h3>
+                <p class="ft-step-card__body" data-i18n="case1.s3.after.s3.body">Head straight to the express bag drop kiosk, verify via facial recognition, and drop the bag.</p>
+              </article>
+            </div>
+          </div>
+        </div>
 
-              <line x1="204" y1="62" x2="224" y2="62" class="svg-stroke-accent" stroke-width="1.6"/>
-              <polygon points="222,58 230,62 222,66" class="svg-accent"/>
+        <div class="case-ui-strip case-ui-strip--mockups" style="margin-top: 2.25rem;" aria-label="Flight Token key UI screens in iPhone mockups">
+            <figure class="case-ui-slot">
+              <div class="iphone-mockup">
+                <div class="iphone-mockup__screen ft-s1-stage">
+                  <div class="iphone-mockup__statusbar" aria-hidden="true">
+                    <span class="iphone-mockup__time">9:41</span>
+                    <span class="iphone-mockup__status-icons">
+                      <svg width="15" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                      <svg width="14" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                      <svg width="22" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                    </span>
+                  </div>
+                  <span class="iphone-mockup__island" aria-hidden="true"></span>
+                  <img class="ft-s1-base" src="../assets/images/flight-token-ui-1-register.jpg" alt="Express Bag Drop onboarding screen titled The fastest way to drop your bag transitioning to NFC passport chip scanning" width="441" height="955" loading="lazy">
+                  <div class="ft-s1-nfc-wrap" aria-hidden="true">
+                    <img class="ft-s1-nfc" src="../assets/images/flight-token-ui-1-nfc.png" alt="" width="441" height="955" loading="lazy">
+                    <svg class="ft-nfc-anim" viewBox="0 0 240 240" fill="none">
+                      <defs>
+                        <clipPath id="ft-nfc-circle-clip">
+                          <circle cx="120" cy="124" r="98"/>
+                        </clipPath>
+                      </defs>
+                      <!-- Soft circular backdrop -->
+                      <circle cx="120" cy="124" r="98" fill="#EBF2F2"/>
+                      <!-- Navy PASSPORT booklet -->
+                      <rect x="74" y="34" width="92" height="132" rx="6" fill="#2A3B4C"/>
+                      <text x="120" y="61" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#E6EEF2">PASSPORT</text>
+                      <!-- Animated hand holding iPhone moving smoothly over passport -->
+                      <g clip-path="url(#ft-nfc-circle-clip)">
+                        <g class="ft-nfc-hand">
+                          <!-- Sleeve / cuff -->
+                          <path d="M58 232 L78 192 L116 212 L96 246 Z" fill="#5D6B7D"/>
+                          <circle cx="96" cy="212" r="3" fill="#DDE5EC"/>
+                          <circle cx="91" cy="222" r="3" fill="#DDE5EC"/>
+                          <!-- Palm & thumb -->
+                          <path d="M78 192 L82 142 C82 126 92 124 94 134 L94 166 L146 166 L146 188 C142 204 128 214 110 212 Z" fill="#F5E4D5"/>
+                          <!-- Phone frame -->
+                          <rect x="92" y="72" width="58" height="114" rx="10" fill="#1E2428"/>
+                          <rect x="96" y="76" width="50" height="106" rx="7" fill="#FFFFFF"/>
+                          <rect x="112" y="76" width="18" height="4.5" rx="2.2" fill="#1E2428"/>
+                          <!-- Fingers wrapping right edge of phone -->
+                          <ellipse cx="149" cy="112" rx="7.5" ry="5.5" fill="#F5E4D5" stroke="#DEC9B6" stroke-width="1"/>
+                          <ellipse cx="151" cy="125" rx="7.5" ry="5.5" fill="#F5E4D5" stroke="#DEC9B6" stroke-width="1"/>
+                          <ellipse cx="150" cy="138" rx="7.5" ry="5.5" fill="#F5E4D5" stroke="#DEC9B6" stroke-width="1"/>
+                          <ellipse cx="148" cy="150" rx="7" ry="5" fill="#F5E4D5" stroke="#DEC9B6" stroke-width="1"/>
+                          <!-- Popping checkmark tick on phone screen -->
+                          <g class="ft-nfc-tick">
+                            <circle cx="121" cy="126" r="16" fill="#EBF4F3" stroke="#C5DDDB" stroke-width="1.5"/>
+                            <path d="M113 126.5 L118.5 132 L129.5 120.5" stroke="#005D63" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                          </g>
+                        </g>
+                      </g>
+                    </svg>
+                  </div>
+                  <span class="ft-s1-scrim" aria-hidden="true"></span>
+                  <img class="ft-s1-sheet" src="../assets/images/flight-token-ui-1-nfc-sheet.png" alt="" aria-hidden="true" width="419" height="450" loading="lazy">
+                  <img class="ft-s1-success" src="../assets/images/flight-token-ui-1-success.jpg" alt="" aria-hidden="true" width="441" height="955" loading="lazy">
+                  <span class="iphone-mockup__home-bar" aria-hidden="true"></span>
+                </div>
+              </div>
+              <figcaption class="case-ui-slot__caption" data-i18n="case1.s3.ui1.cap">01 · Express Bag Drop Onboarding &amp; NFC Scan</figcaption>
+            </figure>
 
-              <rect x="232" y="0" width="204" height="124" rx="10" class="svg-accent-tint svg-stroke-accent" stroke-width="1.4"/>
-              <text x="248" y="24" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">STEP 02 · DIGITAL BRIDGE</text>
-              <text x="248" y="46" font-family="Satoshi, sans-serif" font-size="14" font-weight="700" class="svg-text-primary">Flight Token Issued</text>
-              <text x="248" y="68" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Biometric token synced</text>
-              <text x="248" y="85" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">with HKIA hardware—</text>
-              <text x="248" y="102" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">skipping kiosk queues.</text>
+            <figure class="case-ui-slot">
+              <div class="iphone-mockup">
+                <div class="iphone-mockup__screen" style="background: #f5f7f7; display: grid; place-items: center; padding: 2rem 1.25rem; text-align: center;">
+                  <div class="iphone-mockup__statusbar" aria-hidden="true">
+                    <span class="iphone-mockup__time">9:41</span>
+                    <span class="iphone-mockup__status-icons">
+                      <svg width="15" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                      <svg width="14" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                      <svg width="22" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                    </span>
+                  </div>
+                  <span class="iphone-mockup__island" aria-hidden="true"></span>
+                  <div style="display: grid; gap: 0.45rem;">
+                    <span class="eyebrow">SCREEN 02</span>
+                    <strong style="font-size: 0.9rem; color: var(--ink-primary);">1-Step Express Bag Drop</strong>
+                    <span style="font-size: 0.78rem; color: var(--ink-muted);">Ready for UI screen</span>
+                  </div>
+                  <span class="iphone-mockup__home-bar" aria-hidden="true"></span>
+                </div>
+              </div>
+              <figcaption class="case-ui-slot__caption" data-i18n="case1.s3.ui2.cap">02 · 1-Step Express Bag Drop (&lt;60s)</figcaption>
+            </figure>
 
-              <line x1="436" y1="62" x2="456" y2="62" class="svg-stroke-accent" stroke-width="1.6"/>
-              <polygon points="454,58 462,62 454,66" class="svg-accent"/>
-
-              <rect x="464" y="0" width="204" height="124" rx="10" class="svg-canvas svg-stroke-border" stroke-width="1.2"/>
-              <text x="480" y="24" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">STEP 03 · WAYFINDING</text>
-              <text x="480" y="46" font-family="Satoshi, sans-serif" font-size="14" font-weight="700" class="svg-text-primary">Aligned HKIA Signage</text>
-              <text x="480" y="68" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">Updated airport signage</text>
-              <text x="480" y="85" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">matches in-app visual</text>
-              <text x="480" y="102" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">cues to Express lanes.</text>
-
-              <line x1="668" y1="62" x2="688" y2="62" class="svg-stroke-accent" stroke-width="1.6"/>
-              <polygon points="686,58 694,62 686,66" class="svg-accent"/>
-
-              <rect x="696" y="0" width="188" height="124" rx="10" class="svg-canvas svg-stroke-border" stroke-width="1.2"/>
-              <text x="712" y="24" font-family="Satoshi, sans-serif" font-size="10" font-weight="700" class="svg-text-accent">STEP 04 · EXPRESS GATE</text>
-              <text x="712" y="46" font-family="Satoshi, sans-serif" font-size="14" font-weight="700" class="svg-text-primary">1-Step Bag Drop</text>
-              <text x="712" y="68" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">5 min → &lt;60 sec flow;</text>
-              <text x="712" y="85" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">&gt;85% success rate with</text>
-              <text x="712" y="102" font-family="Satoshi, sans-serif" font-size="11.5" class="svg-text-secondary">CAD exemption secured.</text>
-            </g>
-
-            <line x1="18" y1="186" x2="902" y2="186" class="svg-stroke-hairline" stroke-width="1"/>
-            <text x="18" y="212" font-family="Satoshi, sans-serif" font-size="10.5" font-weight="700" class="svg-text-accent">NDA-SAFE UI / INTERACTION HIGHLIGHTS &amp; LOUNGE SCALING</text>
-
-            <g transform="translate(18, 230)">
-              <rect x="0" y="0" width="250" height="186" rx="14" class="svg-subtle svg-stroke-border" stroke-width="1.3"/>
-              <text x="18" y="26" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-muted">MOBILE · WAYFINDING GUIDE</text>
-              <rect x="18" y="38" width="214" height="60" rx="8" class="svg-surface svg-stroke-hairline" stroke-width="1"/>
-              <circle cx="44" cy="68" r="14" class="svg-accent-tint svg-stroke-accent" stroke-width="1.3"/>
-              <path d="M38 68 L42 72 L51 63" fill="none" class="svg-stroke-accent" stroke-width="2" stroke-linecap="round"/>
-              <text x="70" y="62" font-family="Satoshi, sans-serif" font-size="12" font-weight="700" class="svg-text-primary">Flight Token Ready</text>
-              <text x="70" y="79" font-family="Satoshi, sans-serif" font-size="10.5" class="svg-text-secondary">Follow Express Bag Drop signs</text>
-              <rect x="18" y="110" width="214" height="32" rx="6" class="svg-accent"/>
-              <text x="125" y="130" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="11" font-weight="700" class="svg-text-on-accent">See Terminal Tutorial</text>
-              <text x="18" y="166" font-family="Satoshi, sans-serif" font-size="10" class="svg-text-muted">Synced with physical HKIA signage</text>
-            </g>
-
-            <g transform="translate(280, 300)">
-              <line x1="0" y1="20" x2="62" y2="20" class="svg-stroke-accent" stroke-width="1.8" stroke-dasharray="4 3"/>
-              <polygon points="60,15 70,20 60,25" class="svg-accent"/>
-              <text x="34" y="8" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="9" font-weight="600" class="svg-text-accent">HANDOFF</text>
-            </g>
-
-            <g transform="translate(362, 230)">
-              <rect x="0" y="0" width="286" height="186" rx="14" class="svg-subtle svg-stroke-border" stroke-width="1.3"/>
-              <text x="18" y="26" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-muted">BAG DROP · SINGLE-STEP (&lt;60S)</text>
-              <rect x="18" y="38" width="250" height="106" rx="8" class="svg-surface svg-stroke-accent" stroke-width="1.3"/>
-              <rect x="34" y="54" width="66" height="72" rx="8" class="svg-accent-tint svg-stroke-accent" stroke-width="1.2" stroke-dasharray="4 3"/>
-              <circle cx="67" cy="84" r="14" fill="none" class="svg-stroke-accent" stroke-width="1.5"/>
-              <path d="M53 114 C57 104 77 104 81 114" fill="none" class="svg-stroke-accent" stroke-width="1.5"/>
-              <text x="116" y="72" font-family="Satoshi, sans-serif" font-size="12.5" font-weight="700" class="svg-text-primary">1. Face Verification</text>
-              <text x="116" y="92" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-secondary">2. Place bag &amp; tag</text>
-              <text x="116" y="110" font-family="Satoshi, sans-serif" font-size="11" class="svg-text-accent">No extra passport scan*</text>
-              <text x="18" y="166" font-family="Satoshi, sans-serif" font-size="10" class="svg-text-muted">*CAD regulatory exemption removed drop-off</text>
-            </g>
-
-            <g transform="translate(658, 300)">
-              <line x1="0" y1="20" x2="46" y2="20" class="svg-stroke-accent" stroke-width="1.8" stroke-dasharray="4 3"/>
-              <polygon points="44,15 54,20 44,25" class="svg-accent"/>
-              <text x="26" y="8" text-anchor="middle" font-family="Satoshi, sans-serif" font-size="9" font-weight="600" class="svg-text-accent">SCALE</text>
-            </g>
-
-            <g transform="translate(720, 230)">
-              <rect x="0" y="0" width="182" height="186" rx="14" class="svg-accent-tint svg-stroke-accent" stroke-width="1.4"/>
-              <text x="16" y="26" font-family="Satoshi, sans-serif" font-size="9.5" font-weight="700" class="svg-text-accent">LOUNGE ENTRY KIOSK</text>
-              <rect x="16" y="42" width="150" height="98" rx="8" class="svg-surface svg-stroke-hairline" stroke-width="1"/>
-              <text x="30" y="68" font-family="Satoshi, sans-serif" font-size="12" font-weight="700" class="svg-text-primary">Biometric Welcome</text>
-              <text x="30" y="88" font-family="Satoshi, sans-serif" font-size="10.5" class="svg-text-secondary">Self-service entry</text>
-              <text x="30" y="105" font-family="Satoshi, sans-serif" font-size="10.5" class="svg-text-secondary">using same token</text>
-              <text x="16" y="166" font-family="Satoshi, sans-serif" font-size="10" class="svg-text-secondary">Tested inside lounge build</text>
-            </g>
-          </svg>
-          <figcaption class="diagram-caption">
-            <span data-i18n="case1.s3.capLeft">Simplified Service Blueprint + NDA-safe interaction highlights</span>
-            <span data-i18n="case1.s3.capRight">HKIA Pilot → CAD Exemption → Biometric Lounge Entry</span>
-          </figcaption>
-        </figure>
+            <figure class="case-ui-slot">
+              <div class="iphone-mockup">
+                <div class="iphone-mockup__screen" style="background: #f5f7f7; display: grid; place-items: center; padding: 2rem 1.25rem; text-align: center;">
+                  <div class="iphone-mockup__statusbar" aria-hidden="true">
+                    <span class="iphone-mockup__time">9:41</span>
+                    <span class="iphone-mockup__status-icons">
+                      <svg width="15" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                      <svg width="14" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                      <svg width="22" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                    </span>
+                  </div>
+                  <span class="iphone-mockup__island" aria-hidden="true"></span>
+                  <div style="display: grid; gap: 0.45rem;">
+                    <span class="eyebrow">SCREEN 03</span>
+                    <strong style="font-size: 0.9rem; color: var(--ink-primary);">Bag Checked &amp; Confirmation</strong>
+                    <span style="font-size: 0.78rem; color: var(--ink-muted);">Ready for UI screen</span>
+                  </div>
+                  <span class="iphone-mockup__home-bar" aria-hidden="true"></span>
+                </div>
+              </div>
+              <figcaption class="case-ui-slot__caption" data-i18n="case1.s3.ui3.cap">03 · Baggage Checked &amp; Status Confirmation</figcaption>
+            </figure>
+          </div>
       </section>
 
       <section class="case-block" data-reveal>
@@ -392,41 +440,26 @@
         <span class="case-block__label" data-i18n="case1.s5.label">05 · The Outcome</span>
         <h2 data-i18n="case1.s5.title">An airline-first biometric journey at scale</h2>
 
-        <div class="metrics-strip" style="max-width: 920px;" aria-label="Flight Token measurable outcomes">
-          <div class="metric-cell">
-            <span class="metric-cell__value" data-i18n="case1.s5.k1.val">1st Airline</span>
-            <span class="metric-cell__label" data-i18n="case1.s5.k1.label">Brought biometric bag drop to a mobile app with HKIA</span>
-          </div>
-          <div class="metric-cell">
-            <span class="metric-cell__value" data-i18n="case1.s5.k2.val">5m → &lt;60s</span>
-            <span class="metric-cell__label" data-i18n="case1.s5.k2.label">Streamlined from a 2-step process to a single step</span>
-          </div>
-          <div class="metric-cell">
-            <span class="metric-cell__value" data-i18n="case1.s5.k3.val">&gt;85%</span>
-            <span class="metric-cell__label" data-i18n="case1.s5.k3.label">Success rate alongside steady MoM adoption growth</span>
-          </div>
-          <div class="metric-cell">
-            <span class="metric-cell__value" data-i18n="case1.s5.k4.val">O2O Standard</span>
-            <span class="metric-cell__label" data-i18n="case1.s5.k4.label">Set the benchmark for online-to-offline airport design</span>
+        <div class="more-work-outcomes" style="max-width: 920px;" aria-label="Flight Token measurable outcomes">
+          <div class="more-work-kpis">
+            <div class="more-work-kpi">
+              <span class="more-work-kpi__val" data-i18n="case1.s5.k1.val">1st Airline</span>
+              <span class="more-work-kpi__label" data-i18n="case1.s5.k1.label">Brought biometric bag drop to a mobile app with HKIA</span>
+            </div>
+            <div class="more-work-kpi">
+              <span class="more-work-kpi__val" data-i18n="case1.s5.k2.val">5m → &lt;60s</span>
+              <span class="more-work-kpi__label" data-i18n="case1.s5.k2.label">Streamlined from a 2-step process to a single step</span>
+            </div>
+            <div class="more-work-kpi">
+              <span class="more-work-kpi__val" data-i18n="case1.s5.k3.val">&gt;85%</span>
+              <span class="more-work-kpi__label" data-i18n="case1.s5.k3.label">Success rate alongside steady MoM adoption growth</span>
+            </div>
+            <div class="more-work-kpi">
+              <span class="more-work-kpi__val" data-i18n="case1.s5.k4.val">O2O Standard</span>
+              <span class="more-work-kpi__label" data-i18n="case1.s5.k4.label">Set the benchmark for online-to-offline airport design</span>
+            </div>
           </div>
         </div>
-
-        <ul class="case-bullets" style="max-width: 72ch; margin-top: 0.5rem;">
-          <li data-i18n="case1.s5.b1">
-            Became the very first airline to bring biometric bag drop to a mobile app, co-creating an award-winning
-            airport experience with HKIA.
-          </li>
-          <li data-i18n="case1.s5.b2">
-            Successfully launched mobile express bag drop, streamlining the airport check-in and bag drop procedure from
-            a 2-step, 5-minute process to a single step completed in under 60 seconds.
-          </li>
-          <li data-i18n="case1.s5.b3">
-            Drove steady month-on-month adoption growth while achieving a success rate of over 85%.
-          </li>
-          <li data-i18n="case1.s5.b4">
-            Set a new standard for how we design online-to-offline (O2O) airport experiences.
-          </li>
-        </ul>
       </section>
 
       <section class="case-block" data-reveal>

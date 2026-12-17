@@ -134,7 +134,7 @@ button {
 }
 
 .section-subtitle {
-  font-size: var(--text-lg);
+  font-size: var(--text-base);
   color: var(--ink-secondary);
   line-height: 1.6;
 }

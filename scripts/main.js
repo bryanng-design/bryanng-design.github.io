@@ -1,5 +1,4 @@
 (function () {
-  var THEME_KEY = 'bryanng-theme';
   var DRAFTS_KEY = 'bryanng-hide-drafts';
   var LANG_KEY = 'bryanng-lang';
   var NOTICE_DISMISSED_KEY = 'bryanng-lang-notice-dismissed';
@@ -38,27 +37,6 @@
         enSnapshots.html[key] = el.innerHTML;
       }
     });
-  }
-
-  function updateThemeButton(theme) {
-    var toggleBtn = document.querySelector('[data-theme-toggle]');
-    if (!toggleBtn) return;
-    var isDark = theme === 'dark';
-    toggleBtn.setAttribute('aria-pressed', String(isDark));
-    var label = toggleBtn.querySelector('[data-theme-label]');
-    var sunIcon = toggleBtn.querySelector('[data-icon-sun]');
-    var moonIcon = toggleBtn.querySelector('[data-icon-moon]');
-    if (label) {
-      if (currentLang === 'zh-CN') {
-        label.textContent = isDark ? '浅色' : '深色';
-      } else {
-        label.textContent = isDark ? 'Light' : 'Dark';
-      }
-    }
-    if (sunIcon && moonIcon) {
-      sunIcon.hidden = !isDark;
-      moonIcon.hidden = isDark;
-    }
   }
 
   function updateDraftsButton(hidden) {
@@ -181,7 +159,6 @@
       if (label) label.textContent = isZh ? 'EN' : '中';
     }
 
-    updateThemeButton(document.documentElement.getAttribute('data-theme') || 'light');
     updateDraftsButton(document.body.classList.contains('hide-drafts'));
     updateLangNotice(missingCount > 0);
   }
@@ -207,24 +184,6 @@
         setLanguage(currentLang === 'zh-CN' ? 'en' : 'zh-CN');
       });
     }
-  }
-
-  function initTheme() {
-    var root = document.documentElement;
-    var toggleBtn = document.querySelector('[data-theme-toggle]');
-    if (!toggleBtn) return;
-
-    var currentTheme = root.getAttribute('data-theme') || 'light';
-    updateThemeButton(currentTheme);
-
-    toggleBtn.addEventListener('click', function () {
-      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      try {
-        localStorage.setItem(THEME_KEY, next);
-      } catch (e) {}
-      updateThemeButton(next);
-    });
   }
 
   function initMobileMenu() {
@@ -516,12 +475,36 @@
     }
   }
 
+  function initFtCompare() {
+    document.querySelectorAll('[data-ft-compare]').forEach(function (root) {
+      var tabs = root.querySelectorAll('[data-ft-tab]');
+      var panels = root.querySelectorAll('[data-ft-panel]');
+      if (!tabs.length || !panels.length) return;
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var target = tab.getAttribute('data-ft-tab');
+          tabs.forEach(function (t) {
+            var active = t === tab;
+            t.classList.toggle('is-active', active);
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          panels.forEach(function (p) {
+            var match = p.getAttribute('data-ft-panel') === target;
+            p.classList.toggle('is-active', match);
+            p.hidden = !match;
+          });
+        });
+      });
+    });
+  }
+
   function init() {
-    initTheme();
     initDraftToggle();
     initLanguage();
     initMobileMenu();
     initTabs();
+    initFtCompare();
     initSolutionModals();
     initCopyButtons();
     initVoucherHeroStages();

@@ -8,11 +8,6 @@
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('bryanng-theme');
-        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-        if (saved === 'dark' || (!saved && prefersDark)) {
-          document.documentElement.setAttribute('data-theme', 'dark');
-        }
         var lang = localStorage.getItem('bryanng-lang');
         if (lang === 'zh-CN') {
           document.documentElement.setAttribute('lang', 'zh-CN');
@@ -53,17 +48,6 @@
       <div class="header-controls">
         <button class="icon-btn" type="button" data-lang-toggle aria-pressed="false" aria-label="切换至简体中文">
           <span class="mono-num" data-lang-label>中</span>
-        </button>
-
-        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
-          <svg data-icon-moon width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-          <svg data-icon-sun hidden width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-          </svg>
-          <span data-theme-label>Dark</span>
         </button>
 
         <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
