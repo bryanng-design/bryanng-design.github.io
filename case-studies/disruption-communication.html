@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en" data-page-title-key="case3.meta.title" data-page-desc-key="case3.meta.description">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disruption Communication — Bryan Ng</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <meta name="description" content="Crisis UX & Design Leadership case study: creating a severity framework and scaling calm, actionable localized updates across App Push, SMS, and Email.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="../styles/components.css">
+  <link rel="stylesheet" href="../styles/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="ui.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <span class="brand__mark" aria-hidden="true">BN</span>
+        <span class="brand__meta">
+          <span class="brand__name">Bryan Ng</span>
+          <span class="brand__role" data-i18n="ui.brand.role">Product Design Lead</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a class="nav-link" href="../index.html#work" aria-current="page" data-i18n="ui.nav.work">Work</a>
+        <a class="nav-link" href="../index.html#scope" data-i18n="ui.nav.scope">Scope</a>
+        <a class="nav-link" href="../index.html#leadership" data-i18n="ui.nav.leadership">Leadership</a>
+        <a class="nav-link" href="../index.html#ai" data-i18n="ui.nav.ai">AI Workflows</a>
+        <a class="nav-link" href="../index.html#contact" data-i18n="ui.nav.contact">CV &amp; Contact</a>
+      </nav>
+
+      <div class="header-controls">
+<button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-nav" data-mobile-nav aria-label="Mobile Navigation" aria-hidden="true">
+    <a class="nav-link" href="../index.html#work" data-i18n="ui.mobile.work">Selected Case Studies</a>
+    <a class="nav-link" href="../index.html#scope" data-i18n="ui.mobile.scope">Scope &amp; Ecosystem</a>
+    <a class="nav-link" href="../index.html#leadership" data-i18n="ui.mobile.leadership">Leadership &amp; Scaling Design</a>
+    <a class="nav-link" href="../index.html#ai" data-i18n="ui.mobile.ai">AI Adoption in Design</a>
+    <a class="nav-link" href="../index.html#contact" data-i18n="ui.mobile.contact">CV &amp; Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__top">
+          <a class="breadcrumb" href="../index.html#work" data-i18n="ui.case.back">← Back to Selected Work</a>
+        </div>
+        <div style="display: grid; gap: 1rem;">
+          <span class="eyebrow" data-i18n="case3.eyebrow">Case Study 4</span>
+          <h1 class="case-hero__title" data-i18n="case3.title">Disruption Communication</h1>
+          <p class="section-subtitle" style="max-width: 62ch;" data-i18n="case3.subtitle">
+            “We need to apologize at least three times.” How I used passenger research to challenge legacy habits and turn anxious, wall-of-text disruption emails into calm, actionable app and email updates.
+          </p>
+          <ul class="tag-list">
+            <li class="tag tag--accent" data-i18n="case3.t1">Flight Experience</li>
+            <li class="tag" data-i18n="case3.t2">Research-Led Alignment</li>
+          </ul>
+        </div>
+
+        <figure class="case-hero-media">
+          <div class="case-hero-media__frame case-hero-media__frame--filled">
+            <img src="../assets/images/disruption-communication-hero.jpg" alt="Over-the-shoulder view of a traveler at Hong Kong International Airport calmly viewing their rearranged Cathay Pacific flight details on an iPhone" width="1376" height="768" loading="eager">
+            <img class="disruption-lightning-layer disruption-lightning-layer--left" src="../assets/images/disruption-communication-hero-flash-left.jpg" alt="" width="1376" height="768" aria-hidden="true">
+            <img class="disruption-lightning-layer disruption-lightning-layer--main" src="../assets/images/disruption-communication-hero-flash.jpg" alt="" width="1376" height="768" aria-hidden="true">
+            <img class="disruption-lightning-layer disruption-lightning-layer--right" src="../assets/images/disruption-communication-hero-flash-right.jpg" alt="" width="1376" height="768" aria-hidden="true">
+          </div>
+        </figure>
+
+        <div class="case-meta-bar">
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case3.m1.label">My role</span>
+            <span class="case-meta-item__val" data-i18n="case3.m1.val">Design Lead · Guiding designers across squads</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case3.m2.label">Partner with</span>
+            <span class="case-meta-item__val" data-i18n="case3.m2.val">Operations · Customer Care · Legal &amp; Compliance</span>
+          </div>
+          <div class="case-meta-item">
+            <span class="case-meta-item__label" data-i18n="case3.m3.label">Channel</span>
+            <span class="case-meta-item__val" data-i18n="case3.m3.val">Mobile App, SMS &amp; Email</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="container case-article">
+      <section class="case-block case-block--full case-split" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s1.label">The Challenge</span>
+        <div class="case-split__copy">
+          <h2 data-i18n="case3.s1.title">15x+ hotline spikes and unreadable “essay” emails</h2>
+          <div class="case-quote-grid">
+            <div class="case-quote-card">
+              <span class="case-quote-card__who" data-i18n="case3.s1.q1Who">Business Problem</span>
+              <p class="case-problem-text" data-i18n="case3.s1.q1Text">
+                During major flight disruptions, Cathay needed to provide clearer transparency. Instead, hotline demand
+                spiked to 15x+ normal call volume, jamming both the call center and online platforms.
+              </p>
+            </div>
+            <div class="case-quote-card">
+              <span class="case-quote-card__who" data-i18n="case3.s1.q2Who">Passenger Problem</span>
+              <p class="case-problem-text" data-i18n="case3.s1.q2Text">
+                Legacy disruption emails read like dense essays, originally structured to act as formal proof for
+                insurance claims, leaving stressed travelers struggling to digest the update or follow next steps.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="case-doodle-illustration case-split__media">
+          <div class="case-doodle-stage">
+            <img class="case-doodle-stage__layer" src="../assets/images/disruption-doodle-base.png" alt="Editorial ink doodle illustration of a stressed traveler with luggage looking at his vibrating phone in front of an airport FIDS departures board showing a cancelled flight alert" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-sweat" src="../assets/images/disruption-doodle-sweat.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-vibe" src="../assets/images/disruption-doodle-vibe.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-bell" src="../assets/images/disruption-doodle-bell.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-row1" src="../assets/images/disruption-doodle-row1.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-row2" src="../assets/images/disruption-doodle-row2.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-row3" src="../assets/images/disruption-doodle-row3.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-row4" src="../assets/images/disruption-doodle-row4.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-row5" src="../assets/images/disruption-doodle-row5.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-sparks" src="../assets/images/disruption-doodle-sparks.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+            <img class="case-doodle-stage__layer case-doodle-stage__layer--dc-cancel" src="../assets/images/disruption-doodle-cancel.png" alt="" aria-hidden="true" width="1376" height="774" loading="eager">
+          </div>
+        </figure>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s2.label">What I Did</span>
+        <h2 data-i18n="case3.s2.title">Defining the framework as Lead, guiding designers to scale it</h2>
+        <ul class="case-bullets">
+          <li data-i18n-html="case3.s2.b1">
+            <strong>Built the severity framework (as Lead):</strong> Partnered with the Operations team to categorize
+            different disruption types by severity, creating a unified communication framework for how and when to talk
+            to passengers.
+          </li>
+          <li data-i18n-html="case3.s2.b2">
+            <strong>Guided designers to scale it:</strong> Handed off and guided several designers on my team to apply
+            this framework to their own product areas, turning long, essay-like emails into short, scannable, and
+            actionable updates across App Push, SMS, and Email.
+          </li>
+          <li data-i18n-html="case3.s2.b3">
+            <strong>Designed for calm &amp; action:</strong> Focused the team on lowering passenger stress through clear
+            visual hierarchy and reassuring copy, guiding travelers to rebook themselves online instead of immediately
+            calling for help.
+          </li>
+          <li data-i18n-html="case3.s2.b4">
+            <strong>Challenged assumptions &amp; localized:</strong> Used user testing to show business teams that their
+            assumptions didn't match how stressed travelers actually read, and adapted the UX copy for the Mainland China
+            market so key instructions were crystal clear.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Business Assumptions vs. Research Reality -->
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case3.ins.label">Business Assumptions vs. Research Reality</span>
+        <h2 data-i18n="case3.ins.title">How research challenged what we thought travelers needed</h2>
+
+        <div class="solution-panel">
+          <p class="solution-panel__intro" data-i18n="case3.ins.intro">
+            Multi-market interviews with recently disrupted travelers exposed four sharp gaps between internal habits and real behavior.
+          </p>
+
+          <div class="solution-card-grid solution-card-grid--2col">
+            <article class="solution-card solution-card--contrast">
+              <div class="contrast-block contrast-block--assumption">
+                <span class="contrast-block__tag" data-i18n="case3.ins.tagAssump">ASSUMPTION</span>
+                <p class="contrast-block__quote" data-i18n="case3.ins.i1.assump">“Say sorry a few times so passengers feel we care.”</p>
+              </div>
+              <div class="contrast-block contrast-block--reality">
+                <span class="contrast-block__tag contrast-block__tag--accent" data-i18n="case3.ins.tagReal">RESEARCH REALITY</span>
+                <h3 class="solution-card__title" data-i18n="case3.ins.i1.title">Facts first, not apologies</h3>
+                <p class="solution-card__body" data-i18n="case3.ins.i1.body">
+                  Over 90% of testers (100% in HK and Mainland) said repeated apologies raised panic. They wanted flight details first.
+                </p>
+              </div>
+            </article>
+
+            <article class="solution-card solution-card--contrast">
+              <div class="contrast-block contrast-block--assumption">
+                <span class="contrast-block__tag" data-i18n="case3.ins.tagAssump">ASSUMPTION</span>
+                <p class="contrast-block__quote" data-i18n="case3.ins.i2.assump">“Keep the long email so people can claim insurance.”</p>
+              </div>
+              <div class="contrast-block contrast-block--reality">
+                <span class="contrast-block__tag contrast-block__tag--accent" data-i18n="case3.ins.tagReal">RESEARCH REALITY</span>
+                <h3 class="solution-card__title" data-i18n="case3.ins.i2.title">Clear actions beat long emails</h3>
+                <p class="solution-card__body" data-i18n="case3.ins.i2.body">
+                  Long text made people unsure if their flight was even confirmed. They just wanted clear options and when to call us.
+                </p>
+              </div>
+            </article>
+
+            <article class="solution-card solution-card--contrast">
+              <div class="contrast-block contrast-block--assumption">
+                <span class="contrast-block__tag" data-i18n="case3.ins.tagAssump">ASSUMPTION</span>
+                <p class="contrast-block__quote" data-i18n="case3.ins.i3.assump">“Mark every delay ‘Important’ so nobody misses it.”</p>
+              </div>
+              <div class="contrast-block contrast-block--reality">
+                <span class="contrast-block__tag contrast-block__tag--accent" data-i18n="case3.ins.tagReal">RESEARCH REALITY</span>
+                <h3 class="solution-card__title" data-i18n="case3.ins.i3.title">Too many alerts get tuned out</h3>
+                <p class="solution-card__body" data-i18n="case3.ins.i3.body">
+                  Treating a 5-minute delay like a cancellation trained people to ignore emails, while the app showed outdated info.
+                </p>
+              </div>
+            </article>
+
+            <article class="solution-card solution-card--contrast">
+              <div class="contrast-block contrast-block--assumption">
+                <span class="contrast-block__tag" data-i18n="case3.ins.tagAssump">ASSUMPTION</span>
+                <p class="contrast-block__quote" data-i18n="case3.ins.i4.assump">“Just translate the English email for China users.”</p>
+              </div>
+              <div class="contrast-block contrast-block--reality">
+                <span class="contrast-block__tag contrast-block__tag--accent" data-i18n="case3.ins.tagReal">RESEARCH REALITY</span>
+                <h3 class="solution-card__title" data-i18n="case3.ins.i4.title">Direct translation adds stress</h3>
+                <p class="solution-card__body" data-i18n="case3.ins.i4.body">
+                  Word-for-word translation missed local travel terms, leaving stressed Mainland travelers unsure what had happened.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual 1: Disruption Severity Framework (Responsive 3-Tier Cards) -->
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s3.label">Disruption Severity Framework</span>
+        <h2 data-i18n="case3.s3.title">Moving away from one-size-fits-all disruption messaging</h2>
+        <p data-i18n="case3.s3.desc">
+          We defined a three-tier framework anchored on impact level to govern which channels fire, the tone we use, and the actions passengers see across every touchpoint.
+        </p>
+
+        <div class="ft-compare__grid" style="margin-top: 0.75rem;" role="region" aria-label="Disruption severity framework across three urgency tiers">
+          <article class="ft-step-card ft-step-card--tier-low">
+            <span class="ft-step-card__num" data-i18n="case3.s3.t1.num">TIER 1 · LOW IMPACT DISRUPTION</span>
+            <h3 class="ft-step-card__title" data-i18n="case3.s3.t1.title">Minor delay or gate shift</h3>
+            <p class="ft-step-card__body" data-i18n-html="case3.s3.t1.body">
+              <strong>Channels:</strong> App Push + Live Status<br>
+              <strong>Tone:</strong> Informative &amp; reassuring<br>
+              <strong>Action:</strong> Highlight updated boarding time and gate
+            </p>
+          </article>
+          <article class="ft-step-card ft-step-card--tier-medium">
+            <span class="ft-step-card__num" data-i18n="case3.s3.t2.num">TIER 2 · MEDIUM IMPACT DISRUPTION</span>
+            <h3 class="ft-step-card__title" data-i18n="case3.s3.t2.title">Reschedule or missed connection</h3>
+            <p class="ft-step-card__body" data-i18n-html="case3.s3.t2.body">
+              <strong>Channels:</strong> App Push + SMS + Email<br>
+              <strong>Tone:</strong> Calm, direct guidance<br>
+              <strong>Action:</strong> Deep-link directly to alternative flights
+            </p>
+          </article>
+          <article class="ft-step-card ft-step-card--tier-critical">
+            <span class="ft-step-card__num" data-i18n="case3.s3.t3.num">TIER 3 · CRITICAL DISRUPTION</span>
+            <h3 class="ft-step-card__title" data-i18n="case3.s3.t3.title">Cancellation or major event</h3>
+            <p class="ft-step-card__body" data-i18n-html="case3.s3.t3.body">
+              <strong>Channels:</strong> Multi-channel sync<br>
+              <strong>Tone:</strong> Empathetic &amp; unambiguous<br>
+              <strong>Action:</strong> Primary 1-tap Self-Rebook or Refund
+            </p>
+          </article>
+        </div>
+
+        <div class="disruption-calm-callout">
+          <span class="disruption-calm-callout__label">
+            <span class="disruption-calm-callout__swatch" aria-hidden="true"></span>
+            <span data-i18n="case3.s3.calmLabel">BUILDING PATTERNS WITH COLOR</span>
+          </span>
+          <p class="disruption-calm-callout__body" data-i18n="case3.s3.calmBody">
+            A new “Calming Blue” was introduced to the design system to reassure passengers when everything is okay and no further action is needed.
+          </p>
+        </div>
+
+        <figure class="diagram-frame" style="margin-top: 1.75rem;">
+          <p style="margin: 0 0 1rem; font-size: var(--text-sm); color: var(--ink-secondary);" data-i18n="case3.s3.mapIntro">
+            Medium impact disruption on the app (reschedule or missed connection), aligned across every touchpoint.
+          </p>
+          <img src="../assets/images/disruption-touchpoints-map.png" alt="Coordinated disruption communication across six mobile touchpoints: Push Message, Homescreen, Manage Booking Hub, Disruption Details Page, Online Check-In Confirmation, and Boarding Pass" width="2400" height="1067" style="width: 100%; height: auto; display: block;" loading="lazy">
+        </figure>
+      </section>
+
+      <!-- The Solution: 3-Point Card + App & 3-Language Email Screens -->
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s4.label">The Solution</span>
+        <h2 data-i18n="case3.s4.title">One clear experience across app, email, and language</h2>
+
+        <div class="disrupt-solution-split">
+          <div class="disrupt-solution-card">
+            <ul class="disrupt-solution-points">
+              <li>
+                <span class="disrupt-solution-points__num">01</span>
+                <h3 class="disrupt-solution-points__title" data-i18n="case3.s4.p1.title">Facts first, not repeated apologies</h3>
+                <p class="disrupt-solution-points__body" data-i18n="case3.s4.p1.body">
+                  Led with what changed, the new flight card, and Calming Blue reassurance at the top instead of burying updates behind multiple apologies.
+                </p>
+              </li>
+              <li>
+                <span class="disrupt-solution-points__num">02</span>
+                <h3 class="disrupt-solution-points__title" data-i18n="case3.s4.p2.title">Make options immediately actionable</h3>
+                <p class="disrupt-solution-points__body" data-i18n="case3.s4.p2.body">
+                  Replaced long blocks of text with clear rebooking and cancellation buttons upfront, so passengers can act right away without calling support.
+                </p>
+              </li>
+              <li>
+                <span class="disrupt-solution-points__num">03</span>
+                <h3 class="disrupt-solution-points__title" data-i18n="case3.s4.p3.title">Tailored for every language</h3>
+                <p class="disrupt-solution-points__body" data-i18n="case3.s4.p3.body">
+                  Wrote natural phrasing separately for English, Simplified, and Traditional Chinese so stressed travelers understand immediately.
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="case-ui-strip case-ui-strip--mockups case-ui-strip--two disrupt-solution-screens" aria-label="Disruption communication app and localized email screens">
+            <figure class="case-ui-slot">
+              <div class="iphone-mockup">
+                <div class="iphone-mockup__screen disrupt-screen-stage">
+                  <img src="../assets/images/disruption-ui-app.jpg" alt="Mobile app disruption details screen showing Calming Blue rebooked flight card and clear self-service options" width="391" height="1024" loading="lazy">
+                </div>
+              </div>
+            </figure>
+
+            <figure class="case-ui-slot">
+              <div class="iphone-mockup">
+                <div class="iphone-mockup__screen disrupt-mail-client" data-disrupt-email-switcher>
+                  <!-- iOS Status Bar -->
+                  <div class="disrupt-mail-status" aria-hidden="true">
+                    <span>9:41</span>
+                    <span class="disrupt-mail-status__icons">
+                      <svg width="13" height="9" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                      <svg width="12" height="9" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4.2 7.2a5.7 5.7 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.2" fill="currentColor" stroke="none"/></svg>
+                      <svg width="19" height="10" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="1" width="20.5" height="10" rx="2.6" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/><rect x="2.5" y="2.75" width="17" height="6.5" rx="1.4" fill="currentColor"/><path d="M23 4.2v3.6a1.5 1.5 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.45"/></svg>
+                    </span>
+                  </div>
+
+                  <!-- Gmail Top Action Bar -->
+                  <div class="disrupt-mail-toolbar" aria-hidden="true">
+                    <span class="disrupt-mail-icon-btn">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                    </span>
+                    <span class="disrupt-mail-pillbar">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/></svg>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></svg>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>
+                    </span>
+                  </div>
+
+                  <!-- Scrollable Email Content -->
+                  <div class="disrupt-mail-scroll">
+                    <div class="disrupt-mail-subject-row">
+                      <div>
+                        <p class="disrupt-mail-subject" data-mail-subject>Your flight from Hong Kong has been rebooked</p>
+                        <span class="disrupt-mail-inbox-tag" data-mail-inbox>Inbox</span>
+                      </div>
+                      <svg class="disrupt-mail-star" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+
+                    <div class="disrupt-mail-sender">
+                      <span class="disrupt-mail-avatar" aria-hidden="true">C</span>
+                      <div class="disrupt-mail-sender__meta">
+                        <span class="disrupt-mail-sender__top">
+                          <span class="disrupt-mail-sender__name">Cathay Pacific</span>
+                          <span class="disrupt-mail-sender__time">09:00</span>
+                        </span>
+                        <span class="disrupt-mail-sender__to" data-mail-to>to me ⌄</span>
+                      </div>
+                      <span class="disrupt-mail-sender__actions" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>
+                      </span>
+                    </div>
+
+                    <div class="disrupt-email-stack">
+                      <img class="disrupt-email-slide is-active" data-lang="en" src="../assets/images/disruption-ui-email-en.png" alt="Redesigned disruption email in English with structured flight comparison and clear self-rebook CTA" width="912" height="3397" loading="lazy">
+                      <img class="disrupt-email-slide" data-lang="sc" src="../assets/images/disruption-ui-email-sc.png" alt="Redesigned disruption email in Simplified Chinese adapted for Mainland China travelers" width="456" height="1649" loading="lazy">
+                      <img class="disrupt-email-slide" data-lang="tc" src="../assets/images/disruption-ui-email-tc.png" alt="Redesigned disruption email in Traditional Chinese for Hong Kong and Taiwan travelers" width="912" height="3357" loading="lazy">
+                    </div>
+                  </div>
+
+                  <!-- Gmail Bottom Reply / Forward Bar -->
+                  <div class="disrupt-mail-footer" aria-hidden="true">
+                    <span class="disrupt-mail-action-pill">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>
+                      <span data-mail-reply>Reply</span>
+                    </span>
+                    <span class="disrupt-mail-action-pill">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 14 20 9 15 4"/><path d="M4 20v-7a4 4 0 0 1 4-4h12"/></svg>
+                      <span data-mail-forward>Forward</span>
+                    </span>
+                    <span class="disrupt-mail-emoji-btn">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="disrupt-lang-pills" role="tablist" aria-label="Email language preview" data-disrupt-lang-pills>
+                <button type="button" class="disrupt-lang-pill is-active" role="tab" aria-selected="true" data-lang-btn="en">EN</button>
+                <button type="button" class="disrupt-lang-pill" role="tab" aria-selected="false" data-lang-btn="sc">简体</button>
+                <button type="button" class="disrupt-lang-pill" role="tab" aria-selected="false" data-lang-btn="tc">繁體</button>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-block case-block--full" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s6.label">The Outcome</span>
+        <h2 data-i18n="case3.s6.title">More than doubling online self-resolution across 23 disruption scenarios</h2>
+
+        <div class="more-work-outcomes" style="max-width: 720px;" aria-label="Disruption Communication outcomes">
+          <div class="more-work-kpis">
+            <div class="more-work-kpi">
+              <span class="more-work-kpi__val" data-i18n="case3.s6.k1.val">23</span>
+              <span class="more-work-kpi__label" data-i18n="case3.s6.k1.label">Disruption email types aligned through the unified framework</span>
+            </div>
+            <div class="more-work-kpi">
+              <span class="more-work-kpi__val" data-i18n="case3.s6.k2.val">+114%</span>
+              <span class="more-work-kpi__label" data-i18n="case3.s6.k2.label">Increase in online self-resolution through email and app</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-block" data-reveal>
+        <span class="case-block__label" data-i18n="case3.s7.label">Core Takeaway</span>
+        <h2 data-i18n="case3.s7.title">Using customer evidence to challenge well-meaning assumptions</h2>
+        <p data-i18n="case3.s7.body">
+          Good intentions inside a company do not always hold up when users are stressed. Senior operations leaders
+          pushed for multiple apologies to show sincerity, yet user testing showed that over 90% of passengers found
+          repeated apologies more stressful than reassuring. Letting real customer feedback lead the conversation made
+          it much easier to align teams around visual flight changes, localized copy, and clear next steps across every
+          channel.
+        </p>
+      </section>
+    </article>
+
+    <div class="container">
+      <nav class="case-pager" aria-label="Case study pagination">
+        <a class="pager-link" href="flight-token.html">
+          <span class="pager-link__dir" data-i18n="ui.case.prev">← Previous Case Study</span>
+          <span class="pager-link__title" data-i18n="case3.pager.prevTitle">3 · Flight Token &amp; Mobile Express Bag Drop</span>
+        </a>
+        <a class="pager-link pager-link--next" href="../index.html#scope">
+          <span class="pager-link__dir" data-i18n="ui.case.continue">Continue Reading →</span>
+          <span class="pager-link__title" data-i18n="ui.case.scopeLeadershipAi">Scope, Leadership &amp; AI Workflows</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span data-i18n="ui.footer.copy">© 2026 Bryan Ng · Product Design Lead · Hong Kong</span>
+    </div>
+  </footer>
+
+<script src="../scripts/main.js" defer></script>
+  <script>
+    (function () {
+      var stage = document.querySelector('[data-disrupt-email-switcher]');
+      var pillsWrap = document.querySelector('[data-disrupt-lang-pills]');
+      if (!stage || !pillsWrap) return;
+
+      var slides = Array.prototype.slice.call(stage.querySelectorAll('.disrupt-email-slide'));
+      var pills = Array.prototype.slice.call(pillsWrap.querySelectorAll('[data-lang-btn]'));
+      var subjectEl = stage.querySelector('[data-mail-subject]');
+      var inboxEl = stage.querySelector('[data-mail-inbox]');
+      var toEl = stage.querySelector('[data-mail-to]');
+      var replyEl = stage.querySelector('[data-mail-reply]');
+      var forwardEl = stage.querySelector('[data-mail-forward]');
+      var mailCopy = {
+        en: { subject: 'Your flight from Hong Kong has been rebooked', inbox: 'Inbox', to: 'to me ⌄', reply: 'Reply', forward: 'Forward' },
+        sc: { subject: '您从香港出发的航班已改签', inbox: '收件箱', to: '收件人：我 ⌄', reply: '回复', forward: '转发' },
+        tc: { subject: '你由香港出發的航班已重新安排', inbox: '收件匣', to: '收件者：我 ⌄', reply: '回覆', forward: '轉寄' }
+      };
+      var langs = ['en', 'sc', 'tc'];
+      var currentIdx = 0;
+      var timerId = null;
+
+      function setLang(lang) {
+        currentIdx = Math.max(0, langs.indexOf(lang));
+        slides.forEach(function (img) {
+          img.classList.toggle('is-active', img.getAttribute('data-lang') === lang);
+        });
+        pills.forEach(function (btn) {
+          var active = btn.getAttribute('data-lang-btn') === lang;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        var c = mailCopy[lang] || mailCopy.en;
+        if (subjectEl) subjectEl.textContent = c.subject;
+        if (inboxEl) inboxEl.textContent = c.inbox;
+        if (toEl) toEl.textContent = c.to;
+        if (replyEl) replyEl.textContent = c.reply;
+        if (forwardEl) forwardEl.textContent = c.forward;
+      }
+
+      function startAuto() {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        clearInterval(timerId);
+        timerId = setInterval(function () {
+          currentIdx = (currentIdx + 1) % langs.length;
+          setLang(langs[currentIdx]);
+        }, 3200);
+      }
+
+      pills.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLang(btn.getAttribute('data-lang-btn'));
+          startAuto();
+        });
+      });
+
+      stage.addEventListener('mouseenter', function () { clearInterval(timerId); });
+      stage.addEventListener('mouseleave', startAuto);
+
+      startAuto();
+    })();
+  </script>
+</body>
+</html>
